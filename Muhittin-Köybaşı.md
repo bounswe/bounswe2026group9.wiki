@@ -26,19 +26,11 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 
 ---
 
-## Interests
-- Real-time applications (WebSocket-based systems, map/visualization UIs)
-- Blockchain products (Bitcoin wallets/integrations, Ethereum tooling)
-- Competitive programming & algorithms
-- Clean engineering (reusable components, design systems, scalable codebases)
-
----
 
 ## Contact Information
 - **Email:** [koybasimuhittin@gmail.com](mailto:koybasimuhittin@gmail.com)
 - **Phone:** +90 539 493 0614
-- **GitHub:** *(add your URL here)*
-- **LinkedIn:** *(add your URL here)*
+- **GitHub:** [koybasimuhittin](https://github.com/koybasimuhittin)
 
 ---
 
@@ -60,38 +52,6 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 
 ---
 
-## Projects
-- **ChessDB Manager (CMPE321)** — FIDE-style tournament DB design + MySQL constraints/validation
-- **Elements: Parallel Chronicles (CMPE300)** — MPI parallel battle simulator with optimized synchronization
-- **Machina Flow** — Blockchain-integrated Telegram game (Phaser.js + TON)
-- **Scytale** — Decentralized data-sharing protocol (Scroll), RSA + staking/penalty mechanism
-- **WillWallet** — zkSync account abstraction wallet extension (inheritance/spending limits)
-
----
-
-## Contributions
-<details>
-<summary><b>Week 1</b></summary>
-
-- [Add your weekly items here]
-
-</details>
-
-<details>
-<summary><b>Week 2</b></summary>
-
-- [Add your weekly items here]
-
-</details>
-
-<details>
-<summary><b>Week 3</b></summary>
-
-- [Add your weekly items here]
-
-</details>
-
----
 
 ## Links
 - Back to Team Members: [Team Members](Team-Members)
