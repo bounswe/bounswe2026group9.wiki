@@ -11,7 +11,6 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 - **ALPOC 2025 (Softtech & ACM Bilkent)** — **5th place** (May 2025)
 - **Growdash Foodtech Hackathon** — **1st place** (Oct 2023)
 - **zkSync Leading Privacy Hackathon** — **1st place** (May 2023)
-- **YKS** — **92nd** (Math & Science) among ~2.6M candidates (Jun 2021)
 - **TEKNOFEST** — **1st place**, “Technology For Human - Health” (Sep 2020)
 
 ---
@@ -29,7 +28,6 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 
 ## Contact Information
 - **Email:** [koybasimuhittin@gmail.com](mailto:koybasimuhittin@gmail.com)
-- **Phone:** +90 539 493 0614
 - **GitHub:** [koybasimuhittin](https://github.com/koybasimuhittin)
 
 ---
