@@ -86,3 +86,21 @@
 6.3.1. Will hosts/publishers have a ranking or reputation system?
 
 ---
+
+## 7. Alerts, Empty States & Reporting
+
+### 7.1 “No Events” Warnings
+
+7.1.1. When there are no events nearby, should the app show “no events here” style alerts?
+
+### 7.2 User-Generated Alerts / Reports
+
+7.2.1. Can users create crowd-sourced alerts (similar to “there’s an accident here” warnings on Google Maps)?
+
+---
+
+## 8. History & Past Events
+
+### 8.1 Past Events Visibility
+
+8.1.1. Will users be able to view past events (history/archive)?
