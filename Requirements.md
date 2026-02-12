@@ -22,5 +22,7 @@ Non-functional requirements
 ### Performance
 * Search latency: Map search requests shall return results within ≤ 1 second (p95) under expected load.
 
+---
+
 ### Freshness / Consistency
 * Update propagation: Updates/cancellations shall propagate to search results within ≤ 30 seconds.
