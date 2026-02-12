@@ -4,7 +4,7 @@
      <li><a href="./Muhittin-Koybasi">Muhittin Köybaşı</a></li>
      <li><a href="./İbrahim-Fırat-Yoğurtçu">İbrahim Fırat Yoğurtçu</a></li>
      <li><a href="./Emre-Bektaş">Emre Bektaş</a></li>
-     <li><a href="./Muhittin-Koybasi">Muhittin Köybaşı</a></li>
+     <li><a href="./Tuğçe-Yücel">Tuğçe Yücel</a></li>
      <li><a href="./Muhittin-Koybasi">Muhittin Köybaşı</a></li>
      <li><a href="./Muhittin-Koybasi">Muhittin Köybaşı</a></li>
      <li><a href="./Muhittin-Koybasi">Muhittin Köybaşı</a></li>
