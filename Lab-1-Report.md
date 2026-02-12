@@ -14,6 +14,7 @@
 - [Insert Link]
 
 ## Individual Contributions
+#İbrahim Fırat Yoğurtçu
 - Initialized and added personel informations, skills, highlights, interests, contact informaition and contributions [#8](https://github.com/bounswe/bounswe2026group9/wiki/%C4%B0brahim-F%C4%B1rat-Yo%C4%9Furt%C3%A7u)
 - Update elicitation questions social event mapper page [#10](https://github.com/bounswe/bounswe2026group9/wiki/Elicitation-Questions-Social-Event-Mapper)
 - Initialize home wiki page [3](https://github.com/bounswe/bounswe2026group9/wiki)
