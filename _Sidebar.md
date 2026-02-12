@@ -2,7 +2,7 @@
   <details class="wiki-collapsible" open>
     <summary class="wiki-title">Team Members</summary>
     <ul class="wiki-list">
-      <li><a href="./Muhittin-Köybaşı">Muhittin Köybaşı</a></li>
+      <li><a href="./Muhittin Köybașı">Muhittin Köybaşı</a></li>
       <li><a href="./İbrahim-Fırat-Yoğurtçu">İbrahim Fırat Yoğurtçu</a></li>
       <li><a href="./Emre-Bektaş">Emre Bektaş</a></li>
       <li><a href="./Tuğçe-Yücel">Tuğçe Yücel</a></li>
