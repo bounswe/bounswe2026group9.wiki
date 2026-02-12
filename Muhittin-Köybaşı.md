@@ -21,14 +21,8 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 - ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 - ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-- ![TypeScript](https://img.shields.io/badge/TypeScript-1e5aa8?style=for-the-badge&logo=typescript&logoColor=white)
-- ![Solidity](https://img.shields.io/badge/Solidity-2b2b2b?style=for-the-badge&logo=solidity&logoColor=white)
 - ![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
 - ![Node.js](https://img.shields.io/badge/Node.js-1f6f3f?style=for-the-badge&logo=node.js&logoColor=white)
-- ![Docker](https://img.shields.io/badge/Docker-1d63ed?style=for-the-badge&logo=docker&logoColor=white)
-- ![AWS](https://img.shields.io/badge/AWS-111111?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-
-**Also:** Node.js, React/Next.js, Express, PostgreSQL/MySQL/MongoDB, Git, Ethereum, Bitcoin
 
 ---
 
