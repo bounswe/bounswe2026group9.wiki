@@ -48,8 +48,4 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 - **TÜBİTAK — Mentor (Dec 2021 – May 2022)**  
   Mentorship for projects/olympiads/university prep
 
----
 
-
-## Links
-- Back to Team Members: [Team Members](Team-Members)
