@@ -54,3 +54,35 @@
 4.2.2. Should the radius adapt dynamically to the *map zoom level*?
 
 ---
+
+## 5. Taxonomy, Ranking & Filters
+
+### 5.1 Categories & Tagging
+
+5.1.1. What categories exist, and who defines them (**fixed taxonomy** vs **host-chosen tags**)?
+
+### 5.2 Ranking / Sorting Goals
+
+5.2.1. What should ranking optimize for: proximity, soonest start time, popularity, personalization, freshness?
+
+### 5.3 Filters
+
+5.3.1. Will there be a filtering system to sort/browse events (e.g., by date, category, distance, price)?
+
+---
+
+## 6. Social Features & Interaction
+
+### 6.1 Messaging
+
+6.1.1. Will there be messaging between users and publishers/hosts (similar to Airbnb-style messaging)?
+
+### 6.2 Engagement (Likes/Comments/Reviews)
+
+6.2.1. Can users like events, leave comments, or post reviews/ratings?
+
+### 6.3 Host Ranking System
+
+6.3.1. Will hosts/publishers have a ranking or reputation system?
+
+---
