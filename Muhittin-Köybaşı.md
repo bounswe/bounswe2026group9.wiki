@@ -34,7 +34,7 @@ I build products with a strong focus on **real-time systems**, **full-stack engi
 
 ---
 
-## Experience (short)
+## Experience
 - **OBSS — Frontend Developer Intern (Jul 2025 – Aug 2025)**  
   Air Command System (React/TS/Cesium) + component library (Storybook/Tailwind/Rollup)
 
