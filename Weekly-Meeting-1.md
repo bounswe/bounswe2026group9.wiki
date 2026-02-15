@@ -30,5 +30,4 @@ The project's focus is not to be an application for sharing classical concerts a
 ---
 ## 📝 **Action Steps**
 | Action | Assignee | Deadline |
-| :--- | :--- | :--- |
 | Issue Template Update | İbrahim | 14.02.2026 10.00 |
