@@ -28,8 +28,8 @@
 The project's focus is not to be an application for sharing classical concerts and theater events, but to build an open platform where every individual can create their own events.
 
 ---
+
 ## 📝 **Action Steps**
 | Action | Assignee | Deadline |
-| Issue Template Update | İbrahim | 14.02.2026 10.00 |
-
-
+| :--- | :--- | :--- |
+| Issue Template Update | İbrahim|  14.02.2026 10.00|
