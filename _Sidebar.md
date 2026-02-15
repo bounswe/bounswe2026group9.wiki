@@ -14,7 +14,9 @@
 
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
-    <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (13.02.2026)</a></li>
+    <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (15.02.2026)</a></li>
+    <li><a href="./Weekly-Meeting-1">Weekly Scheduled Meeting 2 (18.02.2026 21.30)</a></li>
+
   </ul>
 
   <div class="wiki-title">Lab Reports</div>
