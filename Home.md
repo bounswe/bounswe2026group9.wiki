@@ -49,12 +49,12 @@ It promotes inclusivity by enabling access across different communities and urba
 ## Wiki Navigation
 
 - [Team Members](Team Members)
-- [Weekly Meetings](Weekly-Meetings)
-- [Lab Reports](Lab-Reports)
-- [System Architecture](System-Architecture)
-- [Database Design](Database-Design)
-- [API Documentation](API-Documentation)
-- [Project Roadmap](Project-Roadmap)
+- [Weekly Meetings](Weekly Meetings)
+- [Lab Reports](Lab Reports)
+- [System Architecture](System Architecture)
+- [Database Design](Database Design)
+- [API Documentation](API Documentation)
+- [Project Roadmap](Project Roadmap)
 
 ---
 
