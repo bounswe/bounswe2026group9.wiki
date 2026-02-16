@@ -12,6 +12,9 @@
 ## Link to Requirements Wiki Page
 - [Requirements](./Requirements)
 
+## Link to Elicitation Questions Page
+- [Elicitation Questions](./Elicitation-Questions-Social-Event-Mapper)
+
 ## Individual Contributions
 ### Emre Bektaş
 - Created personal wiki page [#5](https://github.com/bounswe/bounswe2026group9/issues/5)
