@@ -70,7 +70,3 @@ It promotes inclusivity by enabling access across different communities and urba
 - [Lab 1 Report (12/02/2026)](Lab-1-Report)
 
 ---
-
-## Last Modified
-
-Tuesday, 10 February 2026
