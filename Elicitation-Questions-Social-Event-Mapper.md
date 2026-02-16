@@ -28,6 +28,28 @@
 
 2.3.1. What are the requirements to become a *publisher/host*?
 
+### 2.4 Multi-Location & Itinerary (Event Roadmap)
+
+2.4.1. Can a single event have multiple locations/venues (e.g., meetup point + after-party), or must it be exactly one location?
+
+2.4.2. If multiple locations are allowed, does each location need its own start/end time (or is one global event time enough)?
+
+2.4.3. Do you need a structured itinerary/agenda (a list of time-based segments like “18:00 meetup → 19:00 workshop”)?
+
+2.4.4. For itinerary segments, are start/end times required, or is ordering (sequence) sufficient?
+
+2.4.5. Can itinerary segments be linked to a specific location (segment-by-segment venue), or is location only at the event level?
+
+### 2.5 Equipment / Materials Requirements
+
+2.5.1. Should hosts be able to specify required vs optional equipment/materials (e.g., “laptop required”, “notebook optional”)?
+
+2.5.2. Should equipment be free-text only, or do you want predefined options + custom entries?
+
+2.5.3. Do you need to distinguish “bring your own” vs “provided by host/venue” equipment?
+
+2.5.4. Where should equipment requirements be shown (event details page, RSVP flow, reminders/notifications)?
+
 ---
 ## 3. Users, Roles & Permissions
 
@@ -39,6 +61,16 @@
 
 3.2.1. Who is the “core attendee” (e.g., students, expats, young professionals, families)?
 
+### 3.3 Event Visibility & Access Control (Private Events)
+
+3.3.1. What visibility modes should events support (e.g., public, private/invite-only, unlisted via link)?
+
+3.3.2. For private events, should unauthorized users see nothing (not in map/search), or a limited preview (e.g., “Private Event” without details)?
+
+3.3.3. How is access granted for private events (invite list, join request + host approval, invite link, code)?
+
+3.3.4. Can hosts revoke access after inviting someone, and what happens to that user’s saved/RSVP state?
+
 ---
 
 ## 4. Discovery Experience (Map/List/Search)
@@ -46,12 +78,20 @@
 ### 4.1 Primary Browsing UI
 
 4.1.1. Which is primary: *list* or *map* view?
+
 4.1.2. What information must be visible *without opening* the event detail page?
 
 ### 4.2 Search Radius & Map Behavior
 
 4.2.1. What is the default search radius (e.g., 500m, 2km, 10km)?
+
 4.2.2. Should the radius adapt dynamically to the *map zoom level*?
+
+### 4.3 Multi-Location Map Representation
+
+4.3.1. If an event has multiple locations, how should it be represented on the map (single pin, multiple pins, primary pin + sub-venues)?
+
+4.3.2. Should the system display a sequence/route between locations (if an itinerary exists), or keep it as independent pins?
 
 ---
 
