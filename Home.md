@@ -67,7 +67,7 @@ It promotes inclusivity by enabling access across different communities and urba
 
 ## 🧪 Lab Reports
 
-- [Lab 1 Report (12/02/2026)](Lab-1-Report-(12/02/2026))
+- [Lab 1 Report (12/02/2026)](Lab-1-Report)
 
 ---
 
