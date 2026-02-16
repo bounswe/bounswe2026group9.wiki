@@ -46,7 +46,7 @@ It promotes inclusivity by enabling access across different communities and urba
 
 ---
 
-## Wiki Navigation
+## 📚 Wiki Navigation
 
 - [Team Members](Team Members)
 - [Weekly Meetings](Weekly Meetings)
