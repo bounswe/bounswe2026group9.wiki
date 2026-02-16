@@ -48,26 +48,26 @@ It promotes inclusivity by enabling access across different communities and urba
 
 ## 👥 Team Members
 
-- [Can Emir Bora](Can Emir Bora)
-- [Mustafa Koyuncu](Mustafa Koyuncu)
-- [Faik İhsan Sütüpak](Faik İhsan Sütüpak)
-- [Muhittin Köybaşı](Muhittin Köybaşı)
-- [İbrahim Fırat Yoğurtçu](İbrahim Fırat Yoğurtçu)
-- [Emre Bektaş](Emre Bektaş)
-- [Tuğçe Yücel](Tuğçe Yücel)
+- [Can Emir Bora](Can-Emir-Bora)
+- [Mustafa Koyuncu](Mustafa-Koyuncu)
+- [Faik İhsan Sütüpak](Faik-İhsan-Sütüpak)
+- [Muhittin Köybaşı](Muhittin-Köybaşı)
+- [İbrahim Fırat Yoğurtçu](İbrahim-Fırat-Yoğurtçu)
+- [Emre Bektaş](Emre-Bektaş)
+- [Tuğçe Yücel](Tuğçe-Yücel)
 
 ---
 
 ## 📅 Weekly Meetings
 
-- [Weekly Meeting Template](Weekly Meeting Template)
-- [Weekly Meeting 1](Weekly Meeting 1)
+- [Weekly Meeting Template](Weekly-Meeting-Template)
+- [Weekly Meeting 1](Weekly-Meeting-1)
 
 ---
 
 ## 🧪 Lab Reports
 
-- [Lab 1 Report (12/02/2026)](Lab 1 Report (12/02/2026))
+- [Lab 1 Report (12/02/2026)](Lab-1-Report-(12/02/2026))
 
 ---
 
