@@ -5,7 +5,7 @@
 **Social Event Mapper** is an interactive, map-based event discovery platform designed to support urban social life.  
 The system enables users to discover nearby social events in real time and allows event organizers to publish and manage event information.
 
-The platform focuses on connecting communities and increasing accessibility to concerts, workshops, exhibitions, parties, and other social gatherings.
+The platform focuses on connecting communities and increasing accessibility to concerts, workshops, exhibitions, parties, and other social gatherings. The only focus of the project is not to be an application where classical concerts and theater events are shared, but also to build an open platform where every individual can create their own events.
 
 ---
 
