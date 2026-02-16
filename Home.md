@@ -1,1 +1,63 @@
-Welcome to the bounswe2026group9 wiki!
+# Social Event Mapper
+
+## Introduction
+
+**Social Event Mapper** is an interactive, map-based event discovery platform designed to support urban social life.  
+The system enables users to discover nearby social events in real time and allows event organizers to publish and manage event information.
+
+The platform focuses on connecting communities and increasing accessibility to concerts, workshops, exhibitions, parties, and other social gatherings.
+
+---
+
+## Domain
+
+Event Discovery & Urban Social Life
+
+---
+
+## Core Objectives
+
+- Provide a real-time interactive map interface
+- Enable hosts to publish and manage events
+- Allow users to search events by:
+  - Time window
+  - Distance
+  - Category
+- Handle event updates and cancellations efficiently
+- Support archival metadata standards
+
+---
+
+## Technical Challenges
+
+- Geospatial-temporal querying  
+- Time-window filtering  
+- Distance-based search  
+- Handling real-time updates and cancellations  
+- Categorical filtering  
+- Archival metadata standardization  
+
+---
+
+## Bridging Effect
+
+The platform bridges the gap between event organizers and individuals seeking social participation.  
+It promotes inclusivity by enabling access across different communities and urban environments.
+
+---
+
+## Wiki Navigation
+
+- [Team Members](Team-Members)
+- [Weekly Meetings](Weekly-Meetings)
+- [Lab Reports](Lab-Reports)
+- [System Architecture](System-Architecture)
+- [Database Design](Database-Design)
+- [API Documentation](API-Documentation)
+- [Project Roadmap](Project-Roadmap)
+
+---
+
+## Last Modified
+
+Tuesday, 10 February 2026
