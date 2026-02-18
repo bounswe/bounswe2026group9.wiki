@@ -2,7 +2,7 @@
 📍 **Online(Probably Zoom)**:  
 ⏰ **20:00**:  
 ⏳ **Duration**:  30 Minutes  
-
+📝 Note Takers: Can Emir Bora, Muhittin Köybaşı
 ---
 ## 👥 **Participants**
 | Member | Participated |
