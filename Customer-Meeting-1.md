@@ -1,9 +1,9 @@
-📅 **Date**: 2026-02-18  
-📍 **Online(Zoom)**:  
-⏰ **20:00**:  
-⏳ **Duration**:  40 Minutes 
-🗣️ Communicator:  İbrahim Fırat YOĞURTÇU
+📅 **Date - Time**: 18.02.2026 - 20:00 <br>
+📍 **Location**: Zoom <br>
+⏳ **Duration**:  40 <br>
+🗣️ Communicator:  İbrahim Fırat <br>
 📝 Note Takers: Can Emir Bora, Muhittin Köybaşı
+
 ---
 ## 👥 **Participants**
 | Member | Participated |
