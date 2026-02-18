@@ -2,6 +2,7 @@
 📍 **Location**:  
 ⏰ **Time**:  
 ⏳ **Duration**:  _X_ Minutes  
+📝 **Note Takers**: 
 
 ---
 ## 👥 **Participants**
