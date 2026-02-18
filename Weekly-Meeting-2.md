@@ -1,4 +1,4 @@
-📅 **Date-Time:** 18.02.2026 - 21:30<br>
+📅 **Date - Time:** 18.02.2026 - 21:30<br>
 📍 **Location:** Google Meets<br>
 ⌛ **Duration:** 30 Minutes<br>
 📝 **Note Taker:** Muhittin Köybaşı<br>
