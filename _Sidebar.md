@@ -24,4 +24,10 @@
   <ul class="wiki-list">
     <li><a href="./Lab-1-Report">Lab 1 Report (12/02/2026)</a></li>
   </ul>
+
+  <div class="wiki-title">Project Cores</div>
+  <ul class="wiki-list">
+    <li><a href="./Requirements">Requirements</a></li>
+    <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
+  </ul>
 </div>
