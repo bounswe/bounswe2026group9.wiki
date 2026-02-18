@@ -21,7 +21,7 @@
 - [ ] 0-20 min - Ask the must-ask questions and obtain clear answers.
 - [ ] 0-30 min - Take structured notes based on the customer’s needs and preferences, and derive concrete action items from these notes.
 - [ ] 20-29 min (it could be in 0-20 min also) - Ask relevant follow-up questions during the discussion to expand and refine the must-ask question set.
-- [ ] 29-30 min - If the customer agrees, schedule the date and time of the next meeting. In the last 
+- [ ] 29-30 min - If the customer agrees, schedule the date and time of the next meeting in last two minutes.
 
 ---
 ## 🗣️ **Discussion Summary**
