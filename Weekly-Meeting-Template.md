@@ -1,8 +1,7 @@
-📅 **Date**: YYYY-MM-DD  
-📍 **Location**:  
-⏰ **Time**:  
-⏳ **Duration**:  _X_ Minutes  
-📝 **Note Takers**: 
+📅 **Date - Time**: YYYY-MM-DD <br>
+📍 **Location**: <br>
+⏳ **Duration**:  _X_ Minutes <br>
+📝 **Note Taker**: <br>
 
 ---
 ## 👥 **Participants**
