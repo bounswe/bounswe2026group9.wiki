@@ -1,7 +1,8 @@
 ## User Profile
 - **Name:** Ramazan Kaplan  
 - **Background:** A Boğaziçi University student and an active member of the university running club; he is an experienced fast runner.  
-- **Goal:** Create a private sprint event with a route from Bebek to Sarıyer.  
+## Goal:
+- Create a private sprint event with a route from Bebek to Sarıyer.  
 
 ## Preconditions
 - The user has **not previously registered** for the application.
