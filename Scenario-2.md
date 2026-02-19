@@ -53,6 +53,9 @@ Criteria:
 **Matches (FRS):**
 - **FRS-1.1** (Guest access)
 - **FRS-1.3** (Roles & permissions)
+- **NFR-08** (Mobile-friendly UI)
+- **NFR-03** (HTTPS only)
+- **NFR-05** (Low server error rate)
 
 ---
 
@@ -61,6 +64,7 @@ Criteria:
 **Matches (FRS):**
 - **FRS-1.2.1** (Auth required to publish)
 - **FRS-1.3** (Permissions enforced by role)
+- **NFR-08** (Mobile-friendly UI)
 
 ---
 
@@ -69,6 +73,7 @@ Criteria:
 **Matches (FRS):**
 - **FRS-1.2.1** (System blocks publishing without authentication)
 - **FRS-1.3** (Guest role cannot publish)
+- **NFR-08** (Mobile-friendly UI)
 
 ---
 
@@ -77,6 +82,7 @@ Criteria:
 **Matches (FRS):**
 - **FRS-1.2** (Register supported)
 
+
 ---
 
 ## Part 5 — Completes sign up (email/password + optional contact info)
@@ -84,6 +90,8 @@ Criteria:
 **Matches (FRS):**
 - **FRS-1.2** (Register supported)
 - **FRS-6.3.3** (Contact info displayed according to privacy settings)
+- **NFR-03** (HTTPS only)
+- **NFR-09** (Location data minimization)
 
 ---
 
@@ -99,6 +107,7 @@ Criteria:
 **Matches (FRS):**
 - **FRS-1.2** (Sign in supported)
 - **FRS-1.2.6** (Authenticated actions tied to the user account)
+- **NFR-03** (HTTPS only)
 
 ---
 
@@ -106,6 +115,7 @@ Criteria:
 **Scenario action:** Tries to find **Create Event** button in the sidebar.  
 **Matches (FRS):**
 - **FRS-1.3** (Registered user permissions allow event publishing access)
+- **NFR-08** (Mobile-friendly UI)
 
 ---
 
@@ -113,6 +123,7 @@ Criteria:
 **Scenario action:** Lands at the **Create Event** page.  
 **Matches (FRS):**
 - **FRS-1.3** (Role-based access to publishing UI)
+- **NFR-08** (Mobile-friendly UI)
 
 ---
 
@@ -123,6 +134,7 @@ Criteria:
 - **FRS-2.1.1** (Mandatory fields include title/description/start time/end time or duration)
 - **FRS-2.1.3** (Prevent publishing if mandatory fields missing/invalid)
 
+
 ---
 
 ## Part 11 — Uploads event image
@@ -130,6 +142,7 @@ Criteria:
 **Matches (FRS):**
 - **FRS-2.1.1** (At least one image required)
 - **FRS-2.1.3** (Block publishing if missing)
+- **NFR-05** (Low server error rate)
 
 ---
 
@@ -137,6 +150,8 @@ Criteria:
 **Scenario action:** Creates “Event Path” by entering start and finish points (:contentReference[oaicite:0]{index=0} → :contentReference[oaicite:1]{index=1}) and checks the route.  
 **Matches (FRS):**
 - **FRS-2.1.1** (Location name + coordinates required)
+- **NFR-09** (Location data minimization):
+- **NFR-01** (Search response time)
 
 **Conditional (only if your system stores the route as multiple points/locations):**
 - **FRS-8.1** (Multiple locations)
@@ -161,6 +176,7 @@ Criteria:
 **Matches (FRS):**
 - **FRS-3.1** (Public/private visibility)
 - **FRS-3.1.3** (Backend-level access control)
+- **NFR-04** (Private event protection)
 
 **Conditional (depending on implementation):**
 - **FRS-3.1.1** (Private events show limited preview in discovery)
@@ -175,6 +191,8 @@ Criteria:
 - **FRS-2.1** (Validation before publishing)
 - **FRS-2.1.3** (Publishing blocked if invalid/missing)
 - **FRS-2.2.1** (Lifecycle includes “published” state)
-
+- **NFR-07** (Minimal logging)
+- **NFR-02** (Update/cancellation visibility time)
+- **NFR-06** (Dataset size support)
 
 Mock-up:
