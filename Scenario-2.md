@@ -1,23 +1,49 @@
-User Profile
-Describe the user here, provide basic information to solidify some character traits.
+User Profile:
 
-Goals
-Explain the reasons why user is about to interact with the system, what is the motivation.
+- Name: Ramazan Kaplan
 
-Pre-Conditions
-Briefly state the assumptions of this scenario, e.g. "User is already registered to the system".
+Goals:
 
-Main Flow
 
-Provide a step-by-step flow of actions taken by the user or operated by the system, e.g.
+Pre-conditions: 
 
-User does this.
-User does that.
-System redirects to there.
-Criteria
-Provide a list of references to the requirements addressed through the scenario. e.g.
+- Previously not signed up to the app.
 
-- 1.1.2 User shall be able to ...
 
-Mock-up
-List of images illustrating the crucial components of the system and the interaction of the user. 
+Main Flow:
+
+- Opens app:
+
+- Clicks "Create Event" Button
+
+- A notification appears and tells "You have to sign up for creating an event"!
+
+- Clicks "Sign Up" button.
+
+- Signs up with email, chosen password and marks there are optional data fields for contact informaiton such as phone number and mail so other people can see, fills those parts too.
+
+- Directed to log in page.
+
+- Logs in with using email and chosen password.
+
+- Tries to find "create event" button in sidebar.
+
+- Lands at "create event" page.
+
+- Fills "Title", "Description", "Start Time", " Duration" parts in form. 
+
+- Uploaded "Event Image".
+
+- Created "Event Path" by entering start point and finish point to the system and checking the route.
+
+- Chose "Category". For a sprint from Bebek to Sarıyer organized by Boğaziçi Athletics Club. 
+
+- Selects event visibility as private.
+
+- Event is created and tagged by app as "published".
+
+
+
+Criteria:
+
+Mock-up:
