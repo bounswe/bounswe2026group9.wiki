@@ -57,7 +57,6 @@ The user sets the event visibility to **Private**.
 ### Step 15
 The system creates the event and assigns the lifecycle status **“Published.”**
 
-Criteria:
 # Criteria — Scenario Trace in 15 Parts (FRS Mapping)
 
 ## Part 1 — The user launches the application.
