@@ -18,6 +18,13 @@
     <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
   </ul>
 
+
+  <div class="Scenarios">Scenarios</div>
+  <ul class="wiki-list">
+    <li><a href="./Scenario-1">Scenario 1</a></li>
+    <li><a href="./Scenario-2">Scenario 2</a></li>
+  </ul>
+
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
     <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (15.02.2026)</a></li>
