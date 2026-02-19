@@ -58,4 +58,5 @@
  - <img width="800" height="600" alt="Blank board - Page 1-6" src="https://github.com/user-attachments/assets/4a6f5b6f-37ac-401e-9faa-f9f77f32b775" />
  - <img width="800" height="600" alt="Blank board - Page 1-7" src="https://github.com/user-attachments/assets/a202d1ad-9707-4743-bf13-d13c8989120b" />
  - <img width="800" height="600" alt="Blank board - Page 1-8" src="https://github.com/user-attachments/assets/7b718a67-7662-41d8-8d4f-c35297e77268" />
+ - <img width="800" height="600" alt="Blank board - Page 1-9" src="https://github.com/user-attachments/assets/5cb4a573-d882-4ee0-92ae-8ba8ad1e26a7" />
 
