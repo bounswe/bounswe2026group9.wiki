@@ -1,7 +1,7 @@
 
 ### User Profile
 
-Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 39 years old <br/> |
+Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 39 years old <br/> 
 
 ## Goals
 * Looks at the current map for the beach music party event
@@ -36,20 +36,20 @@ Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 
 * People really like Arda's party idea because Arda has a great rating. A lot of people already bookmarked it.
 
 ## Criteria
-FRU-1.1 - Registered users shall be able to create community events
-FRU-1.1.1 - Users shall provide an event title, description, and category, and shall specify the start and end date/time
-FRU-1.1.2 - Users shall be able to upload one or more images for the event and display them on the event page
-FRU-1.1.4 - Users shall be able to set the event's visibility as public or private
-FRU-1.1.5 - Users shall be able to classify the event by selecting an event type from a predefined catalog
-FRU-1.1.6 - Users shall be able to specify the event location.
-FRU-1.1.7 - Users shall be able to mark an event as 18+ (age-restricted)
-FRU-1.1.8 - Users shall be able to set an optional attendee limit (capacity)
-FRU-2.1 - Users shall be able to browse and discover events via a map view and a list view
-FRU-2.1.1 - Users shall be able to filter events by criteria including catalog/type, distance, and time/date
-FRU-3.1 - Registered users shall be able to view an event details page for public events
-FRU-3.1.1 - Users shall be able to bookmark events to view later and to receive relevant notifications/updates
-FRU-4.3 - Private events shall be visible to all users in browse/search results, but full details shall not be visible to non-host users
-FRU-5.1.3 - host rating.
+* FRU-1.1 - Registered users shall be able to create community events
+* FRU-1.1.1 - Users shall provide an event title, description, and category, and shall specify the start and end date/time
+* FRU-1.1.2 - Users shall be able to upload one or more images for the event and display them on the event page
+* FRU-1.1.4 - Users shall be able to set the event's visibility as public or private
+* FRU-1.1.5 - Users shall be able to classify the event by selecting an event type from a predefined catalog
+* FRU-1.1.6 - Users shall be able to specify the event location.
+* FRU-1.1.7 - Users shall be able to mark an event as 18+ (age-restricted)
+* FRU-1.1.8 - Users shall be able to set an optional attendee limit (capacity)
+* FRU-2.1 - Users shall be able to browse and discover events via a map view and a list view
+* FRU-2.1.1 - Users shall be able to filter events by criteria including catalog/type, distance, and time/date
+* FRU-3.1 - Registered users shall be able to view an event details page for public events
+* FRU-3.1.1 - Users shall be able to bookmark events to view later and to receive relevant notifications/updates
+* FRU-4.3 - Private events shall be visible to all users in browse/search results, but full details shall not be visible to non-host users
+* FRU-5.1.3 - host rating.
 
 ## Mock-up
 * 
