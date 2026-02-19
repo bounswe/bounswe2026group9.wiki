@@ -1,8 +1,7 @@
 
 ### User Profile
 
-| Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 39 years old <br/> |
-| :-- | :-- |
+Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 39 years old <br/> |
 
 ## Goals
 * Looks at the current map for the beach music party event
