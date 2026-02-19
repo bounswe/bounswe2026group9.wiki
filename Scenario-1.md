@@ -52,6 +52,10 @@ Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 
 * FRU-5.1.3 - host rating.
 
 ## Mock-up
-* 
+
+![](./1.png)
+![](./2.png)
+![](./3.png)
+![](./4.png)
 
 
