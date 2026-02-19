@@ -23,3 +23,4 @@
 - Created Scenario 3 page [Scenario 3](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-3)
 - Matched FRU and FRS for the Scenario 3 [#30](https://github.com/bounswe/bounswe2026group9/issues/30)
 - Contributed to the Mockup cration for Scenario [#32](https://github.com/bounswe/bounswe2026group9/issues/32)
+- Reviewed Scenario 2 [#31](https://github.com/bounswe/bounswe2026group9/issues/31)
