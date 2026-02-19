@@ -53,9 +53,14 @@ Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 
 
 ## Mock-up
 
-![](./1.png)
-![](./2.png)
-![](./3.png)
-![](./4.png)
+<img width="493" height="535" alt="1" src="https://github.com/user-attachments/assets/0a322133-8e65-4476-9822-8e6fe43b3d76" />
+
+
+<img width="493" height="534" alt="2" src="https://github.com/user-attachments/assets/3b6f9fb8-566c-4603-86db-c4fb5daf6cc0" />
+
+<img width="496" height="534" alt="3" src="https://github.com/user-attachments/assets/b1462b71-8364-4886-a571-d30026338a41" />
+
+<img width="522" height="604" alt="4" src="https://github.com/user-attachments/assets/03072117-7ef3-41ae-9dd0-b3f157c15515" />
+
 
 
