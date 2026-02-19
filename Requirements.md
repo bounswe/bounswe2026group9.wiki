@@ -8,9 +8,6 @@
 
   * FRU-1.1.1. Users shall provide an event title, description, and category, and shall specify the start and end date/time.
 
-    * FRU-1.1.1.1. Users shall provide the event duration.
-    * FRU-1.1.1.2. Users shall provide the event coordinates.
-
   * FRU-1.1.2. Users shall be able to upload one or more images for the event and display them on the event page.
 
     * FRU-1.1.2.1. (Nice-to-have) Users may create online meeting-type events.
