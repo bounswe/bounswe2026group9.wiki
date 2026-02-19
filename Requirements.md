@@ -1,28 +1,3 @@
-### Discovery & Map
-* Map display: The system shall display events on an interactive map with pins and basic clustering in dense areas.
-* Distance search: The system shall allow users to search events by distance (radius from current location or a selected point).
-* Time window filter: The system shall allow users to filter events by a time window (e.g., now, today, weekend, custom range).
-* Category filter: The system shall support categorical filtering (e.g., concert, workshop, exhibition, party) and multi-category tags.
-* Visibility in discovery: The system shall exclude private events from map/search results for users who are not authorized.
----
-
-### Hosting & Event Management
-* Publish event: The system shall allow hosts to publish events with required fields: title, description, category, start/end time, and location.
-* Event lifecycle: The system shall support event lifecycle states: draft, published, cancelled, ended, archived.
-* Update/cancel: The system shall allow hosts to update or cancel events, and cancellations must be clearly shown to users.
-* Multi-location / venue schedule: The system shall allow hosts to define one or more locations (venues) for an event, where each location entry includes at minimum a name/coordinates and optional notes (e.g., meeting point).
-* Event timeline / itinerary: The system shall allow hosts to define a time-based roadmap (itinerary) for an event as a list of scheduled segments (e.g., agenda items), each with a start/end time and optional location association.
-* Event visibility: The system shall support event visibility settings (public / private).
-* Private event access control: For private events, the system shall ensure that only the host-approved users can discover and view the event (including in search results and on the map).
-* Invitation management (minimum): The system shall allow hosts to invite/approve users for private events, and revoke access when needed.
-* Equipment requirements: The system shall allow hosts to specify required and optional equipment for an event as a list (e.g., “laptop”, “yoga mat”, “ID”).
----
-
-### Notifications
-* Change notifications: The system shall notify users about cancellations/time/location changes for events they saved or RSVP’d (in-app at minimum).
-Non-functional requirements
----
-
 # Functional Requirements (FR)
 
 ## User Requirements (FRU)
@@ -111,6 +86,172 @@ Non-functional requirements
   * FRU-6.1.1. Notifications shall always be sent when an event is edited (updated) or cancelled.
 
 ---
+
+## System Requirements (FRS)
+
+---
+
+**FRS-1. Authentication and Roles**
+
+* FRS-1.1. The system shall support guest access without requiring account creation.
+* FRS-1.2. The system shall allow users to register, sign in, and sign out of the platform.
+
+  * FRS-1.2.1. The system shall require users to be authenticated to publish events.
+  * FRS-1.2.2. The system shall require users to be authenticated to edit or cancel their events.
+  * FRS-1.2.3. The system shall require users to be authenticated to comment on events.
+  * FRS-1.2.4. The system shall require users to be authenticated to bookmark events.
+  * FRS-1.2.5. The system shall require users to be authenticated to mark events as going.
+  * FRS-1.2.6. The system shall associate all authenticated actions with the corresponding user account.
+
+* FRS-1.3. The system shall support the roles of guest, registered user (publisher), and admin, and enforce permissions accordingly.
+
+---
+
+**FRS-2. Event Lifecycle and Validation**
+
+* FRS-2.1. The system shall validate event data before publishing.
+
+  * FRS-2.1.1. The system shall require the following fields before publishing: title, description, category, start time, end time or duration, location name, location coordinates, and at least one image.
+  * FRS-2.1.2. The system shall validate that the event end time is later than the start time.
+  * FRS-2.1.3. The system shall prevent publishing if mandatory fields are missing or invalid.
+
+* FRS-2.2. The system shall manage event lifecycle states.
+
+  * FRS-2.2.1. The system shall support the states draft, published, updated, cancelled, ended, and archived.
+  * FRS-2.2.2. The system shall automatically mark events as ended once their end time has passed.
+
+* FRS-2.3. The system shall regulate editing and cancellation behavior.
+
+  * FRS-2.3.1. The system shall allow hosts to edit event details before the event starts.
+  * FRS-2.3.2. The system shall prevent modification of event time and location after the event has started.
+  * FRS-2.3.3. When an event is cancelled, the system shall remove it from discovery results.
+  * FRS-2.3.4. When an event is cancelled, the system shall keep the event page accessible with a visible cancellation label.
+
+* FRS-2.4. The system shall prevent duplicate event creation by the same host when title, time, and location are identical.
+
+* FRS-2.5. The system shall support optional venue metadata.
+
+  * FRS-2.5.1. The system shall allow hosts to optionally specify additional venue metadata including price (free/paid), language, health requirements, and age restriction.
+  * FRS-2.5.2. The system shall allow hosts to optionally specify accessibility features such as wheelchair access, accessible restroom, elevator availability, seating availability, captions/sign language support, and quiet-friendly environment.
+
+* FRS-2.6. The system shall manage event categories.
+
+  * FRS-2.6.1. The system shall provide a predefined catalog of event categories.
+
+  * FRS-2.6.2. The system shall require hosts to assign at least one category to an event when publishing.
+
+    * FRS-2.6.2.1. The assigned category shall be either selected from the predefined catalog or created as a custom category.
+
+  * FRS-2.6.3. The system may allow hosts to create a new custom category if no suitable predefined category exists.
+
+    * FRS-2.6.3.1. Custom categories may be subject to moderation or approval rules.
+
+
+---
+
+**FRS-3. Event Visibility and Access Control**
+
+* FRS-3.1. The system shall support public and private visibility modes.
+
+  * FRS-3.1.1. Private events shall appear in discovery results with limited preview information.
+  * FRS-3.1.2. The system shall restrict full private event details to the host.
+  * FRS-3.1.3. The system shall enforce private event access control at the backend level.
+
+* FRS-3.2. The system shall clearly label events marked as 18+ and may restrict interaction for underage users.
+
+---
+
+**FRS-4. Discovery and Search Behavior**
+
+* FRS-4.1. The system shall provide both map and list views for event discovery.
+
+  * FRS-4.1.1. The system shall allow users to switch between map and list views.
+
+* FRS-4.2. The system shall prioritize and sort discovery results.
+
+  * FRS-4.2.1. The system shall prioritize events based on proximity in time and distance.
+  * FRS-4.2.2. The system shall support sorting events by distance, start time, and category.
+  * FRS-4.2.3. The system shall limit the number of discovery results displayed at one time and prioritize top-ranked events.
+
+* FRS-4.3. The system shall support filtering.
+
+  * FRS-4.3.1. The system shall support filtering by a custom start–end time window.
+  * FRS-4.3.2. The system shall provide quick filters such as “Now,” “Today,” and “Weekend.”
+  * FRS-4.3.3. The system shall allow filtering based on accessibility features when provided.
+
+* FRS-4.4. The system shall handle user location preferences.
+
+  * FRS-4.4.1. The system shall use GPS-based location when permitted.
+  * FRS-4.4.2. If GPS is not permitted, the system shall display a predefined default area.
+  * FRS-4.4.3. The system shall allow authenticated users to change the default map area.
+  * FRS-4.4.4. The system shall remember the preferred default map area for future sessions.
+
+---
+
+**FRS-5. Bookmarking and Attendance Intent**
+
+* FRS-5.1. The system shall allow registered users to mark an event as Bookmarked/Interested.
+* FRS-5.2. The system shall allow registered users to mark an event as Going.
+
+  * FRS-5.2.1. The system shall allow hosts to define an optional attendee capacity limit.
+  * FRS-5.2.2. The system shall prevent additional users from marking the event as Going once the capacity limit is reached.
+  * FRS-5.2.3. The system shall display the event as full or sold out when capacity is reached.
+
+* FRS-5.3. The system shall allow users to remove their Bookmarked/Interested or Going status at any time.
+
+---
+
+**FRS-6. Social Interaction and Host Profiles**
+
+* FRS-6.1. The system shall allow registered users to comment on events.
+* FRS-6.2. The system shall display comments publicly on the event page.
+
+* FRS-6.3. The system shall provide host profile pages.
+
+  * FRS-6.3.1. Host profiles shall display hosted events.
+  * FRS-6.3.2. Host profiles shall display ratings.
+  * FRS-6.3.3. Host profiles shall display contact information according to privacy settings.
+
+* FRS-6.4. The system shall maintain separate rating representations for hosts and regular users.
+
+---
+
+**FRS-7. Notifications**
+
+* FRS-7.1. The system shall notify users when events they bookmarked or marked as going are updated.
+* FRS-7.2. The system shall notify users immediately when such events are cancelled.
+* FRS-7.3. The system shall deliver notifications through in-app messaging at minimum.
+
+---
+
+**FRS-8. Multi-Location and Equipment**
+
+* FRS-8.1. The system shall allow hosts to define multiple locations for an event.
+
+  * FRS-8.1.1. The system shall require one location to be designated as the primary location for discovery purposes.
+
+* FRS-8.2. The system shall allow hosts to define an ordered itinerary consisting of time-based segments.
+
+* FRS-8.3. The system shall allow hosts to specify required and optional equipment or materials.
+
+  * FRS-8.3.1. The system shall display equipment requirements on the event details page.
+
+---
+
+**FRS-9. Reporting and Abuse Control**
+
+* FRS-9.1. The system shall allow users to report events.
+* FRS-9.2. The system shall allow users to report host profiles.
+* FRS-9.3. The system shall enforce configurable rate limits on event creation per user.
+
+---
+
+**FRS-10. Past Events and Archiving**
+
+* FRS-10.1. The system shall retain past events and mark them as ended once their end time has passed.
+* FRS-10.2. The system shall allow users to view past events on event detail pages and host profile pages.
+* FRS-10.3. The system shall exclude past events from default discovery results unless explicitly filtered by the user.
+
 
 # Non-Functional Requirements (NFR)
 
