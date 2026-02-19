@@ -50,5 +50,12 @@
 - **FRS-8.3.** The system shall allow hosts to specify required and optional equipment or materials.
 - **FRS-8.3.1.** The system shall display equipment requirements on the event details page.
 
-Mock-up
-List of images illustrating the crucial components of the system and the interaction of the user. 
+## Mock-up
+ - <img width="800" height="600" alt="Blank board - Page 1-2" src="https://github.com/user-attachments/assets/726dfd67-3b26-4f31-b752-a670905a20a8" />
+ - <img width="800" height="600" alt="Blank board - Page 1-3" src="https://github.com/user-attachments/assets/e7245db5-1f98-4f56-8a88-92e7d0d9c1fb" />
+ - <img width="800" height="600" alt="Blank board - Page 1-4" src="https://github.com/user-attachments/assets/64f3b48a-63a1-4ea9-8b13-12b3a294be82" />
+ - <img width="800" height="600" alt="Blank board - Page 1-5" src="https://github.com/user-attachments/assets/b142185a-b560-4a2c-9060-b27773b69c5c" />
+ - <img width="800" height="600" alt="Blank board - Page 1-6" src="https://github.com/user-attachments/assets/4a6f5b6f-37ac-401e-9faa-f9f77f32b775" />
+ - <img width="800" height="600" alt="Blank board - Page 1-7" src="https://github.com/user-attachments/assets/a202d1ad-9707-4743-bf13-d13c8989120b" />
+ - <img width="800" height="600" alt="Blank board - Page 1-8" src="https://github.com/user-attachments/assets/7b718a67-7662-41d8-8d4f-c35297e77268" />
+
