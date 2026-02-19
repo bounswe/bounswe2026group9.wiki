@@ -18,3 +18,8 @@
 - Contributed to creating Scenario 2.
 - Matched FRU and FRS for the Scenario 2.
 - Started creating Mockup for Scenario 2.
+
+## Muhittin Köybaşı
+- Created Scenario 3 page [Scenario 3](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-3)
+- Matched FRU and FRS for the Scenario 3 [#30](https://github.com/bounswe/bounswe2026group9/issues/30)
+- Contributed to the Mockup cration for Scenario [#32](https://github.com/bounswe/bounswe2026group9/issues/32)
