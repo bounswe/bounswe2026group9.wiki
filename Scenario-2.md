@@ -195,5 +195,12 @@ Additionally, the user provides optional contact information (e.g., phone number
 - **NFR-06** (Dataset size support)
 
 Mock-up:
-1. Step
-![unnamed](https://github.com/user-attachments/assets/ec99f0f6-350a-4944-9fd3-a2ea649d44b6)
+![Scenerio2_1](https://github.com/user-attachments/assets/a301a23a-abe3-4364-9539-9a0c6d3bc17a)
+
+![Scenerio2_2](https://github.com/user-attachments/assets/ea406e5d-be17-45e1-989f-a501fff56031)
+
+![Scenerio2_3](https://github.com/user-attachments/assets/7a4f4998-9334-4b9f-ba38-c55297d13364)
+
+![Scenerio2_4](https://github.com/user-attachments/assets/691ee372-8de4-4875-8b06-2ade312a2102)
+
+![Scenerio2_5](https://github.com/user-attachments/assets/38355bf2-607c-4185-bc72-767b8e731356)
