@@ -8,12 +8,11 @@
 | Member | Participated |
 | :--- | :---: |
 | Can Emir BORA | |
-| Emre BEKTAŞ| |
 | Mustafa KOYUNCU | |
 | Muhittin KÖYBAŞI | |
 | Faik İhsan SÜDÜPAK | |
 | İbrahim Fırat YOĞURTÇU | |
-| Tuğçe YÜCEL | |
+| Battal HAZAR | |
 
 
 ---
