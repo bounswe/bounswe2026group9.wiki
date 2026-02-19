@@ -194,7 +194,8 @@ Additionally, the user provides optional contact information (e.g., phone number
 - **NFR-02** (Update/cancellation visibility time)
 - **NFR-06** (Dataset size support)
 
-Mock-up:
+## Mock-up:
+
 ![Scenerio2_1](https://github.com/user-attachments/assets/a301a23a-abe3-4364-9539-9a0c6d3bc17a)
 
 ![Scenerio2_2](https://github.com/user-attachments/assets/ea406e5d-be17-45e1-989f-a501fff56031)
