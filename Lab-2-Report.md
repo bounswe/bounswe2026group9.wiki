@@ -24,3 +24,9 @@
 - Matched FRU and FRS for the Scenario 3 [#30](https://github.com/bounswe/bounswe2026group9/issues/30)
 - Contributed to the Mockup cration for Scenario [#32](https://github.com/bounswe/bounswe2026group9/issues/32)
 - Reviewed Scenario 2 [#31](https://github.com/bounswe/bounswe2026group9/issues/31)
+
+## Battal Hazar
+- Contributed to Scenario 3 preparation [Scenario 3](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-3)
+- Discuss for FRU and FRS for the Scenario 3 [#30](https://github.com/bounswe/bounswe2026group9/issues/30)
+- Contributed to the Mockup cration for Scenario [#32](https://github.com/bounswe/bounswe2026group9/issues/32)
+- Reviewed Scenario 2 [#31](https://github.com/bounswe/bounswe2026group9/issues/31)
