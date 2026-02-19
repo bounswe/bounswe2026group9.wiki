@@ -23,6 +23,7 @@
   <ul class="wiki-list">
     <li><a href="./Scenario-1">Scenario 1</a></li>
     <li><a href="./Scenario-2">Scenario 2</a></li>
+    <li><a href="./Scenario-3">Scenario 3</a></li>
   </ul>
 
   <div class="wiki-title">Weekly Meetings</div>
