@@ -1,5 +1,7 @@
 User Profile
-Describe the user here, provide basic information to solidify some character traits.
+![alt](https://www.dreamstime.com/photos-images/guy-party.html)
+
+
 
 Goals
 Explain the reasons why user is about to interact with the system, what is the motivation.
