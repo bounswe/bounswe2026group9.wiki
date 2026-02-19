@@ -4,6 +4,7 @@ User Profile:
 
 Goals:
 
+- Create a sprint event from Bebek to Sarıyer 
 
 Pre-conditions: 
 
