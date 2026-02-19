@@ -194,3 +194,5 @@ Additionally, the user provides optional contact information (e.g., phone number
 - **NFR-06** (Dataset size support)
 
 Mock-up:
+1. Step
+![unnamed](https://github.com/user-attachments/assets/ec99f0f6-350a-4944-9fd3-a2ea649d44b6)
