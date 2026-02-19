@@ -7,8 +7,6 @@
       <li><a href="./Faik-İhsan-Südüpak">Faik İhsan Südüpak</a></li>
       <li><a href="./Muhittin Köybașı">Muhittin Köybaşı</a></li>
       <li><a href="./İbrahim-Fırat-Yoğurtçu">İbrahim Fırat Yoğurtçu</a></li>
-      <li><a href="./Emre-Bektaş">Emre Bektaş</a></li>
-      <li><a href="./Tuğçe-Yücel">Tuğçe Yücel</a></li>
     </ul>
   </details>
 
