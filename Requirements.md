@@ -10,7 +10,6 @@
 
     * FRU-1.1.1.1. Users shall provide the event duration.
     * FRU-1.1.1.2. Users shall provide the event coordinates.
-    * FRU-1.1.1.3. Users shall provide at least one event image.
 
   * FRU-1.1.2. Users shall be able to upload one or more images for the event and display them on the event page.
 
