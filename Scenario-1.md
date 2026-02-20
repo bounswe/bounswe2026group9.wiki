@@ -61,17 +61,19 @@ Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 
 
 
 ## Mock-up
-
+1- Arda is searching for a party around Kadıköy from the map view of the app.
 <img width="493" height="535" alt="1" src="https://github.com/user-attachments/assets/0a322133-8e65-4476-9822-8e6fe43b3d76" />
 
+2- Arda selected one of the pins, but it's a private event. He couldn't see the details.
 <img width="493" height="534" alt="2" src="https://github.com/user-attachments/assets/3b6f9fb8-566c-4603-86db-c4fb5daf6cc0" />
 
+3- Arda selected one of the pins again, but this time this event is full. He can't attend.
 <img width="496" height="534" alt="3" src="https://github.com/user-attachments/assets/b1462b71-8364-4886-a571-d30026338a41" />
 
-
+4- He decided to create his own party.
 <img width="520" height="601" alt="Ekran Resmi 2026-02-20 11 41 16" src="https://github.com/user-attachments/assets/a1479136-5f72-4079-ba83-4ee92813447a" />
 
-
+5- He published it, and people are showing interest in his party.
 <img width="470" height="506" alt="Ekran Resmi 2026-02-20 11 48 53" src="https://github.com/user-attachments/assets/4ae8d2dd-4d29-4796-9d50-48a1cd6a6c96" />
 
 
