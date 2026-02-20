@@ -47,14 +47,22 @@ Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 
 * FRU-2.1 - Users shall be able to browse and discover events via a map view and a list view
 * FRU-2.1.1 - Users shall be able to filter events by criteria including catalog/type, distance, and time/date
 * FRU-3.1 - Registered users shall be able to view an event details page for public events
-* FRU-3.1.1 - Users shall be able to bookmark events to view later and to receive relevant notifications/updates
+* FRU-3.1.1 - Users shall be able to bookmark events to view later and to receive relevant notifications/updates.
+* FRS-3.1.3 - The system shall enforce private event access control at the backend level.
+* FRS-3.2 - The system shall clearly label events marked as 18+ and may restrict interaction for underage users.
+* FRS-4.1 - The system shall provide both map and list views for event discovery.
 * FRU-4.3 - Private events shall be visible to all users in browse/search results, but full details shall not be visible to non-host users
 * FRU-5.1.3 - host rating.
+* FRS-5.2.2 - The system shall prevent additional users from marking the event as Going once the capacity limit is reached.
+* FRS-5.2.3 - The system shall display the event as full or sold out when capacity is reached.
+* NFR-01 - Search response time
+* NFR-02 - Update/cancellation visibility time
+* NFR-04 - Private event protection (backend enforced)
+
 
 ## Mock-up
 
 <img width="493" height="535" alt="1" src="https://github.com/user-attachments/assets/0a322133-8e65-4476-9822-8e6fe43b3d76" />
-
 
 <img width="493" height="534" alt="2" src="https://github.com/user-attachments/assets/3b6f9fb8-566c-4603-86db-c4fb5daf6cc0" />
 
