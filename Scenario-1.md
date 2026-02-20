@@ -68,7 +68,10 @@ Arda Turan <br/> Footballer <br/> Male <br/> He loves interesting parties <br/> 
 
 <img width="496" height="534" alt="3" src="https://github.com/user-attachments/assets/b1462b71-8364-4886-a571-d30026338a41" />
 
-<img width="522" height="604" alt="4" src="https://github.com/user-attachments/assets/03072117-7ef3-41ae-9dd0-b3f157c15515" />
 
+<img width="520" height="601" alt="Ekran Resmi 2026-02-20 11 41 16" src="https://github.com/user-attachments/assets/a1479136-5f72-4079-ba83-4ee92813447a" />
+
+
+<img width="470" height="506" alt="Ekran Resmi 2026-02-20 11 48 53" src="https://github.com/user-attachments/assets/4ae8d2dd-4d29-4796-9d50-48a1cd6a6c96" />
 
 
