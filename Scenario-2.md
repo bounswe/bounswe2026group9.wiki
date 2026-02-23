@@ -17,6 +17,10 @@ The user launches the application.
 
 ### Step 2
 The user selects the **“Create Event”** button.
+<img width="432" height="632" alt="CMPE354_Mockup1" src="https://github.com/user-attachments/assets/460efb88-6ad7-4686-aae1-a5e893e3d29a" />
+<img width="432" height="632" alt="CMPE354_Mockup1" src="https://github.com/user-attachments/assets/460efb88-6ad7-4686-aae1-a5e893e3d29a" />
+<img width="432" height="632" alt="CMPE354_Mockup1" src="https://github.com/user-attachments/assets/1ef9427c-0307-4381-b216-f13f8fa13b9e" />
+<img width="432" height="632" alt="CMPE354_Mockup1" src="https://github.com/user-attachments/assets/1ef9427c-0307-4381-b216-f13f8fa13b9e" />
 
 ### Step 3
 The system displays a notification indicating that the user must sign up in order to create an event.
@@ -203,5 +207,9 @@ Additionally, the user provides optional contact information (e.g., phone number
 ![Scenerio2_3](https://github.com/user-attachments/assets/7a4f4998-9334-4b9f-ba38-c55297d13364)
 
 ![Scenerio2_4](https://github.com/user-attachments/assets/691ee372-8de4-4875-8b06-2ade312a2102)
+
+![Scenerio2_5](https://github.com/user-attachments/assets/38355bf2-607c-4185-bc72-767b8e731356)
+
+![Scenerio2_5](https://github.com/user-attachments/assets/38355bf2-607c-4185-bc72-767b8e731356)
 
 ![Scenerio2_5](https://github.com/user-attachments/assets/38355bf2-607c-4185-bc72-767b8e731356)
