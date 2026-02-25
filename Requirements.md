@@ -252,72 +252,24 @@
 # Non-Functional Requirements (NFR)
 
 ### Performance
-
-**NFR-01 — Search response time**  
-- **Requirement:** The system shall return event search results (distance + time window + category filters) within 2 seconds for a typical query.  
-- **Metric/Standard:** API response time ≤ 2s for typical queries.  
-- **Validation:** Manual test (10 searches) and record response times (or run a simple staging test and record results).
-
-**NFR-02 — Update/cancellation visibility time**  
-- **Requirement:** Event updates and cancellations shall appear in map/list search results within 60 seconds.  
-- **Metric/Standard:** Propagation time ≤ 60s.  
-- **Validation:** Manual test: update/cancel an event and measure time until the change is visible in search.
-
----
+* **NFR-01. Search response time:** The system shall return event search results (distance + time window + category filters) within 2 seconds for a typical query.
+* **NFR-02. Update/cancellation visibility time:** Event updates and cancellations shall appear in map/list search results within 60 seconds.
 
 ### Security
-
-**NFR-03 — HTTPS only**  
-- **Requirement:** The system shall use HTTPS for all client-server communication.  
-- **Metric/Standard:** HTTP requests are blocked or redirected to HTTPS.  
-- **Validation:** Browser network inspection screenshot showing HTTPS.
-
-**NFR-04 — Private event protection (backend enforced)**  
-- **Requirement:** The backend shall not return private event details to unauthorised users, even via direct API calls.  
-- **Metric/Standard:** Authorization checks on private-event endpoints.  
-- **Validation:** Test with two accounts (authorised vs unauthorised) and confirm unauthorised access is blocked.
-
----
+* **NFR-03. HTTPS only:** The system shall use HTTPS for all client-server communication.
+* **NFR-04. Private event protection (backend enforced):** The backend shall not return private event details to unauthorised users, even via direct API calls.
 
 ### Reliability
-
-**NFR-05 — Low server error rate**  
-- **Requirement:** The system shall keep unexpected server errors (**HTTP 5xx**) below **1%** of requests in normal usage.  
-- **Metric/Standard:** 5xx code rate < 1%.  
-- **Validation:** Log summary counting total requests vs 5xx during a test session.
-
----
+* **NFR-05. Low server error rate:** The system shall keep unexpected server errors (**HTTP 5xx**) below **1%** of requests in normal usage.
 
 ### Scalability
-
-**NFR-06 — Dataset size support**  
-- **Requirement:** The system shall support at least 10,000 events in the database while still meeting NFR-01 (2-second search).  
-- **Metric/Standard:** DB contains ≥ 10k events; search time ≤ 2s.  
-- **Validation:** Seed DB with synthetic events and rerun the same search-time test.
-
----
+* **NFR-06. Dataset size support:** The system shall support at least 10,000 events in the database while still meeting NFR-01 (2-second search).
 
 ### Observability
-
-**NFR-07 — Minimal logging**  
-- **Requirement:** The backend shall log errors and key event actions (publish, update, cancel) with timestamp and event ID.  
-- **Metric/Standard:** Logs include `{timestamp, action, eventId}`.  
-- **Validation:** Perform each action once and show the corresponding log entries.
-
----
+* **NFR-07. Minimal logging:** The backend shall log errors and key event actions (publish, update, cancel) with timestamp and event ID.
 
 ### Usability
-
-**NFR-08 — Mobile-friendly UI**  
-- **Requirement:** Core pages (map/list discovery, event details, create event) shall work on mobile screen widths without broken layout or horizontal scrolling.  
-- **Metric/Standard:** No horizontal scrolling on core pages.  
-- **Validation:** Screenshots from the browser mobile emulator.
-
----
+* **NFR-08. Mobile-friendly UI:** Core pages (map/list discovery, event details, create event) shall work on mobile screen widths without broken layout or horizontal scrolling.
 
 ### Privacy
-
-**NFR-09 — Location data minimization**  
-- **Requirement:** The system shall not store precise user GPS coordinates permanently; location is used only for search and is not saved in the database.  
-- **Metric/Standard:** No persistent storage of user GPS coordinates.  
-- **Validation:** Database inspection + code review (no user location persistence).
+* **NFR-09. Location data minimization:** The system shall not store precise user GPS coordinates permanently; location is used only for search and is not saved in the database.
