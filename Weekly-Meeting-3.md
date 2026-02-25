@@ -1,33 +1,39 @@
-📅 **Date - Time**: YYYY-MM-DD <br>
-📍 **Location**: <br>
-⏳ **Duration**:  _X_ Minutes <br>
-📝 **Note Taker**: <br>
+📅 **Date - Time**: 2026-02-25 20:00<br>
+📍 **Location**: Google Meets <br>
+⏳ **Duration**:  40 Minutes <br>
+📝 **Note Taker**: Can Emir Bora<br>
 
 ---
 ## 👥 **Participants**
 | Member | Participated |
 | :--- | :---: |
-| Can Emir BORA | |
-| Mustafa KOYUNCU | |
-| Muhittin KÖYBAŞI | |
-| Faik İhsan SÜDÜPAK | |
-| İbrahim Fırat YOĞURTÇU | |
-| Battal HAZAR | |
+| Can Emir BORA |x|
+| Mustafa KOYUNCU ||
+| Muhittin KÖYBAŞI |x|
+| Faik İhsan SÜDÜPAK |x|
+| İbrahim Fırat YOĞURTÇU |x|
+| Battal HAZAR |x|
 
 
 ---
 ## 📋 **Agenda**
-- [ ] Review of the lab2 feedback.
-- [ ] Assignment of the glossary creating task.
-- [ ] Review and discuss the implications of the planning slide on our project from the lecture.
-- [ ] Quick review of the use-case, class and sequence diagram slides.
-- [ ] Short PlantUML workshop before the lab.
+- [x] Review of the lab2 feedback.
+- [x] Assignment of the glossary creating task.
+- [x] Review and discuss the implications of the planning slide on our project from the lecture.
+- [x] Quick review of the use-case, class and sequence diagram slides.
+- [x] Short PlantUML workshop before the lab.
 
 ---
 ## 🗣️ **Discussion Summary**
 
 ---
+---
 ## 📝 **Action Steps**
 | Action | Assignee | Deadline |
 | :--- | :--- | :--- |
-| a | b|  c|d
+| Creating the Glossary Page | Muhittin Köybaşı|  04.03.2026|d
+| Creating a Team Policy Page | İbrahim Fırat Yoğurtçu|  04.03.2026|d
+| Creating a Gantt chart for the project and a general review | İbrahim Fırat Yoğurtçu|  04.03.2026|d
+| Re-Organize the Non-functional Requirements section | Can Emir Bora|  26.02.2026|d
+
+***
