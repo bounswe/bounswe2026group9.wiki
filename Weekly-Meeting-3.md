@@ -17,10 +17,11 @@
 
 ---
 ## 📋 **Agenda**
-- [x] Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
-- [x] Aenean commodo ligula eget dolor.
-- [x] Aenean massa.
-- [ ] Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.
+- [ ] Review of the lab2 feedback.
+- [ ] Assignment of the glossary creating task.
+- [ ] Review and discuss the implications of the planning slide on our project from the lecture.
+- [ ] Quick review of the use-case, class and sequence diagram slides.
+- [ ] Short PlantUML workshop before the lab.
 
 ---
 ## 🗣️ **Discussion Summary**
