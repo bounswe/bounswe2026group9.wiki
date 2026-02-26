@@ -1,1 +1,1 @@
-<img width="701" height="784" alt="Screenshot 2026-02-26 at 13 59 03" src="https://github.com/user-attachments/assets/8aa959d5-96c0-42ed-a6c1-3163aeca6cd6" />
+<img width="700" height="759" alt="Screenshot 2026-02-26 at 14 01 59" src="https://github.com/user-attachments/assets/37f60c72-b9dc-47c5-845f-c74a716df1b7" />
