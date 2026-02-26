@@ -27,6 +27,17 @@
     </ul>
   </details>
 
+
+  <details class="wiki-collapsible" open>
+    <summary class="wiki-title">Use Case Diagrams</summary>
+    <ul class="wiki-list">
+      <li><a href="./Diagram-1">Use Case Diagram (Initial) - [1]</a></li>
+      <li><a href="./Diagram-2">Use Case Diagram (Initial) - [2]</a></li>
+      <li><a href="./Diagram-3">Use Case Diagram (Initial) - [3]</a></li>
+    </ul>
+  </details>
+
+
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
     <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (15.02.2026)</a></li>
