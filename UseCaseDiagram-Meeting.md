@@ -1,6 +1,6 @@
-📅 **Date - Time**: YYYY-MM-DD <br>
-📍 **Location**: <br>
-⏳ **Duration**:  _X_ Minutes <br>
+📅 **Date - Time**: 2026-02-27 14:00 <br>
+📍 **Location**: Online <br>
+⏳ **Duration**: 2 hours(estimated) <br>
  **Reviewer**: Mustafa Koyuncu, Faik İhsan Südüpak, Battal Hazar <br>
  **Merger**: Can Emir Bora, Muhittin Köybaşı, İbrahim Fıra Yoğurtçu <br>
 
