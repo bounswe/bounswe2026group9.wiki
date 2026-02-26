@@ -45,7 +45,7 @@
     <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (15.02.2026)</a></li>
     <li><a href="./Weekly-Meeting-2">Weekly Meeting 2 (18.02.2026)</a></li>
     <li><a href="./Weekly-Meeting-3">Weekly Meeting 3 (25.02.2026)</a></li>
-    <li><a href="./UseCaseDiagram-Meeting">Use Case Diagram Meetin (27.02.2026)</a></li>
+    <li><a href="./UseCaseDiagram-Meeting">Use Case Diagram Meeting (27.02.2026)</a></li>
     <li><a href="./Customer-Meeting-1">Customer Meeting 1 (18.02.2026)</a></li>
     <li><a href="./Weekly-Meeting-Template">Weekly Meeting Template </a></li>
   </ul>
