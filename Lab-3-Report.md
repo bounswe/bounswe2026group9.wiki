@@ -8,7 +8,8 @@
 ## Individual Contributions
 
 ## Battal Hazar
-
+Contributed to the creation of initial use case diagram for scenario 1 [#44](https://github.com/bounswe/bounswe2026group9/issues/44) <br>
+Reviewed the use case diagram for scenario 3 [#46](https://github.com/bounswe/bounswe2026group9/issues/46)
 
 ## Can Emir Bora
 
