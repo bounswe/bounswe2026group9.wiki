@@ -1,6 +1,6 @@
 # Social Event Mapper
 
-**CMPE 352 – Fundamentals of Software Engineering | Boğaziçi University | Spring 2026 | Group 9**
+**CMPE 354 – Software Engineering | Boğaziçi University | Spring 2026 | Group 9**
 
 ## Introduction
 
