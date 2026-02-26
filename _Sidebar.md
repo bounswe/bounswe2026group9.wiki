@@ -34,6 +34,7 @@
       <li><a href="./Diagram-1">Use Case Diagram (Initial) - [1]</a></li>
       <li><a href="./Diagram-2">Use Case Diagram (Initial) - [2]</a></li>
       <li><a href="./Diagram-3">Use Case Diagram (Initial) - [3]</a></li>
+      <li><a href="./Diagram-Final">Use Case Diagram (Final)</a></li>
     </ul>
   </details>
 
