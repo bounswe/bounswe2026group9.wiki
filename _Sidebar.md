@@ -17,13 +17,15 @@
     <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
   </ul>
 
-
   <div class="Scenarios">Scenarios</div>
-  <ul class="wiki-list">
-    <li><a href="./Scenario-1">Scenario 1</a></li>
-    <li><a href="./Scenario-2">Scenario 2</a></li>
-    <li><a href="./Scenario-3">Scenario 3</a></li>
-  </ul>
+    <details class="wiki-collapsible" open>
+    <ul class="wiki-list">
+      <summary class="wiki-title">Scenarios</summary>
+        <li><a href="./Scenario-1">Scenario 1</a></li>
+        <li><a href="./Scenario-2">Scenario 2</a></li>
+        <li><a href="./Scenario-3">Scenario 3</a></li>
+    </ul>
+  </details>
 
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
