@@ -16,6 +16,7 @@
   <ul class="wiki-list">
     <li><a href="./Requirements">Requirements</a></li>
     <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
+    <li><a href="./Team-Policies">Team Policies</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
