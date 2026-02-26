@@ -1,1 +1,1 @@
-<img width="900" height="564" alt="Ekran Resmi 2026-02-26 14 04 47" src="https://github.com/user-attachments/assets/d7a9bed8-e517-4124-bb4b-04106576bd1e" />
+<img width="599" height="268" alt="Ekran Resmi 2026-02-26 14 32 22" src="https://github.com/user-attachments/assets/82bd18ea-4bda-438d-aee1-4186f73ce644" />
