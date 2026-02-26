@@ -8,22 +8,25 @@
 ## Individual Contributions
 
 ## Battal Hazar
-Contributed to the creation of initial use case diagram for scenario 1 [#44](https://github.com/bounswe/bounswe2026group9/issues/44) <br>
-Reviewed the use case diagram for scenario 3 [#46](https://github.com/bounswe/bounswe2026group9/issues/46)
+- Contributed to the creation of initial use case diagram for scenario 1 [#44](https://github.com/bounswe/bounswe2026group9/issues/44) <br>
+- Reviewed the use case diagram for scenario 3 [#46](https://github.com/bounswe/bounswe2026group9/issues/46)
 
 ## Can Emir Bora
-
+- Created Use Case Diagram 2  [#45](https://github.com/bounswe/bounswe2026group9/issues/45)
+- Created Lab Report 3 Page [Lab Report 3](https://github.com/bounswe/bounswe2026group9/wiki/Lab-3-Report)
+- Reviewed Use Case Diagram [#44](https://github.com/bounswe/bounswe2026group9/issues/44)
 
 ## Faik İhsan Südüpak
-
+- Created Use Case Diagram 2  [#45](https://github.com/bounswe/bounswe2026group9/issues/45)
+- Created Lab Report 3 Page [Lab Report 3](https://github.com/bounswe/bounswe2026group9/wiki/Lab-3-Report)
+- Reviewed Use Case Diagram [#44](https://github.com/bounswe/bounswe2026group9/issues/44)
 
 ## İbrahim Fırat Yoğurtçu
 
 
 ## Muhittin Köybaşı
-Contributed to the creation of initial use case diagram for scenario 1 [#44](https://github.com/bounswe/bounswe2026group9/issues/44) <br>
-Reviewed the use case diagram for scenario 3 [#46](https://github.com/bounswe/bounswe2026group9/issues/46)
-
+- Contributed to the creation of initial use case diagram for scenario 1 [#44](https://github.com/bounswe/bounswe2026group9/issues/44) <br>
+- Reviewed the use case diagram for scenario 3 [#46](https://github.com/bounswe/bounswe2026group9/issues/46)
 
 ## Mustafa Koyuncu
 
