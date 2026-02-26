@@ -3,7 +3,6 @@
 * [Diagram 1](./Use-Case-Diagram-1)
 * [Diagram 2](./Use-Case-Diagram-2)
 * [Diagram 3](./Use-Case-Diagram-3)
-* [Final Diagram](./Use-Case-Diagram-Final)
 
 ## Individual Contributions
 
