@@ -1,6 +1,6 @@
 # Team Policies
 
-> These policies define how **Group 9** operates throughout the CMPE 352 project. Every team member is expected to read, understand, and follow them.
+> These policies define how **Group 9** operates throughout the CMPE 354 project. Every team member is expected to read, understand, and follow them.
 
 ---
 
@@ -27,13 +27,12 @@
 * Each issue must contain:
   + A clear title and description of what needs to be done
   + **Labels** for effort (`effort: high | moderate | low`) and priority (`pri: urgent | high | medium | low`)
-  + **1–2 assignees** (no more)
-  + **1–2 reviewers** (different from assignees), mentioned explicitly
+  + **Assignees**
+  + **Reviewers**
   + A **deadline**
   + Clear **acceptance criteria** so the reviewer knows when the task is complete
 * Progress should be tracked through **comments on the issue** with links to related wiki pages, commits, or PRs.
-* **Closing issues:** The assignee does not close their own issue. A reviewer verifies the acceptance criteria are met, leaves a comment confirming this, and then closes the issue.
-
+* **Closing issues:** The assignee does not close their own issue. A reviewer verifies that the acceptance criteria are met, leaves a comment confirming this, and then closes the issue. If changes are required, the reviewer will leave a comment notifying the assignee to make the updates, and the issue remains open.
 ---
 
 ## 4. Git Workflow & Code Quality
@@ -48,7 +47,7 @@
   + The reviewer (not the author) performs the merge after approval.
   + Delete the branch after a successful merge.
 * **Code standards:**
-  + Follow the team's agreed style guide, enforced via linter where possible.
+  + Follow the team's agreed-upon style guide, enforced by the linter where possible.
   + Write unit tests for new features and critical bug fixes.
   + Document your code — especially public functions, modules, and API endpoints.
 
@@ -56,7 +55,7 @@
 
 ## 5. Lab Reports
 
-Lab reports are written collaboratively after each lab session and published on the Wiki:
+Lab reports are written collaboratively in/after each lab session and published on the Wiki:
 
 * **Deliverable links:** The top of the report lists links to the main deliverables produced during that lab (e.g., scenarios, diagrams, wiki pages).
 * **Individual contributions:** Each team member writes their own section under a heading with their name. Each contribution entry should:
