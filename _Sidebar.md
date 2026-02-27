@@ -16,7 +16,7 @@
   <ul class="wiki-list">
     <li><a href="./Requirements">Requirements</a></li>
     <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
-    <li><a href="./Team-Policies">Team Policies</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies">Team Policies</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
