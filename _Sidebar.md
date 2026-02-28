@@ -3,12 +3,12 @@
   <details class="wiki-collapsible" open>
     <summary class="wiki-title">Team Members</summary>
     <ul class="wiki-list">
-      <li><a href="./Can-Emir-Bora">Can Emir Bora</a></li>
-      <li><a href="./Mustafa-Koyuncu">Mustafa Koyuncu</a></li>
-      <li><a href="./Faik-İhsan-Südüpak">Faik İhsan Südüpak</a></li>
-      <li><a href="./Muhittin Köybașı">Muhittin Köybaşı</a></li>
-      <li><a href="./İbrahim-Fırat-Yoğurtçu">İbrahim Fırat Yoğurtçu</a></li>
       <li><a href="./Battal-Hazar">Battal Hazar</a></li>
+      <li><a href="./Can-Emir-Bora">Can Emir Bora</a></li>
+      <li><a href="./Faik-İhsan-Südüpak">Faik İhsan Südüpak</a></li>
+      <li><a href="./İbrahim-Fırat-Yoğurtçu">İbrahim Fırat Yoğurtçu</a></li>
+      <li><a href="./Muhittin Köybașı">Muhittin Köybaşı</a></li>
+      <li><a href="./Mustafa-Koyuncu">Mustafa Koyuncu</a></li>
     </ul>
   </details>
 
