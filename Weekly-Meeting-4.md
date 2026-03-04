@@ -30,8 +30,13 @@
 	- Following week: Can Emir Bora (Moderator) & Muhittin Köybaşı (Note-taker)
 ...
 
-- 
-
+- As a team, we will review our Class Diagram to verify that: all use cases are covered by corresponding classes and methods, all types used are either predefined or defined in the diagram, all relationships and multiplicities are logically correct, and the overall design is consistent with our SRS requirements. The division of assignments for review is as follows:
+	- Can Emir BORA:
+	- Mustafa KOYUNCU:
+	- Muhittin KÖYBAŞI:
+	- Faik İhsan SÜDÜPAK:
+	- İbrahim Fırat YOĞURTÇU:
+	- Battal HAZAR:
 ---
 ---
 ## 📝 **Action Steps**
