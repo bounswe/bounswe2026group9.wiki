@@ -40,6 +40,13 @@
   </details>
 
 
+
+  <div class="wiki-title">Class Diagram</div>
+  <ul class="wiki-list">
+    <li><a href="./Class-Diagram">Class Diagram</a></li>
+  </ul>
+
+
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
     <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (15.02.2026)</a></li>
