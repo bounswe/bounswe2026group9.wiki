@@ -113,7 +113,7 @@
 
 * FRS-2.2. The system shall manage event lifecycle states.
 
-  * FRS-2.2.1. The system shall support the states draft, published, updated, cancelled, ended, and archived.
+  * FRS-2.2.1. The system shall support the states draft, published, updated, cancelled, ended.
   * FRS-2.2.2. The system shall automatically mark events as ended once their end time has passed.
 
 * FRS-2.3. The system shall regulate editing and cancellation behavior.
