@@ -31,12 +31,12 @@
 ...
 
 - As a team, we will review our Class Diagram to verify that: all use cases are covered by corresponding classes and methods, all types used are either predefined or defined in the diagram, all relationships and multiplicities are logically correct, and the overall design is consistent with our SRS requirements. The division of assignments for review is as follows:
-	- Can Emir BORA:
-	- Mustafa KOYUNCU:
-	- Muhittin KÖYBAŞI:
-	- Faik İhsan SÜDÜPAK:
-	- İbrahim Fırat YOĞURTÇU:
-	- Battal HAZAR:
+	- Can Emir BORA: FRS-8, FRS-9, FRS-10, All arrows (Directions,Types,Numbers)
+	- Mustafa KOYUNCU: FRS-2
+	- Muhittin KÖYBAŞI: FRU-1, FRU-2
+	- Faik İhsan SÜDÜPAK: FRS-3, FRS-4
+	- İbrahim Fırat YOĞURTÇU: FRU-3, FRU-4, FRU-5, FRU-6, FRS-1
+	- Battal HAZAR: FRS-5, FRS-6, FRS-7
 ---
 ---
 ## 📝 **Action Steps**
