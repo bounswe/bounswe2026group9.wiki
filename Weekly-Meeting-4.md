@@ -26,8 +26,8 @@
 ## 🗣️ **Discussion Summary**
 
 - Starting next week, meeting roles will be assigned in alphabetical order.
-Next week: Battal Hazar (Moderator) & İbrahim Fırat Yoğurtçu (Note-taker)
-Following week: Can Emir Bora (Moderator) & Muhittin Köybaşı (Note-taker)
+	- Next week: Battal Hazar (Moderator) & İbrahim Fırat Yoğurtçu (Note-taker)
+	- Following week: Can Emir Bora (Moderator) & Muhittin Köybaşı (Note-taker)
 ...
 
 - 
