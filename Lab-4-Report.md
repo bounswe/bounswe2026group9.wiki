@@ -5,6 +5,7 @@
 ## Can Emir Bora
 - Created Lab Report 4 Page [Lab Report 4](https://github.com/bounswe/bounswe2026group9/wiki/Lab-4-Report)
 - Added review of finalized Class Diagram [#51](https://github.com/bounswe/bounswe2026group9/issues/51)
+- Created individual Sequence Diagram Page to complete until Sunday [Sequence Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-2)
 
 ## Faik İhsan Südüpak
 
