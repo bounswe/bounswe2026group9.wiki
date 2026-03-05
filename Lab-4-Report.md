@@ -18,5 +18,7 @@
 - Added review of finalized Class Diagram [#53](https://github.com/bounswe/bounswe2026group9/issues/53)
 
 ## Muhittin Köybaşı
+- Reviewed the class diagram for the FRU-1 and FRU2 [#52](https://github.com/bounswe/bounswe2026group9/issues/52)
+- Started creating sequence diagram. [#60](https://github.com/bounswe/bounswe2026group9/issues/60)
 
 ## Mustafa Koyuncu
