@@ -12,7 +12,7 @@
 
 ## İbrahim Fırat Yoğurtçu
 - Created an issue [#54](https://github.com/bounswe/bounswe2026group9/issues/54) for everyone to create sequence diagrams, selected my own use-case scenario, and opened a separate issue [#58](https://github.com/bounswe/bounswe2026group9/issues/58) for my individual sequence diagram task.
-- Created Sequence Diagram sidebar and individual Sequence Diagram pages to complete until Sunday [Sequence Diagram]((https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-4)
+- Created Sequence Diagram sidebar and individual Sequence Diagram pages to complete until Sunday [Sequence Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-4)
 - Added review of finalized Class Diagram [#53](https://github.com/bounswe/bounswe2026group9/issues/53)
 
 ## Muhittin Köybaşı
