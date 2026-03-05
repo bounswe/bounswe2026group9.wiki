@@ -20,5 +20,6 @@
 ## Muhittin Köybaşı
 - Reviewed the class diagram for FRU1 - FRU2, and suggested some improvements [#52](https://github.com/bounswe/bounswe2026group9/issues/52)
 - Started creating sequence diagram. [#60](https://github.com/bounswe/bounswe2026group9/issues/60)
+- Created a parent issue for everyone to add their class diagram reviews. [#50](https://github.com/bounswe/bounswe2026group9/issues/60)
 
 ## Mustafa Koyuncu
