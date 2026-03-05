@@ -1,7 +1,8 @@
 ## Individual Contributions
 
 ## Battal Hazar
-
+- Started creating sequence diagram. [#64](https://github.com/bounswe/bounswe2026group9/issues/64)
+- Reviewed the finalized Class Diagram [#57](https://github.com/bounswe/bounswe2026group9/issues/57)
 ## Can Emir Bora
 - Created Lab Report 4 Page [Lab Report 4](https://github.com/bounswe/bounswe2026group9/wiki/Lab-4-Report)
 - Added review of finalized Class Diagram [#51](https://github.com/bounswe/bounswe2026group9/issues/51)
