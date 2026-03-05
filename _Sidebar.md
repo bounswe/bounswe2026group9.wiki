@@ -47,7 +47,7 @@
   </ul>
 
   <details class="wiki-collapsible" open>
-    <summary class="wiki-title">Use Case Diagrams</summary>
+    <summary class="wiki-title">Sequence Diagrams</summary>
     <ul class="wiki-list">
       <li><a href="./Sequence-Diagram-1">Sequence Diagram - [Battal]</a></li>
       <li><a href="./Sequence-Diagram-2">Sequence Diagram - [Can]</a></li>
