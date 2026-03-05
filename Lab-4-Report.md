@@ -24,5 +24,5 @@
 
 ## Mustafa Koyuncu
 
-- Opened issue for reviewing class diagram for FRS 2 requirements [#55] (https://github.com/bounswe/bounswe2026group9/issues/55)
-- Reviewed our class diagram for FRS 2 requirements [#55] (https://github.com/bounswe/bounswe2026group9/issues/55)
+- Opened issue for reviewing class diagram for FRS 2 requirements [#55](https://github.com/bounswe/bounswe2026group9/issues/55)
+- Reviewed our class diagram for FRS 2 requirements [#55](https://github.com/bounswe/bounswe2026group9/issues/55)
