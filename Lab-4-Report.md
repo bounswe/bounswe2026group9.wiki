@@ -23,3 +23,6 @@
 - Created a parent issue for everyone to add their class diagram reviews. [#50](https://github.com/bounswe/bounswe2026group9/issues/60)
 
 ## Mustafa Koyuncu
+
+- Opened issue for reviewing class diagram for FRS 2 requirements [#55] (https://github.com/bounswe/bounswe2026group9/issues/55)
+- Reviewed our class diagram for FRS 2 requirements [#55] (https://github.com/bounswe/bounswe2026group9/issues/55)
