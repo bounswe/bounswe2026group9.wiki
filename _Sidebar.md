@@ -46,6 +46,17 @@
     <li><a href="./Class-Diagram">Class Diagram</a></li>
   </ul>
 
+  <details class="wiki-collapsible" open>
+    <summary class="wiki-title">Use Case Diagrams</summary>
+    <ul class="wiki-list">
+      <li><a href="./Sequence-Diagram-1">Sequence Diagram - [Battal]</a></li>
+      <li><a href="./Sequence-Diagram-2">Sequence Diagram - [Can]</a></li>
+      <li><a href="./Sequence-Diagram-3">Sequence Diagram - [Faik]</a></li>
+      <li><a href="./Sequence-Diagram-4">Sequence Diagram - [İbrahim]</a></li>
+      <li><a href="./Sequence-Diagram-5">Sequence Diagram - [Muhittin]</a></li>
+      <li><a href="./Sequence-Diagram-6">Sequence Diagram - [Mustafa]</a></li>
+    </ul>
+  </details>
 
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
