@@ -1,1 +1,1 @@
-![final-sequence](https://github.com/user-attachments/assets/a3bdff74-d55f-4bca-8e8e-b9f83c4dc2d9)
+![final-sequence](https://github.com/user-attachments/assets/b99ee829-58db-4cac-af38-18dc42e744bf)
