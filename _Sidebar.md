@@ -55,6 +55,7 @@
       <li><a href="./Sequence-Diagram-4">Sequence Diagram - [İbrahim]</a></li>
       <li><a href="./Sequence-Diagram-5">Sequence Diagram - [Muhittin]</a></li>
       <li><a href="./Sequence-Diagram-6">Sequence Diagram - [Mustafa]</a></li>
+      <li><a href="./Sequence-Diagram-Final">Sequence Diagram - [FINAL]</a></li>
     </ul>
   </details>
 
