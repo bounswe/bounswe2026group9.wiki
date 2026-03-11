@@ -24,11 +24,11 @@
 ---
 ## 🗣️ **Discussion Summary**
 
-At the beginning of the meeting, we exchanged information about what was covered in the class and the PS this week. We also discussed the key points we need to pay attention to for the project implementation
+- **At the beginning of the meeting, we exchanged information about what was covered in the class and the PS this week. We also discussed the key points we need to pay attention to for the project implementation
 ...
-We reviewed the feedback for Lab 4. We also checked the tasks that need to be completed before the lab for Prelab 5.
+- **We reviewed the feedback for Lab 4. We also checked the tasks that need to be completed before the lab for Prelab 5.
 ...
-We discussed the tools and applications that we need to know and use for the implementation. We also made some preliminary suggestions on how we could distribute the tasks among the team.
+- **We discussed the tools and applications that we need to know and use for the implementation. We also made some preliminary suggestions on how we could distribute the tasks among the team.
 ---
 ---
 ## 📝 **Action Steps**
