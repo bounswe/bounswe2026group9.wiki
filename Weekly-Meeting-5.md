@@ -28,7 +28,6 @@
 - We reviewed the feedback for Lab 4. We also checked the tasks that need to be completed before the lab for Prelab 5.
 - We discussed the tools and applications that we need to know and use for the implementation. We also made some preliminary suggestions on how we could distribute the tasks among the team.
 ---
----
 ## 📝 **Action Steps**
 This week, we did not take any action steps.
 
