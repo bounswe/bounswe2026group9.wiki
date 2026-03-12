@@ -85,7 +85,9 @@ TBA
 
 
 ## Mustafa Koyuncu
-
+- Implemented Button 3 for the stub app by adding a new page that fetches and displays data from a public API: [#81](https://github.com/bounswe/bounswe2026group9/issues/81)
+- Updated corresponding config.js and handlers.js to integrate the new button into the app and connect it to its page.
+- Discussed with the team on planning and roles.
 
 
 
