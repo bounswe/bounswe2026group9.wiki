@@ -12,6 +12,10 @@ Are the button, Dockerfile, and merge to feature/stub-app completed?
 | Battal HAZAR |x|
 
 
+## Planning Situation
+
+
+
 ## Conventions
 [Link to Team Policies](https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies)
 * **Commit model:**
@@ -39,3 +43,18 @@ Are the button, Dockerfile, and merge to feature/stub-app completed?
   + Do not merge pull requests with unresolved conflicts.
   + Update related documentation if the change affects requirements, diagrams, setup instructions, or user-facing behavior.
   + Ensure the branch is up to date with `main` before merging.
+
+
+
+
+## Team Structure and Roles
+
+
+
+## Implementation Plan
+
+
+
+## Individual Contributions
+
+
