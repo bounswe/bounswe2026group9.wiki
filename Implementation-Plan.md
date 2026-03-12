@@ -80,38 +80,6 @@
 </ul>
 <h3>MVP Deliverables Checklist</h3>
 
-# | Deliverable
--- | --
-1 | Register / Login / Logout
-2 | Guest vs. Registered role enforcement
-3 | Create event (all mandatory fields)
-4 | Venue metadata & accessibility features (optional fields)
-5 | Predefined + custom category selection
-6 | Publish with validation
-7 | Save as draft
-8 | Edit event (before start)
-9 | Cancel event + label
-10 | Delete event (cancelled/ended only)
-11 | Auto-end expired events
-12 | Map view + List view + switch
-13 | Filter by category + date range
-14 | Sort + limit results
-15 | Event detail page (public, with all metadata)
-16 | Limited preview (guest / private)
-17 | 18+ restriction enforcement
-18 | Bookmark + Going + remove status
-19 | Capacity limit + "Full/Sold Out" display
-20 | Comments on event page
-21 | Rate host
-22 | Host profile page (events, rating, contact)
-23 | In-app notifications (update/cancel)
-24 | Notification list + mark-as-read
-25 | Backend deployed + DB connected
-26 | Frontend deployed + consuming API
-27 | Unit + integration tests passing
-28 | Preliminary docs
-
-
 <hr>
 <h2>Final Milestone (~May 14)</h2>
 <p><strong>Goal:</strong> Complete feature set with advanced discovery, multi-location support, admin/moderation tools, full non-functional compliance, comprehensive testing, and complete documentation.</p>
