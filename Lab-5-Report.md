@@ -57,8 +57,7 @@ We chose Option A as :
 - Can - backend, devops 
 
 ## Implementation Plan
-TBA
-
+Implementation Plan (MVP + Final Milestone): https://github.com/bounswe/bounswe2026group9/wiki/Implementation-Plan
 
 ## Individual Contributions
 
