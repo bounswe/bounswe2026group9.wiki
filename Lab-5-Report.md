@@ -48,7 +48,13 @@ We are completely done with our planning and diagrams. We are ready for implemen
 
 ## Team Structure and Roles
 
-
+We chose Option A
+Muhittin - mobil/web, devops
+İhsan - backend
+İbrahim -  web, backend
+Mustafa - mobil, web
+Battal - mobil, web
+Can- backend, devops 
 
 ## Implementation Plan
 TBA
