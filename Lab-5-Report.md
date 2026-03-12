@@ -60,9 +60,14 @@ TBA
 
 
 ## Can Emir Bora
+- Created button 1 for stub-app and created the dockerfile: [#72](https://github.com/bounswe/bounswe2026group9/issues/72)
+- Discussed with the team on planning and roles.
+- Added stub app completion, planning situation, and team structures-roles part to the lab report.
 
 
 ## Faik İhsan Südüpak
+- Created button 4 for stub-app: [#73](https://github.com/bounswe/bounswe2026group9/issues/73)
+- Discussed with the team on planning and roles.
 
 
 ## İbrahim Fırat Yoğurtçu
