@@ -57,6 +57,8 @@ TBA
 ## Individual Contributions
 
 ## Battal Hazar
+- Created button 5 for stub-app and created the dockerfile: [#78](https://github.com/bounswe/bounswe2026group9/issues/78)
+- Discussed with the team on planning and roles.
 
 
 ## Can Emir Bora
