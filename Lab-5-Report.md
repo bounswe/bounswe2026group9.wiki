@@ -79,7 +79,7 @@ TBA
 - Participated in team discussions on planning, task distribution, and report preparation.
 
 ## Muhittin Köybaşı
-- Created the stub-app branch and cloned the Base Repo's files into our repo. 
+- Created the stub-app branch and cloned the Base Repo's files into our repo. [#68](https://github.com/bounswe/bounswe2026group9/issues/68)
 - Create button 6 for stub-app: [#69](https://github.com/bounswe/bounswe2026group9/issues/69)
 - Discussed with the team on planning and roles.
 
