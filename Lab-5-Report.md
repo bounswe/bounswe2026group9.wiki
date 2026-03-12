@@ -13,7 +13,7 @@ Are the button, Dockerfile, and merge to feature/stub-app completed?
 
 
 ## Planning Situation
-
+We are completely done with our planning and diagrams. We are ready for implementation, and we have decided on our roles during the project.
 
 
 ## Conventions
@@ -43,7 +43,6 @@ Are the button, Dockerfile, and merge to feature/stub-app completed?
   + Do not merge pull requests with unresolved conflicts.
   + Update related documentation if the change affects requirements, diagrams, setup instructions, or user-facing behavior.
   + Ensure the branch is up to date with `main` before merging.
-
 
 
 
