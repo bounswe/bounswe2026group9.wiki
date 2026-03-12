@@ -74,11 +74,8 @@ TBA
 
 ## İbrahim Fırat Yoğurtçu
 - Implemented Button 2 for the stub app by adding a new page that fetches and displays data from a public API: [#70](https://github.com/bounswe/bounswe2026group9/issues/70)
-
 - Updated config.js and handlers.js to integrate the new button into the app and connect it to its page.
-
 - Revised the team policies section by contributing to the commit, branching, and pull request rules.
-
 - Participated in team discussions on planning, task distribution, and report preparation.
 
 ## Muhittin Köybaşı
