@@ -79,6 +79,7 @@
     <li><a href="./Lab-2-Report">Lab 2 Report (19/02/2026)</a></li>
     <li><a href="./Lab-3-Report">Lab 3 Report (26/02/2026)</a></li>
     <li><a href="./Lab-4-Report">Lab 4 Report (05/03/2026)</a></li>
+    <li><a href="./Lab-5-Report">Lab 5 Report (05/03/2026)</a></li>
   </ul>
 
 </div>
