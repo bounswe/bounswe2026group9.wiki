@@ -1,3 +1,17 @@
+## Stub App Completion
+
+Are the button, Dockerfile, and merge to feature/stub-app completed?
+
+| Member | Participated |
+| :--- | :---: |
+| Can Emir BORA |x|
+| Mustafa KOYUNCU |x|
+| Muhittin KÖYBAŞI |x|
+| Faik İhsan SÜDÜPAK |x|
+| İbrahim Fırat YOĞURTÇU |x|
+| Battal HAZAR |x|
+
+
 ## Conventions
 [Link to Team Policies](https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies)
 * **Commit model:**
