@@ -1,0 +1,27 @@
+## Conventions
+[Link to Team Policies](https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies)
+* **Commit model:**
+  + Use the following commit message syntax: `<type>: <short-description>`
+  + Allowed commit types are: `feat`, `fix`, `docs`, `refactor`, `test`, and `chore`
+  + Keep commit messages short, clear, and descriptive
+  + Use one commit for one logical change only
+  + Do not use vague commit messages such as `update`, `changes`, or `final version`
+* **Branching model:**
+  + Create a branch from `main` for each task: `feat/<short-description>`, `fix/<short-description>`, `docs/<short-description>`, `refactor/<short-description>`, or `test/<short-description>`
+  + Never push directly to `main`. All changes go through pull requests.
+  + Use one branch for one issue or task only.
+  + Keep `<short-description>` short, clear, lowercase, and hyphen-separated.
+  + Do not mix unrelated changes in the same branch.
+  + Keep branches up to date with `main` before opening or merging a pull request.
+  + Delete branches after they are merged.
+* **Pull Requests:**
+  + Reference the issue: include `closes #<issue_number>` in the PR description.
+  + Assign **at least one reviewer** who is not the PR author.
+  + PRs require **at least one approval** before merging. No exceptions.
+  + The reviewer (not the author) performs the merge after approval.
+  + Delete the branch after a successful merge.
+  + Use a clear and descriptive pull request title.
+  + Keep each pull request focused on a single logical change.
+  + Do not merge pull requests with unresolved conflicts.
+  + Update related documentation if the change affects requirements, diagrams, setup instructions, or user-facing behavior.
+  + Ensure the branch is up to date with `main` before merging.
