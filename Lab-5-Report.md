@@ -57,4 +57,23 @@ Are the button, Dockerfile, and merge to feature/stub-app completed?
 
 ## Individual Contributions
 
+## Battal Hazar
+
+
+## Can Emir Bora
+
+
+## Faik İhsan Südüpak
+
+
+## İbrahim Fırat Yoğurtçu
+
+
+## Muhittin Köybaşı
+
+
+## Mustafa Koyuncu
+
+
+
 
