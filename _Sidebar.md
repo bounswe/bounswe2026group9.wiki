@@ -14,7 +14,6 @@
 
   <div class="wiki-title">Project Cores</div>
   <ul class="wiki-list">
-
     <li><a href="./Requirements">Requirements</a></li>
     <li><a href="./Implementation-Plan">Implementation Plans</a></li>
     <li><a href="./Glossary-Page">Glossary Page</a></li>
