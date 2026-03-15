@@ -24,7 +24,7 @@
   - Storage: Supabase Storage (or equivalent object storage)
 - Publish with backend validation (mandatory fields, end > start, duplicate check)
 - Save as draft
-- Edit event (pre-start only, with status transition to UPDATED)
+- Edit event (obeying what is written in the requirements)
 - Cancel event (set status to CANCELLED, remove from discovery, keep page with label)
 - Delete event (only if CANCELLED or ENDED, only by host, not after start)
 - Auto-mark as ENDED via scheduled job or DB trigger
