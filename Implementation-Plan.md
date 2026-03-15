@@ -157,3 +157,7 @@
 - User guide
 - Deployment guide
 - Team presentation demonstrating contributions across all lifecycle phases
+
+
+
+Nice-to-have features such as online meeting-type events and peer-to-peer messaging are currently out of scope for MVP and Final unless time permits.
