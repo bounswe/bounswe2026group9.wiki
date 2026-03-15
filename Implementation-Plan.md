@@ -44,7 +44,7 @@
 - List view with event cards
 - Switch between map and list
 - **Text search:** free-text search over event title and description (basic substring/full-text search)
-- Basic filtering: by category, by start–end date window
+- Basic filtering: by category, by start–end date window, etc.
 - Sort by start time
 - Result count limiting (pagination or top-N)
 - Default map area (hardcoded fallback if no GPS)
@@ -71,6 +71,7 @@
 - Post comments on event pages, display publicly
 - Rate host (score submission)
 - Host profile page: hosted events (past + upcoming), average rating, contact info respecting privacy settings
+- Attendee rating
 
 ### 9. Notifications
 - In-app notifications sent to bookmarked/going users when event is updated or cancelled
