@@ -14,7 +14,7 @@
 
   * FRU-1.1.3. Users shall be able to edit events they have created.
 
-    * FRU-1.1.3.1. Only the event host (creator) shall be able to delete their event, and deletion shall not be permitted after the event start time.
+    * FRU-1.1.3.1. Only the event host (creator) shall be able to delete their event, and deletion shall not be permitted without cancelling or ending the event.
     * FRU-1.1.3.2. The system shall support two modification outcomes for host-initiated changes: (a) the event is updated (edited), or (b) the event is cancelled.
 
       * FRU-1.1.3.2.1. Note: Define and document concrete edit/cancellation scenarios (rules) based on customer meeting notes.
