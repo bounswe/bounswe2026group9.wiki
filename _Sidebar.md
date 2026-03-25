@@ -61,6 +61,12 @@
     </ul>
   </details>
 
+  <div class="wiki-title">Design</div>
+  <ul class="wiki-list">
+    <li><a href="./Web-Design">Web Design</a></li>
+  </ul>
+
+
   <div class="wiki-title">Weekly Meetings</div>
   <ul class="wiki-list">
     <li><a href="./Weekly-Meeting-Template">Weekly Meeting Template </a></li>
