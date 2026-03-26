@@ -17,5 +17,7 @@
 
 ## Mustafa Koyuncu
 
+- Created and filled Weekly Meeting 7 page [#120](https://github.com/bounswe/bounswe2026group9/issues/120)
+- Created 3 new mobile task for MVP Milestone [#112](https://github.com/bounswe/bounswe2026group9/issues/112) [#116](https://github.com/bounswe/bounswe2026group9/issues/116) [#117](https://github.com/bounswe/bounswe2026group9/issues/117)
 
 
