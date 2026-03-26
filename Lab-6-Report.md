@@ -14,6 +14,9 @@
 - Created 4 new backend task for MVP Milestone [#108](https://github.com/bounswe/bounswe2026group9/issues/108)  [#107](https://github.com/bounswe/bounswe2026group9/issues/107)  [#106](https://github.com/bounswe/bounswe2026group9/issues/106) [#105](https://github.com/bounswe/bounswe2026group9/issues/105) 
 
 ## İbrahim Fırat Yoğurtçu
+- Created MVP Milestone with scope definition and key dates
+- Linked all existing issues to the MVP Milestone
+- Created 8 new frontend tasks for MVP Milestone [#122](https://github.com/bounswe/bounswe2026group9/issues/122) [#123](https://github.com/bounswe/bounswe2026group9/issues/123) [#124](https://github.com/bounswe/bounswe2026group9/issues/124) [#125](https://github.com/bounswe/bounswe2026group9/issues/125) [#126](https://github.com/bounswe/bounswe2026group9/issues/126) [#127](https://github.com/bounswe/bounswe2026group9/issues/127) [#128](https://github.com/bounswe/bounswe2026group9/issues/128) [#129](https://github.com/bounswe/bounswe2026group9/issues/129) 
 
 ## Mustafa Koyuncu
 
