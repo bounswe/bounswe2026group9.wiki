@@ -19,6 +19,7 @@
 - Created MVP Milestone with scope definition and key dates
 - Linked all existing issues to the MVP Milestone
 - Created 8 new frontend tasks for MVP Milestone [#122](https://github.com/bounswe/bounswe2026group9/issues/122) [#123](https://github.com/bounswe/bounswe2026group9/issues/123) [#124](https://github.com/bounswe/bounswe2026group9/issues/124) [#125](https://github.com/bounswe/bounswe2026group9/issues/125) [#126](https://github.com/bounswe/bounswe2026group9/issues/126) [#127](https://github.com/bounswe/bounswe2026group9/issues/127) [#128](https://github.com/bounswe/bounswe2026group9/issues/128) [#129](https://github.com/bounswe/bounswe2026group9/issues/129) 
+- Defined task dependencies (blocked-by links) between frontend issues
 
 ## Mustafa Koyuncu
 
