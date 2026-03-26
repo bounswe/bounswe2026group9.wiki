@@ -19,6 +19,8 @@
     <li><a href="./Glossary-Page">Glossary Page</a></li>
     <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies">Team Policies</a></li>
+    <li><a href="./Test-Plan-and-Coverage">Test Plan & Coverage</a></li>
+Test Plan & Coverage
   </ul>
 
   <details class="wiki-collapsible" open>
