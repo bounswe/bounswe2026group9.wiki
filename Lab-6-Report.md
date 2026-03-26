@@ -1,4 +1,4 @@
-## Link to Test Plan & Coverage Wiki page :
+## Link to Test Plan & Coverage Wiki page : [Test Plan & Coverage](https://github.com/bounswe/bounswe2026group9/wiki/Test-Plan-and-Coverage)
 
 ## Individual Contributions
 
