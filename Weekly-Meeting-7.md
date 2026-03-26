@@ -30,6 +30,6 @@
 - We are working on finding a name for website.
 ---
 ## 📝 **Action Steps**
-This week, we did not take any action steps.
+Every team (backend, web, mobile) take their responsibility to creating their issues.
 
 ***
