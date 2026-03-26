@@ -6,7 +6,7 @@
 
 
 ## Can Emir Bora
-
+- Created Lab report 6 page https://github.com/bounswe/bounswe2026group9/issues/109
 
 ## Faik İhsan Südüpak
 
