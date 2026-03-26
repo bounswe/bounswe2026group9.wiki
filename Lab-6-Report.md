@@ -15,9 +15,6 @@
 
 ## İbrahim Fırat Yoğurtçu
 
-
-## Muhittin Köybaşı
-
 ## Mustafa Koyuncu
 
 
