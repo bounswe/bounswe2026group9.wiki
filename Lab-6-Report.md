@@ -4,6 +4,7 @@
 
 ## Battal Hazar
 - Created 4 new mobile task for MVP Milestone [#111](https://github.com/bounswe/bounswe2026group9/issues/111) [#113](https://github.com/bounswe/bounswe2026group9/issues/113) [#114](https://github.com/bounswe/bounswe2026group9/issues/114)[#115](https://github.com/bounswe/bounswe2026group9/issues/115)
+- Rewieved Test plans.
 
 ## Can Emir Bora
 - Created Lab report 6 page [#109](https://github.com/bounswe/bounswe2026group9/issues/109)
