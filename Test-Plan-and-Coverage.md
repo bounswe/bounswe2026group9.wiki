@@ -2,7 +2,7 @@
 
 ### Testing Strategy
 
-Our project has two main components: a **Python/FastAPI backend** and a **React Native (JavaScript) web frontend**. Each has its own testing strategy tailored to its role.
+Our project has three main components: a **Python/FastAPI backend**, a **React Native (JavaScript) web frontend**, and a **Kotlin Android mobile app**. Each has its own testing strategy tailored to its role.
 
 #### Backend Testing Strategy
 
@@ -59,6 +59,42 @@ The frontend will be built with **React Native for Web** using JavaScript. The t
 | **Notifications** | Notification list renders, unread badge count, mark-as-read interaction |
 | **Navigation & routing** | Deep linking, back navigation, auth guard (redirect to login for protected screens), role-based access (admin panel) |
 | **Error handling** | Network error display, 404/403 screens render, retry mechanism |
+
+#### Mobile Testing Strategy (Kotlin Android — Planned)
+
+The Android app will be built with **Kotlin** using Jetpack Compose for UI. The testing strategy combines **unit tests** for ViewModels and repository logic with **instrumented UI tests** for screen-level validation.
+
+**Test types planned:**
+
+| Type | Purpose | Tool |
+|------|---------|------|
+| **Unit tests** | ViewModel logic, repository data mapping, input validation | JUnit 5 + MockK |
+| **UI tests** | Screen rendering, user interactions, navigation | Jetpack Compose Testing + Espresso |
+| **API integration tests** | Retrofit/OkHttp calls are constructed correctly, responses are parsed, errors handled | JUnit 5 with MockWebServer |
+| **Navigation tests** | Screen transitions, back stack behavior, deep linking | Compose Navigation Testing |
+| **Screenshot tests** | Visual regression detection across UI changes | Paparazzi or Roborazzi |
+
+**Tools & infrastructure (planned):**
+
+- **JUnit 5** as test runner and assertion library
+- **MockK** for mocking dependencies (repositories, API clients)
+- **Jetpack Compose Testing** for UI component tests (`composeTestRule`)
+- **MockWebServer** (OkHttp) for intercepting and mocking backend API responses
+- **Detekt** for static analysis / linting
+- **GitHub Actions CI** — an `android-ci.yml` workflow will be added, triggered on PRs touching `android/**`: checkout → JDK setup → Gradle build → `detekt` → `./gradlew test` → `./gradlew connectedAndroidTest` (emulator)
+
+**Planned test coverage areas:**
+
+| Area | What will be tested |
+|------|---------------------|
+| **Auth screens** | Login form validation, registration form validation, error display from API, successful login stores token in DataStore, redirect to discovery, Google OAuth intent |
+| **Event discovery** | Event list renders from ViewModel state, search input triggers API call, category/temporal filter chips update query, pagination (LazyColumn with load-more), empty state composable, guest vs. authenticated card differences |
+| **Event detail** | Full detail composable renders for auth user, limited preview for guest, private event restricted view, image pager navigation, Going/Bookmark button calls, comment input submission, age gate dialog |
+| **Event creation** | Multi-step form (HorizontalPager or NavHost), required field validation via ViewModel, image picker and preview, category dropdown from API, location picker (Google Maps SDK), draft save vs. publish |
+| **Profile** | Profile screen renders from API, tab switching (upcoming/past events), rating bar display |
+| **Notifications** | Notification list from ViewModel, unread badge, mark-as-read, Firebase push notification handling |
+| **Navigation** | NavHost route transitions, auth guard (redirect to login), deep link intent resolution, back stack |
+| **Offline / error** | No-network snackbar, retry button, 404/403 error screens, loading shimmer |
 
 ---
 
@@ -142,6 +178,23 @@ The frontend is currently in the **design phase** with 9 HTML/CSS mockup templat
 
 **Estimated total: ~58 frontend tests** once implemented.
 
+#### Mobile (Kotlin Android) — Planned
+
+The Android app is currently in the **planning phase**. Tests will be added alongside the Kotlin implementation. Planned test coverage:
+
+| Area | Planned Tests | What will be validated |
+|------|---------------|----------------------|
+| Auth screens | ~10 | Login form validation (empty fields, invalid email), registration validation (password length, matching passwords), error messages from API (409, 401), successful login stores token in DataStore and navigates to discovery, Google OAuth intent launches |
+| Event discovery | ~12 | LazyColumn renders event cards from ViewModel state, search TextField triggers API call with debounce, category/temporal filter chips update ViewModel query, pagination loads next page on scroll, empty state composable shown when no results, guest card vs. auth card field differences |
+| Event detail | ~10 | Full detail screen renders all fields for auth user, limited preview for guest, private event restricted composable, HorizontalPager image carousel, Going/Bookmark buttons call ViewModel actions, comment TextField submits, age gate AlertDialog blocks underage |
+| Event creation | ~8 | Multi-step form navigation (next/back), required field validation errors shown, image picker shows preview, category dropdown populated from API, map location picker works, draft save vs. publish calls correct endpoints |
+| Profile | ~5 | Profile screen renders from ViewModel, tab switching (upcoming/past), rating bar renders correctly, edit profile form submits |
+| Notifications | ~4 | Notification LazyColumn renders, unread badge count updates, mark-as-read calls API, empty state composable |
+| Navigation | ~5 | NavHost routes resolve correctly, auth guard redirects to login, deep link intent opens event detail, back press navigates correctly, admin route blocked for non-admin |
+| Offline / error | ~4 | No-network snackbar shown, retry button re-triggers API call, 404/403 error screens render, loading shimmer during API calls |
+
+**Estimated total: ~58 mobile tests** once implemented.
+
 ---
 
 ### User Acceptance Criteria Mapping
@@ -203,3 +256,17 @@ The MVP is acceptable from a user perspective when these scenarios work end-to-e
 10. **Event creation UI flow**: A logged-in user can navigate to the create event form, fill out all steps (details, date/time, location, images, venue metadata), save as draft, and publish. Validation errors appear for missing required fields.
 
 11. **Responsive layout**: All core pages (discovery, event detail, create event) render correctly on mobile screen widths without horizontal scrolling or broken layout (NFR-08).
+
+#### Mobile (UI-level validation — planned)
+
+12. **Android auth flow**: A user can register, see validation errors, log in, and have their token persisted in DataStore. Reopening the app restores the session. Google OAuth launches the sign-in intent.
+
+13. **Android discovery flow**: A user can scroll through the event list (LazyColumn), search by text, apply category/temporal filter chips, and paginate. Guest users see limited event cards; logged-in users see full cards.
+
+14. **Android event detail flow**: Tapping an event card navigates to the detail screen showing images (HorizontalPager), description, location, host info, comments, and Going/Bookmark buttons. Private events show a restricted view. Age-restricted events show a verification dialog.
+
+15. **Android event creation flow**: A logged-in user can navigate to the create event form, complete all steps, pick images from gallery, select location on map, save as draft, and publish.
+
+16. **Android offline handling**: When the device has no network, a snackbar or error screen is shown with a retry option. Previously loaded data remains visible where possible.
+
+17. **Android native integration**: Push notifications (via Firebase) are received for bookmarked/going event updates. Deep links from notifications open the correct event detail screen.
