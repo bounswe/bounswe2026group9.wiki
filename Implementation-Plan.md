@@ -71,7 +71,6 @@
 - Post comments on event pages, display publicly
 - Rate host (score submission)
 - Host profile page: hosted events (past + upcoming), average rating, contact info respecting privacy settings
-- Attendee rating
 
 ### 9. Notifications
 - In-app notifications sent to bookmarked/going users when event is updated or cancelled
