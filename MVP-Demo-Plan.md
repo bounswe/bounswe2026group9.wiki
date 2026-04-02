@@ -80,6 +80,40 @@ Conclude by summarizing that the demo covered list and map discovery, bookmarkin
 
 ---
 
+## 3. Demo-data Strategy
+
+### User Roles
+We will prepare two authenticated users:
+- **Ece Kaya** as a registered user on the **web application**, acting as the host and event creator.
+- **Emir Demir** as a registered user on the **mobile application**, acting as the attendee and requester.
+
+### Pre-populated State
+We will pre-populate one existing **public bird observation event** in the system so that Ece can discover it in list view and bookmark it immediately without needing to create it during the demo. This event should look relevant but feel broad enough that Ece’s decision to create a more selective private event is believable.
+
+We will also make sure both users are already logged in before the demo starts, and that the mobile app’s map view is centered in an area where Ece’s new private event will appear clearly after creation.
+
+### Live-Creation Data
+During the demo, Ece will create a new private event with all required fields already prepared:
+- title
+- description
+- category
+- start/end date and time
+- private visibility
+- location details
+- uploaded Belgrad Forest image
+- binocular requirement
+
+The event description should support the story of a smaller and more focused bird observation activity. The meeting point will be **M6 Boğaziçi Metro**, and the description should state that the group will continue to **Belgrad Forest by metro**.
+
+### Access-Control Data
+The system must support a private event preview that is visible in discovery results but does not expose full content to unauthorized users. Emir must initially see only the limited preview and the request button. Once Ece approves the request, Emir must be able to view full event details. This approval should trigger an in-app notification.
+
+### Comment and Notification Data
+The comments feature must be enabled on the event page, and notifications must be working for both access requests and comment updates. Emir’s question should be ready to paste quickly:  
+**“I don’t have professional binoculars. Would a basic one be enough?”**
+
+### Finished Event and Rating Data
+To demonstrate host rating without waiting for real event completion, we will pre-populate a **finished bird observation event** associated with Ece’s host profile. Emir should already be eligible to rate that host on the completed event page. This allows the final rating step to be shown instantly and connects the demo to the host profile/rating requirement.
 
 
 ## Role Assignments
