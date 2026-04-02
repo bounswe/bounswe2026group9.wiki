@@ -16,6 +16,7 @@
 ## Muhittin Köybaşı
 - Discussed with the team to select appropriate scenarios for the MVP Demo Plan [#147](https://github.com/bounswe/bounswe2026group9/issues/147)
 - Helped to creation of detailed 8 minute script for the demo day. [#147](https://github.com/bounswe/bounswe2026group9/issues/147)
+- Created and uploaded the demo data strategy. (required users, events etc.) [#147](https://github.com/bounswe/bounswe2026group9/issues/147)
 
 ## Mustafa Koyuncu
 - Discussed with the team to select appropriate scenarios for the MVP Demo Plan [#147](https://github.com/bounswe/bounswe2026group9/issues/147)
