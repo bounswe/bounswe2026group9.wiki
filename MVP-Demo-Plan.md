@@ -20,6 +20,68 @@ After approval, Emir opens the private event again and can now see the full deta
 ---
 
 
+## 2. Script
+
+### 0:00 – 0:20 — Introduction
+**Speaker 1 (Ece / Web Presenter):**  
+Start the demo already authenticated as **Ece Kaya** on the web application and with **Emir Demir** authenticated on the mobile application. Briefly introduce the scenario: Ece will first explore an event, decide it is too crowded, create her own private event, and then manage an attendee request from Emir.
+
+### 0:20 – 1:10 — Web Discovery in List View
+**Speaker 1:**  
+Navigate to the event discovery page in **list view**. Search or scroll to find an existing **bird observation** event. Open its preview and explain that Ece likes the topic but decides not to join because the event seems too crowded and not selective enough. Click **Bookmark** to save it for later.
+
+### 1:10 – 2:40 — Web Event Creation
+**Speaker 1:**  
+Move to the create-event page. Fill in the event details for a new private event:
+- **Title:** Private Weekend Bird Observation Walk
+- **Category:** Bird Observation / Nature
+- **Visibility:** Private
+- **Date:** This weekend
+- **Meeting point:** M6 Boğaziçi Metro
+- **Route detail:** the group goes to Belgrad Forest by metro
+- **Equipment:** Binoculars required
+- **Image:** upload a Belgrad Forest photo
+
+Then publish the event. While doing this, explain that Ece is creating a smaller, more controlled event with clear planning and requirements.
+
+### 2:40 – 3:30 — Mobile Discovery in Map View
+**Speaker 2 (Emir / Mobile Presenter):**  
+Switch to the mobile app already authenticated as **Emir Demir**. Open **map view** and show the newly created private event. Tap the event and show that only limited information is available because it is private. Then tap **Request Access** or **Request to Attend**.
+
+### 3:30 – 4:20 — Web Approval of Access Request
+**Speaker 1:**  
+Return to the web application as Ece. Open the notifications panel or attendee request section. Show Emir’s pending request and click **Accept**. Explain that the host controls who can attend private events.
+
+### 4:20 – 4:50 — Mobile Acceptance Notification
+**Speaker 2:**  
+Go back to the mobile application. Open the notifications page and show that Emir has received an approval notification. Tap the notification or re-open the event.
+
+### 4:50 – 5:40 — Mobile Full Private Event Access
+**Speaker 2:**  
+Open the event details page again. Now show that Emir can see the full content of the private event, including the uploaded photo, route details, meeting point, and binocular requirement.
+
+### 5:40 – 6:20 — Mobile Comment Submission
+**Speaker 2:**  
+Scroll to the comments section and post this comment:  
+**“I don’t have professional binoculars. Would a basic one be enough?”**
+
+### 6:20 – 7:00 — Web Reply to Comment
+**Speaker 1:**  
+On the web application, open the new comment notification or refresh the comments area. Reply with something like:  
+**“Yes, a basic binocular would be enough for this event.”**
+
+### 7:00 – 7:50 — Mobile Host Rating on a Finished Event
+**Speaker 2:**  
+Open a pre-prepared **finished** bird observation event page, assumed to be this same event after completion. Show the host rating section and let Emir submit a rating for Ece. Explain that this demonstrates post-event interaction and host profile feedback.
+
+### 7:50 – 8:00 — Closing
+**Speaker 1:**  
+Conclude by summarizing that the demo covered list and map discovery, bookmarking, private event creation, access requests, notifications, full private-event access after approval, comments, replies, and host rating.
+
+---
+
+
+
 ## Role Assignments
 
 - Web Controller: Muhittin
@@ -32,4 +94,3 @@ After approval, Emir opens the private event again and can now see the full deta
 - Presenter means that person will talk and give details while Controller shows how application works.
 - Controller means that person will control the web/mobil app and interact will buttons/pages etc.
 
-## Demo Data Strategy
