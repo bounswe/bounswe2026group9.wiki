@@ -17,6 +17,7 @@
 
 ## Mustafa Koyuncu
 - Discussed with the team to select appropriate scenarios for the MVP Demo Plan
+- Helped choosing and distributing team roles for the MVP Demo.
 
 
 
