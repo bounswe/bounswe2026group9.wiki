@@ -28,5 +28,5 @@
 - We discussed which tool to use in the deployment of frontend
 ---
 ## 📝 **Action Steps**
-Every team (backend, web, mobile) take their responsibility to creatingi reviewing and merging their issues.
+Every team (backend, web, mobile) take their responsibility to creating, reviewing and merging their issues.
 ***
