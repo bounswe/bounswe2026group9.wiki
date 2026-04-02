@@ -2,8 +2,6 @@
 
 ## Individual Contributions
 
-## Battal Hazar
-
 ## Can Emir Bora
 
 ## Faik İhsan Südüpak
