@@ -20,6 +20,7 @@
     <li><a href="./Elicitation-Questions-Social-Event-Mapper">Elicitation Questions</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies">Team Policies</a></li>
     <li><a href="./Test-Plan-and-Coverage">Test Plan & Coverage</a></li>
+    <li><a href="./MVP-Demo-Plan">MVP Demo Plan</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
