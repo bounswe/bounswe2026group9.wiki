@@ -8,8 +8,6 @@
 
 ## Faik İhsan Südüpak
 
-## İbrahim Fırat Yoğurtçu
-
 ## Muhittin Köybaşı
 
 ## Mustafa Koyuncu
