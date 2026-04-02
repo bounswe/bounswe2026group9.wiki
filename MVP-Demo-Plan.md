@@ -116,7 +116,7 @@ The comments feature must be enabled on the event page, and notifications must b
 To demonstrate host rating without waiting for real event completion, we will pre-populate a **finished bird observation event** associated with Ece’s host profile. Emir should already be eligible to rate that host on the completed event page. This allows the final rating step to be shown instantly and connects the demo to the host profile/rating requirement.
 
 
-## Role Assignments
+## 4. Role Assignments
 
 - Web Controller: Muhittin
 - Web Presenter: Ibrahim
@@ -124,7 +124,8 @@ To demonstrate host rating without waiting for real event completion, we will pr
 - Mobil Controller: Battal
 - Time Keeper: Ihsan
 - Customer Observer: Can Emir
--------
+
+NOTES:
 - Presenter means that person will talk and give details while Controller shows how application works.
 - Controller means that person will control the web/mobil app and interact will buttons/pages etc.
 
