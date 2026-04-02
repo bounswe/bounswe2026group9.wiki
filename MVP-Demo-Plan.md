@@ -1,4 +1,4 @@
-## 4-Role Assignments
+## Role Assignments
 
 - Customer Observer: Can Emir
 - Web Controller: Muhittin
@@ -6,10 +6,3 @@
 - Mobil Presenter: Mustafa
 - Mobil Controller: Battal
 - Time Keeper: Ihsan
-
-## WEB
-
-
-
-
-## MOBIL
