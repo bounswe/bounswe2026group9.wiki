@@ -186,14 +186,15 @@
 
 **FRS-5. Bookmarking and Attendance Intent**
 
-* FRS-5.1. The system shall allow registered users to mark an event as Bookmarked/Interested.
-* FRS-5.2. The system shall allow registered users to mark an event as Going.
+**FRS-5.1.** The system shall allow registered users to bookmark an event for later viewing and notifications.
 
-  * FRS-5.2.1. The system shall allow hosts to define an optional attendee capacity limit.
-  * FRS-5.2.2. The system shall prevent additional users from marking the event as Going once the capacity limit is reached.
-  * FRS-5.2.3. The system shall display the event as full or sold out when capacity is reached.
+**FRS-5.2.** The system shall allow registered users to mark an event as Going.
+- **FRS-5.2.1.** The system shall allow hosts to define an optional attendee capacity limit.
+- **FRS-5.2.2.** The system shall prevent additional users from marking the event as Going once the capacity limit is reached.
+- **FRS-5.2.3.** The system shall display the event as full or sold out when capacity is reached.
 
-* FRS-5.3. The system shall allow users to remove their Bookmarked/Interested or Going status at any time.
+**FRS-5.3.** The system shall allow users to remove their Bookmark or Going status at any time.
+
 
 ---
 
