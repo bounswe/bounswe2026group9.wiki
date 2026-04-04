@@ -120,10 +120,10 @@ To demonstrate host rating without waiting for real event completion, we will pr
 
 - Web Controller: Muhittin
 - Web Presenter: Ibrahim
-- Mobil Presenter: Mustafa
+- Mobil Presenter: Can Emir
 - Mobil Controller: Battal
-- Time Keeper: Ihsan
-- Customer Observer: Can Emir
+- Time Keeper: Mustafa
+- Customer Observer: Ihsan
 
 NOTES:
 - Presenter means that person will talk and give details while Controller shows how application works.
