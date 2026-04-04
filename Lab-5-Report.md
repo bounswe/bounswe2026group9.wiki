@@ -49,12 +49,12 @@ We are completely done with our planning and diagrams. We are ready for implemen
 ## Team Structure and Roles
 
 We chose Option A as :
-- Muhittin - mobil/web, devops
-- İhsan - backend
-- İbrahim -  web, backend
-- Mustafa - mobil, web
-- Battal - mobil, web
-- Can - backend, devops 
+- Muhittin - web, devops
+- İhsan - backend, devops
+- İbrahim -  web
+- Mustafa - mobil
+- Battal - mobil
+- Can - backend, mobil
 
 ## Implementation Plan
 Implementation Plan (MVP + Final Milestone): https://github.com/bounswe/bounswe2026group9/wiki/Implementation-Plan
