@@ -118,12 +118,12 @@ To demonstrate host rating without waiting for real event completion, we will pr
 
 ## 4. Role Assignments
 
-- Web Controller: Muhittin
-- Web Presenter: Ibrahim
+- Web Controller: Ibrahim
+- Web Presenter: Muhittin
 - Mobil Presenter: Can Emir
-- Mobil Controller: Battal
-- Time Keeper: Mustafa
-- Customer Observer: Ihsan
+- Mobil Controller: Ihsan
+- Time Keeper: Battal
+- Customer Observer: Mustafa
 
 NOTES:
 - Presenter means that person will talk and give details while Controller shows how application works.
