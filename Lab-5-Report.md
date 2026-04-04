@@ -50,11 +50,11 @@ We are completely done with our planning and diagrams. We are ready for implemen
 
 We chose Option A as :
 - Muhittin - web, devops
-- İhsan - backend, devops
+- İhsan - backend, devops, mobile
 - İbrahim -  web
-- Mustafa - mobil
-- Battal - mobil
-- Can - backend, mobil
+- Mustafa - mobile
+- Battal - mobile
+- Can - backend, mobile, devops
 
 ## Implementation Plan
 Implementation Plan (MVP + Final Milestone): https://github.com/bounswe/bounswe2026group9/wiki/Implementation-Plan
