@@ -15,11 +15,10 @@ This section contains all artifacts, designs, and reports for our MVP Milestone.
 * **D2. Software Design & UML Diagrams: [Use Case Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Use-Case-Diagram-Final), [Class Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Class-Diagram), [Sequence Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-Final)**
 * **D3. Scenarios and Mockups: [Scenario & Mockup 1](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-1), [Scenario & Mockup 2](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-2), [Scenario & Mockup 3](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-3)**
 * **D4. [Project & Communication Plan](./Project-Plan)** *(Includes RAM and process management)*
-* **D5. [Pre-release Software & Deployment Guide](./Deployment-Guide)** * 🏷️ **Release:** `0.1.0-alpha` (Tag: `mvp-milestone`)
-  * 🐳 Includes Docker build instructions, environment variables, and the automated GitHub Action pipeline for the Android `.apk`.
+* **D5. Pre-release Software
 
 ### Part 2 (D6 - D7)
-* **D6. [Milestone Review](./Milestone-Review)** *(Project status, customer feedback, deliverables evaluation, and test plans)*
+* **D6. [Milestone Review](./Milestone-Review)** 
 * **D7. [Individual Contributions](./Individual-Contributions)**
 
 ---
