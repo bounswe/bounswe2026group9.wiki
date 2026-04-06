@@ -11,8 +11,8 @@ Welcome to the **Social Event Mapper** Wiki! This platform is an interactive, ma
 This section contains all artifacts, designs, and reports for our MVP Milestone. 
 
 ### Part 1 (D1 - D5)
-* **D1. [Software Requirements Specification (SRS)](./Software-Requirements-Specification)**
-* **D2. [Software Design & UML Diagrams](./Software-Design-and-UML)**
+* **D1. [Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2026group9/wiki/Requirements)**
+* **D2. Software Design & UML Diagrams [Use Case Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Use-Case-Diagram-Final) [Class Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Class-Diagram) [Sequence Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-Final)**
 * **D3. [Scenarios and Mockups](./Scenarios-and-Mockups)**
 * **D4. [Project & Communication Plan](./Project-Plan)** *(Includes RAM and process management)*
 * **D5. [Pre-release Software & Deployment Guide](./Deployment-Guide)** * 🏷️ **Release:** `0.1.0-alpha` (Tag: `mvp-milestone`)
