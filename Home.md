@@ -61,10 +61,29 @@ The system enables users to discover nearby social events in real time and allow
 
 ## 👥 Team Members
 
-| [**Can Emir Bora**](./Can-Emir-Bora) | [**Mustafa Koyuncu**](./Mustafa-Koyuncu) | [**Faik İhsan Südüpak**](./Faik-%C4%B0hsan-S%C3%BCd%C3%BCpak) |
-| :---: | :---: | :---: |
-| [**Muhittin Köybaşı**](./Muhittin-K%C3%B6yba%C8%99%C4%B1) | [**İbrahim Fırat Yoğurtçu**](./%C4%B0brahim-F%C4%B1rat-Yo%C4%9Furt%C3%A7u) | [**Battal Hazar**](./Battal-Hazar) |
+<table>
+  <tr>
+    <td align="center">
+      <img width="250" height="1" /><br>
+      <a href="./Can-Emir-Bora"><b>Can Emir Bora</b></a>
+    </td>
+    <td align="center">
+      <img width="250" height="1" /><br>
+      <a href="./Mustafa-Koyuncu"><b>Mustafa Koyuncu</b></a>
+    </td>
+    <td align="center">
+      <img width="250" height="1" /><br>
+      <a href="./Faik-%C4%B0hsan-S%C3%BCd%C3%BCpak"><b>Faik İhsan Südüpak</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="./Muhittin-K%C3%B6yba%C8%99%C4%B1"><b>Muhittin Köybaşı</b></a></td>
+    <td align="center"><a href="./%C4%B0brahim-F%C4%B1rat-Yo%C4%9Furt%C3%A7u"><b>İbrahim Fırat Yoğurtçu</b></a></td>
+    <td align="center"><a href="./Battal-Hazar"><b>Battal Hazar</b></a></td>
+  </tr>
+</table>
 
+---
 
 ![179082aa-f54b-4523-a3a0-7a2c3d546959](https://github.com/user-attachments/assets/3854ff61-8341-4eeb-a6b2-ff2239d18170)
 
