@@ -1,6 +1,6 @@
 # Stakeholder Meeting 1 Notes
 
-**Date:** March 3, 2026  
+**Date:** March 5, 2026  
 **Time:** 14:00 - 15:00  
 **Location:** Online (Zoom) / Boğaziçi University  
 **Attendees:** * **Customer/Stakeholder:** Emre Bektaş (Fictional Urban Community Manager)
