@@ -1,57 +1,64 @@
-# Social Event Mapper
+# 🗺️ Social Event Mapper
 
 **CMPE 354 – Software Engineering | Boğaziçi University | Spring 2026 | Group 9**
 
-## Introduction
-
-**Social Event Mapper** is an interactive, map-based event discovery platform designed to support urban social life.
-The system enables users to discover nearby social events in real time and allows event organizers to publish and manage event information.
-
-The platform focuses on connecting communities and increasing accessibility to concerts, workshops, exhibitions, parties, and other social gatherings. The only focus of the project is not to be an application where classical concerts and theater events are shared, but also to build an open platform where every individual can create their own events.
+Welcome to the **Social Event Mapper** Wiki! This platform is an interactive, map-based event discovery system designed to support urban social life by connecting communities and increasing accessibility to social gatherings of all kinds.
 
 ---
 
-## 🌐 Domain
+## 🚀 MVP Milestone Deliverables (Release 0.1.0-alpha)
 
-Event Discovery & Urban Social Life
+This section contains all artifacts, designs, and reports for our MVP Milestone. 
+
+### Part 1 (D1 - D5)
+* **D1. [Software Requirements Specification (SRS)](./Software-Requirements-Specification)**
+* **D2. [Software Design & UML Diagrams](./Software-Design-and-UML)**
+* **D3. [Scenarios and Mockups](./Scenarios-and-Mockups)**
+* **D4. [Project & Communication Plan](./Project-Plan)** *(Includes RAM and process management)*
+* **D5. [Pre-release Software & Deployment Guide](./Deployment-Guide)** * 🏷️ **Release:** `0.1.0-alpha` (Tag: `mvp-milestone`)
+  * 🐳 Includes Docker build instructions, environment variables, and the automated GitHub Action pipeline for the Android `.apk`.
+
+### Part 2 (D6 - D7)
+* **D6. [Milestone Review](./Milestone-Review)** *(Project status, customer feedback, deliverables evaluation, and test plans)*
+* **D7. [Individual Contributions](./Individual-Contributions)**
 
 ---
+
+## 🌐 Project Overview
+
+**Domain:** Event Discovery & Urban Social Life
+
+The system enables users to discover nearby social events in real time and allows event organizers to publish and manage event information. We aim to build an open platform where every individual can create their own events—from concerts and workshops to private parties and neighborhood gatherings.
+
+**Bridging Effect:** The platform bridges the gap between event organizers and individuals seeking social participation. It promotes inclusivity by enabling access across different communities and urban environments.
+
+---
+
+## 🎯 Core Features & 🛠️ Technical Landscape
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-## 🎯 Core Objectives
-
-- Provide a real-time interactive map interface
-- Enable hosts to publish and manage events
-- Allow users to search events by time window, distance, and category
-- Handle event updates and cancellations efficiently
-- Support public and private event visibility
-- Support archival metadata standards
+### Objectives
+- **Interactive Discovery:** Real-time map interface for users.
+- **Event Management:** Enable hosts to publish, update, and cancel events efficiently.
+- **Advanced Search:** Filter by time window, distance, and category.
+- **Visibility Control:** Support for both public and private events.
+- **Data Standardization:** Support archival metadata standards.
 
 </td>
 <td width="50%" valign="top">
 
-## 🛠️ Technical Challenges
-
-- Geospatial-temporal querying
-- Time-window filtering
-- Distance-based search
-- Handling real-time updates and cancellations
-- Categorical filtering
-- Private event access control (backend-enforced)
-- Archival metadata standardization
+### Technical Challenges
+- **Complex Queries:** Geospatial-temporal querying & distance-based search.
+- **Real-time Handling:** Managing live updates and sudden cancellations.
+- **Security:** Backend-enforced private event access control.
+- **Deployment:** Fully Dockerized deployment with CI/CD for mobile builds.
 
 </td>
 </tr>
 </table>
-
----
-
-## 🌉 Bridging Effect
-
-The platform bridges the gap between event organizers and individuals seeking social participation. It promotes inclusivity by enabling access across different communities and urban environments, making it easier for everyone to discover, create, and join events happening around them.
 
 ---
 
