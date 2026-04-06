@@ -3,8 +3,8 @@
 **Date:** March 5, 2026  
 **Time:** 14:00 - 15:00  
 **Location:** Online (Zoom) / Boğaziçi University  
-**Attendees:** * **Customer/Stakeholder:** Emre Bektaş (Fictional Urban Community Manager)
-* **Group 9 Members:** Can Emir Bora, Mustafa Koyuncu, Faik İhsan Südüpak, Muhittin Köybaşı, İbrahim Fırat Yoğurtçu, Battal Hazar
+**Attendees:** * **Customer/Stakeholder:** Erencem Özbey (Fictional Urban Community Manager)
+* **Group 9 Members:** Can Emir Bora, Faik İhsan Südüpak
 
 ## 📝 Agenda
 1. Understanding the core vision of "Social Event Mapper".
