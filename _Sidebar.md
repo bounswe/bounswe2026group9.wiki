@@ -36,10 +36,10 @@
   <details class="wiki-collapsible" open>
     <summary class="wiki-title">Use Case Diagrams</summary>
     <ul class="wiki-list">
-      <li><a href="./Use-Case-Diagram-1">Use Case Diagram (Initial) - [1]</a></li>
-      <li><a href="./Use-Case-Diagram-2">Use Case Diagram (Initial) - [2]</a></li>
-      <li><a href="./Use-Case-Diagram-3">Use Case Diagram (Initial) - [3]</a></li>
-      <li><a href="./Use-Case-Diagram-Final">Use Case Diagram (Final)</a></li>
+      <li><a href="./Use-Case-Diagram-1">Use Case Diagram - [1]</a></li>
+      <li><a href="./Use-Case-Diagram-2">Use Case Diagram - [2]</a></li>
+      <li><a href="./Use-Case-Diagram-3">Use Case Diagram - [3]</a></li>
+      <li><a href="./Use-Case-Diagram-Final">Use Case Diagram - [FINAL]</a></li>
     </ul>
   </details>
 
@@ -47,7 +47,7 @@
 
   <div class="wiki-title">Class Diagram</div>
   <ul class="wiki-list">
-    <li><a href="./Class-Diagram">Class Diagram</a></li>
+    <li><a href="./Class-Diagram">Class Diagram - [FINAL]</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
@@ -63,13 +63,8 @@
     </ul>
   </details>
 
-  <div class="wiki-title">Design</div>
-  <ul class="wiki-list">
-    <li><a href="./Web-Design">Web Design</a></li>
-  </ul>
 
-
-  <div class="wiki-title">Weekly Meetings</div>
+  <div class="wiki-title">Meetings</div>
   <ul class="wiki-list">
     <li><a href="./Weekly-Meeting-Template">Weekly Meeting Template </a></li>
     <li><a href="./Weekly-Meeting-1">Weekly Meeting 1 (15.02.2026)</a></li>
@@ -80,8 +75,8 @@
     <li><a href="./Weekly-Meeting-6">Weekly Meeting 6 (18.03.2026)</a></li>
     <li><a href="./Weekly-Meeting-7">Weekly Meeting 7 (25.03.2026)</a></li>
     <li><a href="./Weekly-Meeting-8">Weekly Meeting 8 (01.04.2026)</a></li>
-    <li><a href="./UseCaseDiagram-Meeting">Use Case Diagram Meeting (27.02.2026)</a></li>
-    <li><a href="./Customer-Meeting-1">Customer Meeting 1 (18.02.2026)</a></li>
+    <li><a href="./Stakeholder-Meeting">Weekly Meeting (05.03.2026)</a></li>
+    <li><a href="./Customer-Meeting-1">Customer Meeting (18.02.2026)</a></li>
     
   </ul>
 
