@@ -3,7 +3,7 @@
 **Date:** March 5, 2026  
 **Time:** 14:00 - 15:00  
 **Location:** Online (Zoom) / Boğaziçi University  
-**Attendees:** * **Customer/Stakeholder:** Erencem Özbey (Fictional Urban Community Manager)
+**Attendees:** * **Customer/Stakeholder:** Erencem Özbey
 * **Group 9 Members:** Can Emir Bora, Faik İhsan Südüpak
 
 ## 📝 Agenda
