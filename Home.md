@@ -14,7 +14,7 @@ This section contains all artifacts, designs, and reports for our MVP Milestone.
 * **D1. [Software Requirements Specification (SRS)](https://github.com/bounswe/bounswe2026group9/wiki/Requirements)**
 * **D2. Software Design & UML Diagrams: [Use Case Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Use-Case-Diagram-Final), [Class Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Class-Diagram), [Sequence Diagram](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-Final)**
 * **D3. Scenarios and Mockups: [Scenario & Mockup 1](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-1), [Scenario & Mockup 2](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-2), [Scenario & Mockup 3](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-3)**
-* **D4. Project & Communication Plan and Responsibility Assignment Matrix: [Communication Plan](https://github.com/bounswe/bounswe2026group9/wiki/Communication-Plan), [temp](temp), [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group9/wiki/Responsibility-Assignment-Matrix)**
+* **D4. Project & Communication Plan and Responsibility Assignment Matrix: [Communication Plan](https://github.com/bounswe/bounswe2026group9/wiki/Communication-Plan), [Project Plan](https://github.com/bounswe/bounswe2026group9/wiki/Project-Plan), [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group9/wiki/Responsibility-Assignment-Matrix)**
 * **D5. Pre-release Software**
 * **D6. [Milestone Review](./Milestone-Review)** 
 * **D7. [Individual Contributions](./Individual-Contributions)**
