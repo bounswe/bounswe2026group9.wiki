@@ -69,17 +69,17 @@ The system enables users to discover nearby social events in real time and allow
     </td>
     <td align="center">
       <img width="250" height="1" /><br>
-      <a href="./Mustafa-Koyuncu"><b>Mustafa Koyuncu</b></a>
+      <a href="./Faik-%C4%B0hsan-S%C3%BCd%C3%BCpak"><b>Faik İhsan Südüpak</b></a>
     </td>
     <td align="center">
       <img width="250" height="1" /><br>
-      <a href="./Faik-%C4%B0hsan-S%C3%BCd%C3%BCpak"><b>Faik İhsan Südüpak</b></a>
+      <a href="./%C4%B0brahim-F%C4%B1rat-Yo%C4%9Furt%C3%A7u"><b>İbrahim Fırat Yoğurtçu</b></a>
     </td>
   </tr>
   <tr>
     <td align="center"><a href="./Muhittin-K%C3%B6yba%C8%99%C4%B1"><b>Muhittin Köybaşı</b></a></td>
-    <td align="center"><a href="./%C4%B0brahim-F%C4%B1rat-Yo%C4%9Furt%C3%A7u"><b>İbrahim Fırat Yoğurtçu</b></a></td>
     <td align="center"><a href="./Battal-Hazar"><b>Battal Hazar</b></a></td>
+    <td align="center"><a href="./Mustafa-Koyuncu"><b>Mustafa Koyuncu</b></a></td>
   </tr>
 </table>
 
