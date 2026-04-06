@@ -22,6 +22,7 @@
     <li><a href="./Test-Plan-and-Coverage">Test Plan & Coverage</a></li>
     <li><a href="./MVP-Demo-Plan">MVP Demo Plan</a></li>
     <li><a href="./Communication-Plan">Communication Plan</a></li>
+    <li><a href="./Responsibility-Assignment-Matrix">Responsibility Assignment Matrix</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
