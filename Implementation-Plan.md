@@ -52,7 +52,7 @@
 
 ### 9. DevOps, Deployment & Pre-release (Non-Implementation)
 - Fully Dockerized deployment (Backend connected to DB, Frontend consuming API).
-- Configure CI pipeline (lint + test on push) and automated Android APK build via GitHub Actions.
+- Configure CI pipeline (lint + test on push) for backend. Manuel testing, edge-case control for web and mobile Automated Android APK build via GitHub Actions.
 - Publish Pre-release version (`0.1.0-alpha`) - **[Deliverable D5]**
 
 ### 10. Testing & Finalization (Non-Implementation)
@@ -68,7 +68,7 @@
 
 ### 11. Advanced Discovery & Itinerary
 - GPS-based location (with permission prompt) and user-configurable default map area.
-- Quick filters ("Now," "Today," "Weekend") and proximity-based sorting.
+-  More advanced detialed Quick filters (e.g. start-end time)
 - **Multi-Location:** Host adds ordered locations (reorderable). Map displays numbered pins with a route line.
 - Time-based itinerary segments and required equipment listing.
 
@@ -78,13 +78,17 @@
 - User management: Suspend (temporary) or Ban users (prevents write operations).
 - Global rate limiting on event creation (default: 5 events / 7 days).
 
-### 13. Non-Functional & Compliance
+### 13. Fixes & Changes according to Customer Obsrvation Notes
+- We will take very comprehensive notes during the MVP milestone demo from customer reactions, suggestions, words. 
+- We will use these notes to take the project further.
+
+### 14. Non-Functional & Compliance
 - Ensure HTTPS across all communications.
 - Performance optimization (Search response < 2s with 10k events).
 - W3C validity, WCAG 2.1 AA compliance, and OWASP top-10 security checks.
 - Error and key-action logging implementation.
 
-### 14. Comprehensive Testing & NFR Checks (Non-Implementation)
+### 15. Comprehensive Testing & NFR Checks (Non-Implementation)
 - Expand unit and integration tests across all services.
 - **Execute End-to-End Test Scenarios:**
   - Happy path (register to notification).
@@ -93,7 +97,7 @@
   - Strict private event URL bypass prevention.
 - Performance/load testing against NFR thresholds.
 
-### 15. Final Documentation & Handover (Non-Implementation)
+### 16. Final Documentation & Handover (Non-Implementation)
 - Finalize Requirements Document based on feedback.
 - Final Architecture Document (Component diagram, updated DB schema).
 - Complete API Documentation (Swagger/OpenAPI).
