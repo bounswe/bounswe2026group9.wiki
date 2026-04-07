@@ -78,7 +78,7 @@
 - User management: Suspend (temporary) or Ban users (prevents write operations).
 - Global rate limiting on event creation (default: 5 events / 7 days).
 
-### 13. Fixes & Changes according to Customer Obsrvation Notes
+### 13. Fixes & Changes according to Customer Observation Notes
 - We will take very comprehensive notes during the MVP milestone demo from customer reactions, suggestions, words. 
 - We will use these notes to take the project further.
 
