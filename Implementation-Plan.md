@@ -89,7 +89,7 @@
 - Error and key-action logging implementation.
 
 ### 15. Comprehensive Testing & NFR Checks (Non-Implementation)
-- Expand unit and integration tests across all services.
+- Create unit and integration tests for mobile and web. Integrate it with CI pipeline.
 - **Execute End-to-End Test Scenarios:**
   - Happy path (register to notification).
   - Report to Moderation flow.
