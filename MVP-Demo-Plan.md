@@ -4,18 +4,18 @@
 This demo presents an end-to-end event journey across both web and mobile platforms. The story begins with a user discovering an existing event in list view, deciding it is too crowded for their preference, and bookmarking it instead of joining. The same user then creates a new private event with a smaller and more controlled structure. A second user discovers this private event on mobile through map view, sends an access request, gets approved by the host, views the full event details, asks a question in the comments, and later rates the host after attending the event.
 
 ### Users in the Demo
-**Ece Kaya** is the main host user and uses the **web application**. She prefers smaller, more organized nature events and decides to create her own private bird observation event after finding an existing one too crowded.
+**Mehmet Kaya** is the main host user and uses the **web application**. She prefers smaller, more organized nature events and decides to create her own private bird observation event after finding an existing one too crowded.
 
 **Emir Demir** is the attendee user and uses the **mobile application**. He discovers events through the map view, requests access to Ece’s private event, joins after approval, comments on the event page, and later rates the host after the event is completed.
 
 ### User Scenario 1 — Web: Discovery, Bookmarking, and Private Event Creation
-Ece starts in the web application already authenticated. She browses events in **list view** and finds an existing bird observation event. Although the topic is relevant to her interests, she decides not to join because the event seems **too crowded** and does not match the smaller, more controlled experience she wants. Instead of ignoring it, she bookmarks it for future reference. Then she creates her own **private** bird observation event for the weekend. She enters the event details, uploads a Belgrad Forest photo, sets the meeting point as **M6 Boğaziçi Metro**, specifies that the group will go to **Belgrad Forest by metro**, and marks **binoculars as required equipment**.
+Mehmet starts in the web application already authenticated. She browses events in **list view** and finds an existing bird observation event. Although the topic is relevant to her interests, she decides not to join because the event seems **too crowded** and does not match the smaller, more controlled experience she wants. Instead of ignoring it, she bookmarks it for future reference. Then she creates her own **private** bird observation event for the weekend. She enters the event details, uploads a Belgrad Forest photo, sets the meeting point as **M6 Boğaziçi Metro**, specifies that the group will go to **Belgrad Forest by metro**, and marks **binoculars as required equipment**.
 
 ### User Scenario 2 — Mobile: Private Event Discovery and Access Request
-Emir starts on the mobile application already authenticated. He uses **map view** to browse nearby events and discovers Ece’s newly created private event. Since the event is private, he can only see a limited preview and not the full event details. He sends a request to attend. Ece receives the request on the web side and approves it. Emir then receives a mobile notification confirming that he has been accepted.
+Emir starts on the mobile application already authenticated. He uses **map view** to browse nearby events and discovers Ece’s newly created private event. Since the event is private, he can only see a limited preview and not the full event details. He sends a request to attend. Mehmet receives the request on the web side and approves it. Emir then receives a mobile notification confirming that he has been accepted.
 
 ### User Scenario 3 — Mobile and Web: Full Access, Comments, and Host Rating
-After approval, Emir opens the private event again and can now see the full details, including the event description, meeting point, route, uploaded image, and binocular requirement. He asks a question in the comments section: **“I don’t have professional binoculars. Would a basic one be enough?”** Ece receives the comment and replies from the web application. At the end of the demo, Emir opens a completed version of the bird event, assumed to be the same event after it has ended, and rates Ece as the host.
+After approval, Emir opens the private event again and can now see the full details, including the event description, meeting point, route, uploaded image, and binocular requirement. He asks a question in the comments section: **“I don’t have professional binoculars. Would a basic one be enough?”** Mehmet receives the comment and replies from the web application. At the end of the demo, Emir opens a completed version of the bird event, assumed to be the same event after it has ended, and rates Mehmet as the host.
 
 ---
 
@@ -23,12 +23,12 @@ After approval, Emir opens the private event again and can now see the full deta
 ## 2. Script
 
 ### 0:00 – 0:20 — Introduction
-**Speaker 1 (Ece / Web Presenter):**  
-Start the demo already authenticated as **Ece Kaya** on the web application and with **Emir Demir** authenticated on the mobile application. Briefly introduce the scenario: Ece will first explore an event, decide it is too crowded, create her own private event, and then manage an attendee request from Emir.
+**Speaker 1 (Mehmet / Web Presenter):**  
+Start the demo already authenticated as **Mehmet Kaya** on the web application and with **Emir Demir** authenticated on the mobile application. Briefly introduce the scenario: Mehmet will first explore an event, decide it is too crowded, create her own private event, and then manage an attendee request from Emir.
 
 ### 0:20 – 1:10 — Web Discovery in List View
 **Speaker 1:**  
-Navigate to the event discovery page in **list view**. Search or scroll to find an existing **bird observation** event. Open its preview and explain that Ece likes the topic but decides not to join because the event seems too crowded and not selective enough. Click **Bookmark** to save it for later.
+Navigate to the event discovery page in **list view**. Search or scroll to find an existing **bird observation** event. Open its preview and explain that Mehmet likes the topic but decides not to join because the event seems too crowded and not selective enough. Click **Bookmark** to save it for later.
 
 ### 1:10 – 2:40 — Web Event Creation
 **Speaker 1:**  
@@ -42,7 +42,7 @@ Move to the create-event page. Fill in the event details for a new private event
 - **Equipment:** Binoculars required
 - **Image:** upload a Belgrad Forest photo
 
-Then publish the event. While doing this, explain that Ece is creating a smaller, more controlled event with clear planning and requirements.
+Then publish the event. While doing this, explain that Mehmet is creating a smaller, more controlled event with clear planning and requirements.
 
 ### 2:40 – 3:30 — Mobile Discovery in Map View
 **Speaker 2 (Emir / Mobile Presenter):**  
@@ -84,16 +84,16 @@ Conclude by summarizing that the demo covered list and map discovery, bookmarkin
 
 ### User Roles
 We will prepare two authenticated users:
-- **Ece Kaya** as a registered user on the **web application**, acting as the host and event creator.
+- **Mehmet Kaya** as a registered user on the **web application**, acting as the host and event creator.
 - **Emir Demir** as a registered user on the **mobile application**, acting as the attendee and requester.
 
 ### Pre-populated State
-We will pre-populate one existing **public bird observation event** in the system so that Ece can discover it in list view and bookmark it immediately without needing to create it during the demo. This event should look relevant but feel broad enough that Ece’s decision to create a more selective private event is believable.
+We will pre-populate one existing **public bird observation event** in the system so that Mehmet can discover it in list view and bookmark it immediately without needing to create it during the demo. This event should look relevant but feel broad enough that Ece’s decision to create a more selective private event is believable.
 
 We will also make sure both users are already logged in before the demo starts, and that the mobile app’s map view is centered in an area where Ece’s new private event will appear clearly after creation.
 
 ### Live-Creation Data
-During the demo, Ece will create a new private event with all required fields already prepared:
+During the demo, Mehmet will create a new private event with all required fields already prepared:
 - title
 - description
 - category
@@ -106,7 +106,7 @@ During the demo, Ece will create a new private event with all required fields al
 The event description should support the story of a smaller and more focused bird observation activity. The meeting point will be **M6 Boğaziçi Metro**, and the description should state that the group will continue to **Belgrad Forest by metro**.
 
 ### Access-Control Data
-The system must support a private event preview that is visible in discovery results but does not expose full content to unauthorized users. Emir must initially see only the limited preview and the request button. Once Ece approves the request, Emir must be able to view full event details. This approval should trigger an in-app notification.
+The system must support a private event preview that is visible in discovery results but does not expose full content to unauthorized users. Emir must initially see only the limited preview and the request button. Once Mehmet approves the request, Emir must be able to view full event details. This approval should trigger an in-app notification.
 
 ### Comment and Notification Data
 The comments feature must be enabled on the event page, and notifications must be working for both access requests and comment updates. Emir’s question should be ready to paste quickly:  
