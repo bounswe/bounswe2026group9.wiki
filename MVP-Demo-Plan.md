@@ -4,7 +4,7 @@
 This demo presents an end-to-end event journey across both web and mobile platforms. The story begins with a user discovering an existing event in list view, deciding it is too crowded for their preference, and bookmarking it instead of joining. The same user then creates a new private event with a smaller and more controlled structure and shares an invite link to their friends' WhatsApp group. A second user discovers this private event on mobile through map view, sends an access request. The host recognizes the requester's name as a primary school friend and approves them. The attendee then views the full event details, asks a question in the comments, and later rates the host after attending the event.
 
 ### Users in the Demo
-**Mehmet Kaya** is the main host user and uses the **web application**. He prefers smaller, more organized nature events and decides to create her own private bird observation event after finding an existing one too crowded.
+**Mehmet Kaya** is the main host user and uses the **web application**. He prefers smaller, more organized nature events and decides to create his own private bird observation event after finding an existing one too crowded.
 
 **Emir Demir** is the attendee user and uses the **mobile application**. He discovers events through the map view, requests access to Mehmet’s private event, joins after approval, comments on the event page, and later rates the host after the event is completed.
 
@@ -24,7 +24,7 @@ After approval, Emir opens the private event again and can now see the full deta
 
 ### 0:00 – 0:20 — Introduction
 **Speaker 1 (Mehmet / Web Presenter):**  
-Start the demo already authenticated as **Mehmet Kaya** on the web application and with **Emir Demir** authenticated on the mobile application. Briefly introduce the scenario: Mehmet will first explore an event, decide it is too crowded, create her own private event, and then manage an attendee request from Emir.
+Start the demo already authenticated as **Mehmet Kaya** on the web application and with **Emir Demir** authenticated on the mobile application. Briefly introduce the scenario: Mehmet will first explore an event, decide it is too crowded, create his own private event, and then manage an attendee request from Emir.
 
 ### 0:20 – 1:10 — Web Discovery in List View
 **Speaker 1:**  
