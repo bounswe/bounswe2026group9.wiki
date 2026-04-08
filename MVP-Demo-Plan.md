@@ -4,7 +4,7 @@
 This demo presents an end-to-end event journey across both web and mobile platforms. The story begins with a user discovering an existing event in list view, deciding it is too crowded for their preference, and bookmarking it instead of joining. The same user then creates a new private event with a smaller and more controlled structure and shares an invite link to their friends' WhatsApp group. A second user discovers this private event on mobile through map view, sends an access request. The host recognizes the requester's name as a primary school friend and approves them. The attendee then views the full event details, asks a question in the comments, and later rates the host after attending the event.
 
 ### Users in the Demo
-**Mehmet Kaya** is the main host user and uses the **web application**. She prefers smaller, more organized nature events and decides to create her own private bird observation event after finding an existing one too crowded.
+**Mehmet Kaya** is the main host user and uses the **web application**. He prefers smaller, more organized nature events and decides to create her own private bird observation event after finding an existing one too crowded.
 
 **Emir Demir** is the attendee user and uses the **mobile application**. He discovers events through the map view, requests access to Mehmet’s private event, joins after approval, comments on the event page, and later rates the host after the event is completed.
 
