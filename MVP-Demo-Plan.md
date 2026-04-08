@@ -119,8 +119,8 @@ To demonstrate host rating without waiting for real event completion, we will pr
 ## 4. Role Assignments
 
 - Web Controller: Ibrahim
-- Web Presenter: Muhittin
-- Mobil Presenter: Can Emir
+- Web Presenter: Can Emir
+- Mobil Presenter: Muhittin
 - Mobil Controller: Ihsan
 - Time Keeper: Battal
 - Customer Observer: Mustafa
