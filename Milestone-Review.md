@@ -13,7 +13,7 @@ Social Event Mapper reached its MVP milestone as a fully functional, three-platf
 - Used Jetpack Compose for the Android UI throughout rather than the legacy XML view system, which required more initial setup but paid off in cleaner state management with ViewModels.
 - Implemented JWT access + refresh token rotation on the backend so mobile clients can stay authenticated across sessions without re-entering credentials.
 - Separated event status transitions (draft → published → updated / cancelled / ended) into an explicit state machine enforced at the service layer, preventing invalid transitions from reaching the database.
-- Decided to skip automated frontend and mobile tests for the MVP milestone and rely on manual validation of the deployed app; automated test suites (Jest + RTL for web, JUnit + MockK + Compose Testing for Android) are planned for the Final Milestone.
+- Decided to skip automated frontend and mobile tests for the MVP milestone and rely on manual validation of the deployed app; automated test suites (Vitest + React Testing Library for web, JUnit + MockK + Compose Testing for Android) are planned for the Final Milestone.
 
 **Summary of customer feedback received:**
 
