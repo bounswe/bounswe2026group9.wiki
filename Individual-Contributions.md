@@ -4,7 +4,7 @@
 
 ### Can Emir Bora (Backend, Mobile, DevOps, Documentation)
 
-**Responsibilities:** Backend discovery & social APIs (bookmarking, attendance, host profile/ratings), Android mobile integration (auth screens, discovery, notifications, profile, private event flows, MVP polish), frontend bug fixes, CI/CD (Android APK automation), database schema design, demo preparation. Authored all UML diagrams (class, use case, sequence) and compiled all milestone deliverable documents (D1–D7).
+**Responsibilities:** Backend discovery & social APIs (bookmarking, attendance, host profile/ratings), Android mobile integration (auth screens, discovery, notifications, profile, private event flows, MVP polish), frontend bug fixes, CI/CD (Android APK automation), database schema design, demo preparation. Authored all UML diagrams (class, use case [co-authored], sequence) and compiled all milestone deliverable documents (D1–D7).
 
 **Main Contributions:** Backend discovery/social endpoints; Android mobile screens for discovery, auth, notifications, profile; host rating eligibility enforcement; Android APK GitHub Actions workflow; map view security fix; all deliverable documentation.
 
@@ -164,7 +164,7 @@
 
 ### İbrahim Fırat Yoğurtçu (Frontend)
 
-**Responsibilities:** Web frontend feature screens (discovery, event detail with guest/private/age-gate states, notifications, private invite/access flow, error pages, my events dashboard), requirements readability improvements, initial web design mockups.
+**Responsibilities:** Web frontend feature screens (discovery, event detail with guest/private/age-gate states, notifications, private invite/access flow, error pages, my events dashboard), requirements readability improvements, initial web design mockups. Co-authored the use case diagram.
 
 **Main Contributions:** Event discovery page with search/filters/pagination; event detail page with all access control states; private event invite & access request UI; notifications page; my events dashboard; error pages (404, access denied, underage).
 
@@ -221,9 +221,9 @@
 
 ### Muhittin Köybaşı (Frontend)
 
-**Responsibilities:** Frontend project initialization (Prettier, ESLint, design tokens), web API client and session management, full auth flow (login/register/logout), event creation and image upload flow, host profile page, profile settings page, root README.
+**Responsibilities:** Frontend project initialization (Prettier, ESLint, design tokens), web API client and session management, full auth flow (login/register/logout), event creation and image upload flow, host profile page, profile settings page, root README, Co-authored the use case diagram, demo preparation.
 
-**Main Contributions:** Bootstrapped the entire Next.js frontend project; implemented web API client, session store, and auth flow; built the 7-step event creation wizard with image upload and publish; host profile and profile settings pages; root README with full setup instructions.
+**Main Contributions:** Bootstrapped the entire Next.js frontend project; implemented web API client, session store, and auth flow; built the 7-step event creation wizard with image upload and publish; host profile and profile settings pages; root README with full setup instructions; frontend bug fixes.
 
 **Significant Issues:**
 
@@ -247,7 +247,7 @@
 - [#192](https://github.com/bounswe/bounswe2026group9/pull/192): feat/frontend/profile-settings-page
 - [#222](https://github.com/bounswe/bounswe2026group9/pull/222): docs(readme): Add root project setup guide
 
-**Additional Information:** The API client and session management layer he built (#135) became the shared foundation used by every other frontend contributor. The 16 automated Vitest tests (auth/routing layer) were built on top of the session infrastructure he established.
+**Additional Information:** The API client and session management layer he built (#135) became the shared foundation used by every other frontend contributor. The 16 automated Vitest tests (auth/routing layer) were built on top of the session infrastructure he established. He also became the part of the demo prep and presentation.
 
 **All Issues (assigned):**
 
@@ -278,7 +278,6 @@
 | [#191](https://github.com/bounswe/bounswe2026group9/pull/191) | feat(frontend): Add public host profile page |
 | [#192](https://github.com/bounswe/bounswe2026group9/pull/192) | feat/frontend/profile-settings-page |
 | [#222](https://github.com/bounswe/bounswe2026group9/pull/222) | docs(readme): Add root project setup guide |
-
 ---
 
 ### Battal Hazar (Mobile)
