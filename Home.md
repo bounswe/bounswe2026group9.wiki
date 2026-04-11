@@ -10,13 +10,13 @@ Welcome to the **Social Event Mapper** Wiki! This platform is an interactive, ma
 
 This section contains all artifacts, designs, and reports for our MVP Milestone. 
 
-## Software Requirements Specification
+## D1. Software Requirements Specification
 
 - [Software Requirement Specification](https://github.com/bounswe/bounswe2026group9/wiki/Requirements)
 - [Elicitation Questions](https://github.com/bounswe/bounswe2026group9/wiki/Elicitation-Questions-Social-Event-Mapper)
 - [Glossary Page](https://github.com/bounswe/bounswe2026group9/wiki/Glossary-Page)
 
-## Software Design (UML Diagrams)
+## D2. Software Design (UML Diagrams)
 
 ### Class Diagram
 
@@ -39,13 +39,13 @@ This section contains all artifacts, designs, and reports for our MVP Milestone.
 - [Sequence Diagram 6](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-6)
 - [Sequence Diagram Complete](https://github.com/bounswe/bounswe2026group9/wiki/Sequence-Diagram-Final)
 
-## Scenarios and Mockups
+## D3. Scenarios and Mockups
 
 - [Scenario 1](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2026group9/wiki/Scenario-3)
 
-## Project Plan, Communication Plan, Responsibility Assignment Matrix
+## D4. Project Plan, Communication Plan, Responsibility Assignment Matrix
 
 - [Project Implementation Plan](https://github.com/bounswe/bounswe2026group9/wiki/Implementation-Plan)
 - [Project Test Plan](https://github.com/bounswe/bounswe2026group9/wiki/Test-Plan-and-Coverage)
@@ -53,15 +53,15 @@ This section contains all artifacts, designs, and reports for our MVP Milestone.
 - [Team Policies](https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies)
 - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group9/wiki/Responsibility-Assignment-Matrix)
 
-## Pre-release Version of Software
+## D5. Pre-release Version of Software
 
 - [Software Release](https://github.com/bounswe/bounswe2026group9/releases/tag/mvp-milestone)
 
-## Milestone Review
+## D6. Milestone Review
 
 - [Milestone Review](./Milestone-Review)
 
-## Individual Contributions
+## D7. Individual Contributions
 
 - [Individual Contributions](./Individual-Contributions)
 
