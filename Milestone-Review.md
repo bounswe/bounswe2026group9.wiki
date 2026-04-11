@@ -77,8 +77,8 @@ Six question clusters produced the clearest signal for requirements:
 
 **Feature delivery status:**
 
-| Feature Area | Web | Mobile | Backend | Notes |
-|---|---|---|---|---|
+| Feature Area | Web | Mobile | Backend | 
+|---|---|---|---|
 | Auth & User Management (register, login, JWT, refresh, email verification, Google OAuth, account lockout) | ✅ | ✅ | ✅ | |
 | Event Creation & Lifecycle (7-step form, draft/publish/update/cancel/end, venue metadata, equipment) | ✅ | ✅ | ✅ | |
 | Image Upload & Management (upload, carousel, delete, 10-image limit, resize) | ✅ | ✅ | ✅ | |
