@@ -60,6 +60,8 @@
 | [#214](https://github.com/bounswe/bounswe2026group9/issues/214) | [BUG] fix(mobile): MVP polish — multiple UX and bug fixes |
 | [#216](https://github.com/bounswe/bounswe2026group9/issues/216) | [BUG] Fix no restriction on giving rating to host |
 | [#218](https://github.com/bounswe/bounswe2026group9/issues/218) | Create Android .apk automation as wanted in MVP Milestone |
+| [#145](https://github.com/bounswe/bounswe2026group9/issues/145) | Create All Issues Including Final Milestone |
+| [#147](https://github.com/bounswe/bounswe2026group9/issues/147) | Create MVP Milestone Demo Plan |
 
 **Pull Requests (authored):**
 
@@ -138,6 +140,8 @@
 | [#154](https://github.com/bounswe/bounswe2026group9/issues/154) | Apply non-blocking backend improvements |
 | [#170](https://github.com/bounswe/bounswe2026group9/issues/170) | [Mobile] Implement comments and host profile UI |
 | [#185](https://github.com/bounswe/bounswe2026group9/issues/185) | [Mobile] Implement error pages (404, access denied, underage warning) |
+| [#145](https://github.com/bounswe/bounswe2026group9/issues/145) | Create All Issues Including Final Milestone |
+| [#147](https://github.com/bounswe/bounswe2026group9/issues/147) | Create MVP Milestone Demo Plan |
 
 **Pull Requests (authored):**
 
@@ -206,6 +210,7 @@
 
 | # | Title |
 |---|-------|
+| [#21](https://github.com/bounswe/bounswe2026group9/pull/21) | fix: Fix the bug issue template syntax error |
 | [#104](https://github.com/bounswe/bounswe2026group9/pull/104) | feat: Add web design mockup pages for all screens |
 | [#163](https://github.com/bounswe/bounswe2026group9/pull/163) | feat(frontend): Implement event discovery page |
 | [#169](https://github.com/bounswe/bounswe2026group9/pull/169) | feat: Implement event detail page, shared interaction state, nested comments |
@@ -257,6 +262,8 @@
 | [#177](https://github.com/bounswe/bounswe2026group9/issues/177) | Implement Host Profile Page with Rating on Web |
 | [#178](https://github.com/bounswe/bounswe2026group9/issues/178) | Implement My Profile Settings Page on Web |
 | [#220](https://github.com/bounswe/bounswe2026group9/issues/220) | Create README and Building/Running Instructions |
+| [#85](https://github.com/bounswe/bounswe2026group9/issues/85) | Create MVP + Final Milestone Implementation Plan Page |
+| [#147](https://github.com/bounswe/bounswe2026group9/issues/147) | Create MVP Milestone Demo Plan |
 
 **Pull Requests (authored):**
 
@@ -264,6 +271,7 @@
 |---|-------|
 | [#134](https://github.com/bounswe/bounswe2026group9/pull/134) | feat: Initialize frontend project with linting, formatting, and design tokens |
 | [#135](https://github.com/bounswe/bounswe2026group9/pull/135) | feat: Implement frontend API client and session management |
+| [#139](https://github.com/bounswe/bounswe2026group9/pull/139) | feat/frontend/init |
 | [#162](https://github.com/bounswe/bounswe2026group9/pull/162) | feat/frontend/web-auth-flow |
 | [#164](https://github.com/bounswe/bounswe2026group9/pull/164) | feat/frontend/event-creation-flow |
 | [#168](https://github.com/bounswe/bounswe2026group9/pull/168) | fix(frontend): Move event editor routes off events path |
@@ -304,6 +312,7 @@
 | [#111](https://github.com/bounswe/bounswe2026group9/issues/111) | [Mobile] Implement API client and session storage |
 | [#114](https://github.com/bounswe/bounswe2026group9/issues/114) | [Mobile] Implement create-event, draft event and edit event flow |
 | [#115](https://github.com/bounswe/bounswe2026group9/issues/115) | [Mobile] Implement image upload in event publish flow and edit/cancel buttons |
+| [#85](https://github.com/bounswe/bounswe2026group9/issues/85) | Create MVP + Final Milestone Implementation Plan Page |
 
 **Pull Requests (authored):**
 
