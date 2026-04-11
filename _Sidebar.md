@@ -24,6 +24,10 @@
     <li><a href="./Communication-Plan">Communication Plan</a></li>
     <li><a href="./Responsibility-Assignment-Matrix">Responsibility Assignment Matrix</a></li>
     <li><a href="./MVP-Test-Reports">MVP Test Execution Reports</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Milestone-Review">MVP Milestone Review</a></li>
+    <li><a href="./MVP-Individual-Contributions">MVP Individual Contributions</a></li>
+    
+
   </ul>
 
   <details class="wiki-collapsible" open>
