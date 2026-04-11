@@ -299,13 +299,13 @@ Additional automated coverage (event discovery, event detail, creation flow, not
 
 | Type | Purpose | Tool |
 |------|---------|------|
-| **Component tests** | Individual UI components render with correct props and conditional logic | Jest + React Testing Library |
+| **Component tests** | Individual UI components render with correct props and conditional logic | Vitest + React Testing Library |
 | **User interaction tests** | Simulate user actions (click, type, submit) and verify resulting UI changes | React Testing Library (`fireEvent` / `userEvent`) |
 | **Navigation tests** | Screen transitions work correctly (e.g., login → discovery, event card → detail) | Next.js routing test utilities |
-| **API integration tests** | API calls are made with correct parameters, responses are handled, errors are displayed | Jest with MSW (Mock Service Worker) |
-| **Snapshot tests** | Catch unintended UI regressions across updates | Jest snapshots |
+| **API integration tests** | API calls are made with correct parameters, responses are handled, errors are displayed | Vitest with MSW (Mock Service Worker) |
+| **Snapshot tests** | Catch unintended UI regressions across updates | Vitest snapshots |
 
-**Planned CI:** A `frontend-ci.yml` workflow will be added — triggered on PRs touching `frontend/**`: checkout → Node.js setup → `npm install` → `eslint` → `jest --coverage`.
+**Planned CI:** A `frontend-ci.yml` workflow will be added — triggered on PRs touching `frontend/**`: checkout → Node.js setup → `npm install` → `eslint` → `vitest --coverage`.
 
 ##### Mobile Testing Strategy (Kotlin Android — MVP: Manual; Automated: Final Milestone)
 
@@ -453,7 +453,7 @@ All tests currently implemented and passing. Organized by feature area:
 
 ##### Frontend (Next.js) — MVP: 16 automated + manual validation | Additional automation: Final Milestone
 
-For the MVP, the auth and routing layer has 16 Vitest tests covering login, registration, protected routes, guest-only routes, and session management. All other feature flows (event discovery, detail, creation, notifications) were validated manually on the deployed application after each feature was merged. Additional automated test infrastructure (Jest + React Testing Library + MSW + `frontend-ci.yml`) will be introduced in the Final Milestone.
+For the MVP, the auth and routing layer has 16 Vitest tests covering login, registration, protected routes, guest-only routes, and session management. All other feature flows (event discovery, detail, creation, notifications) were validated manually on the deployed application after each feature was merged. Additional automated test infrastructure (Vitest + React Testing Library + MSW + `frontend-ci.yml`) will be introduced in the Final Milestone.
 
 **Estimated additional automated test total for Final Milestone: ~42 tests (total ~58)**
 
