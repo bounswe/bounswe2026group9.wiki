@@ -1,4 +1,4 @@
-📅 **Date - Time**: 2026-04-01 21:30<br>
+📅 **Date - Time**: 2026-04-08 21:30<br>
 📍 **Location**: Google Meets <br>
 ⏳ **Duration**:  60 Minutes <br>
 
