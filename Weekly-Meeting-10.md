@@ -29,5 +29,7 @@
 - Discussed on Ihsan's  AI integrated event creation bot.
 ---
 ## 📝 **Action Steps**
-Every team (backend, web, mobile) take their responsibility to creating, reviewing and merging their issues.
-***
+| Action | Assignee | Deadline |
+| :--- | :--- | :--- |
+| Create all discussed issues during meeting | Can Emir BORA | 2026-04-15 23:59 |
+| Create detailed issue for AI integrated event creation bot | Faik İhsan SÜDÜPAK | 2026-03-21 23:59 |
