@@ -9,6 +9,7 @@
 
 ### Can Emir Bora
 - Created lab report 8, Use of Standards and Project Retrospective pages on wiki as template 
+- Detaily reviewed the Use of Standards page created by Muhittin and attanded discussion of what to chose [#239](https://github.com/bounswe/bounswe2026group9/issues/239)
 
 ### Faik İhsan Südüpak
 
