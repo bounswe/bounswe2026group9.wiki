@@ -161,7 +161,7 @@ The team held **two separate customer meetings** that gave contradictory answers
 - **Customer Meeting 1 (February 18, TA meeting, 4 members present):** Q3.3.1 answer — *"Private events should be visible to everyone, but details should not be shown."* This directly matches the final implementation.
 - **Stakeholder Meeting 1 (March 5, 2 members present):** Q2 answer — *"The event should be completely invisible on the map."* This directly contradicts the February 18 answer.
 
-The team ultimately followed the February 18 TA meeting answer, which was architecturally correct (visible with limited preview). However, this contradiction was never formally resolved in a documented decision. The two meetings produced different answers because they had different attendees (4 vs. 2 team members) and different interviewees (TA vs. external stakeholder Erencem Özbey). This represents a gap in requirement consolidation: when two elicitation sources conflict, the team should explicitly document which answer is authoritative and why.
+The team ultimately followed the February 18 TA meeting answer, which was architecturally correct (visible with limited preview). However, this contradiction was never formally resolved in a documented decision. The two meetings produced different answers because they had different attendees (4 vs. 2 team members) and different interviewees. This represents a gap in requirement consolidation: when two elicitation sources conflict, the team should explicitly document which answer is authoritative and why.
 
 ### 3.10 Private Event Flow Was More Complex Than Planned
 
