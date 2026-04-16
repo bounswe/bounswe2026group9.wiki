@@ -23,6 +23,8 @@
 ### Muhittin Köybaşı
 - Explored and decided which standards are being used for our project. [#239](https://github.com/bounswe/bounswe2026group9/issues/239)
 - Opened the required issues to be able to use the decided standards. [#254](https://github.com/bounswe/bounswe2026group9/issues/254), [#251](https://github.com/bounswe/bounswe2026group9/issues/251), [#249](https://github.com/bounswe/bounswe2026group9/issues/249), [#247](https://github.com/bounswe/bounswe2026group9/issues/247) and [#243](https://github.com/bounswe/bounswe2026group9/issues/243)
+- Detaily reviewed the Project Retrospective page created by Ibrahim and suggested a few changes during the discussion [#253](https://github.com/bounswe/bounswe2026group9/issues/253)
+
 
 ### Mustafa Koyuncu
 - Reviewed and inspected the suggested standard norms for our project by Muhittin. [#239](https://github.com/bounswe/bounswe2026group9/issues/239)
