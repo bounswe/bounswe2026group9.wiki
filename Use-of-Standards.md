@@ -1,5 +1,3 @@
-# Use of Standards
-
 In Social Event Mapper, standards are important because the system is built around structured event data, time-sensitive workflows, map-based discovery, and interactive web/mobile clients. Instead of defining everything in a project-specific way, we chose widely accepted standards that improve interoperability, consistency, accessibility, and maintainability.
 
 This page explains the standards that are most relevant to our project, why we selected them, and how we plan to integrate them into the system.
