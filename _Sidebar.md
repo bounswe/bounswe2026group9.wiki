@@ -26,8 +26,8 @@
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Test-Reports">MVP Test Execution Reports</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Milestone-Review">MVP Milestone Review</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Individual-Contributions">MVP Individual Contributions</a></li>
-    
-
+    <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Project-Retrospective">Project Retrospective</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Use-of-Standards">Use of Standards</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
