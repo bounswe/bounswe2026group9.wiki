@@ -154,24 +154,16 @@ Several deployment issues were discovered only in the final 48 hours, not during
 
 The common thread: **production-only issues** that only appeared when running against EC2. Earlier deployment of even a minimal skeleton would have surfaced all of these at low cost.
 
-### 3.9 Two Contradictory Customer Meetings on Private Event Visibility
 
-The team held **two separate customer meetings** that gave contradictory answers to the same question:
-
-- **Customer Meeting 1 (February 18, TA meeting, 4 members present):** Q3.3.1 answer — *"Private events should be visible to everyone, but details should not be shown."* This directly matches the final implementation.
-- **Stakeholder Meeting 1 (March 5, 2 members present):** Q2 answer — *"The event should be completely invisible on the map."* This directly contradicts the February 18 answer.
-
-The team ultimately followed the February 18 TA meeting answer, which was architecturally correct (visible with limited preview). However, this contradiction was never formally resolved in a documented decision. The two meetings produced different answers because they had different attendees (4 vs. 2 team members) and different interviewees. This represents a gap in requirement consolidation: when two elicitation sources conflict, the team should explicitly document which answer is authoritative and why.
-
-### 3.10 Private Event Flow Was More Complex Than Planned
+### 3.9 Private Event Flow Was More Complex Than Planned
 
 The dual access mechanism (token-based invites AND user-initiated access requests, each with independent state machines) took significantly more time than scoped. Edge cases — host self-accept rejection, `max_uses` enforcement, idempotent acceptance, separate state for invite vs. request — were not anticipated during planning. Both backend and UI required multiple iterations.
 
-### 3.11 Backend Test Suite Required Mid-Sprint Refactoring
+### 3.10 Backend Test Suite Required Mid-Sprint Refactoring
 
 The test suite grew organically and became slow enough to impact productivity. Issue #133 required restructuring the pyramid, adding autouse cleanup fixtures, and adding CI sharding — all mid-sprint work that interrupted feature delivery.
 
-### 3.12 Frontend Init Had a Duplicate PR That Confused the History
+### 3.11 Frontend Init Had a Duplicate PR That Confused the History
 
 PR #139's merge comment confirms: *"Since the init branch wasn't merged separately, this PR brings both #134 and #135 into main together."* PR #134 (frontend init) and PR #135 (session management) were developed in sequence on related branches, but because #134 was never cleanly merged, #139 re-applied both. This left the git history with two apparent init PRs and confused the baseline state for subsequent contributors.
 
@@ -200,11 +192,7 @@ The Team Policies specify that the assignee does not close their own issue. In p
 
 Lab 8 report shows all Individual Contributions sections empty at lab time (only Can Emir Bora had written his). This pattern of last-minute documentation — visible across several lab reports — concentrates documentation work at the most stressful times and reduces its quality.
 
-### 4.6 Stakeholder Meeting Had Limited Team Coverage
-
-The only documented stakeholder meeting (March 5) had just **2 of 6 team members** present (Can Emir Bora and Faik İhsan Südüpak). The frontend and mobile leads who would implement the requirements were not present. The requirement divergence described in §3.9 (private event visibility) might have been clarified earlier had more team members been present with direct context.
-
-### 4.7 Code Review Quality Was Good But Inconsistent Between Phases
+### 4.6 Code Review Quality Was Good But Inconsistent Between Phases
 
 During the implementation phase (March–April), code reviews were substantive — reviewers caught real issues (N+1 queries, security gaps, missing guest/auth field differentiation). During the planning phase (stub-app, Lab 5), reviews were effectively absent — authors merged their own PRs with one-line comments. The team's review culture improved significantly once stakes were higher, but earlier discipline would have set better habits.
 
