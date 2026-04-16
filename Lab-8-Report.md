@@ -6,6 +6,8 @@
 ## Individual Contributions
 
 ### Battal Hazar
+- Created detailed new subissues for final milestone , Mobile part [#159](https://github.com/bounswe/bounswe2026group9/issues/159) [#160](https://github.com/bounswe/bounswe2026group9/issues/160)
+- Reviewed Use of Standards and Project Retrospective pages on wiki
 
 ### Can Emir Bora
 - Created lab report 8, Use of Standards and Project Retrospective pages on wiki as template 
