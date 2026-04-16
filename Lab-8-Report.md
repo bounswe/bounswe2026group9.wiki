@@ -14,6 +14,8 @@
 - Created all issues discussed for final milestone and created all sub-issued related (Issues ranging from #224 - #241 except #239)
 
 ### Faik İhsan Südüpak
+- Created new chatbot issue
+- The deployment rerouted from aws to azure
 
 ### İbrahim Fırat Yoğurtçu
 - Reviewed all project artifacts (issues, PRs, meeting notes, lab reports, milestone deliverables) to fill the Project Retrospective wiki page, covering what went well, what went badly, process/technical reflection, lessons learned, and gaps to address before the Final Milestone. [#253](https://github.com/bounswe/bounswe2026group9/issues/253)
