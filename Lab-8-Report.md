@@ -8,6 +8,7 @@
 ### Battal Hazar
 
 ### Can Emir Bora
+- Created lab report 8, Use of Standards and Project Retrospective pages on wiki as template 
 
 ### Faik İhsan Südüpak
 
