@@ -23,5 +23,5 @@
 - Opened the required issues to be able to use the decided standards. [#254](https://github.com/bounswe/bounswe2026group9/issues/254), [#251](https://github.com/bounswe/bounswe2026group9/issues/251), [#249](https://github.com/bounswe/bounswe2026group9/issues/249), [#247](https://github.com/bounswe/bounswe2026group9/issues/247) and [#243](https://github.com/bounswe/bounswe2026group9/issues/243)
 
 ### Mustafa Koyuncu
-
+- Reviewed and inspected the suggested standard norms for our project by Muhittin. [#239](https://github.com/bounswe/bounswe2026group9/issues/239)
 
