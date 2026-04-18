@@ -86,6 +86,7 @@
     <li><a href="./Weekly-Meeting-10">Weekly Meeting 10 (15.04.2026)</a></li>
     <li><a href="./Stakeholder-Meeting">Stakeholder Meeting (05.03.2026)</a></li>
     <li><a href="./Customer-Meeting-1">Customer Meeting (18.02.2026)</a></li>
+    <li><a href="./Customer-Meeting-2">Customer Meeting 2 (18.04.2026)</a></li>
     
   </ul>
 
