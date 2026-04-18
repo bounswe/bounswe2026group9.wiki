@@ -1,8 +1,8 @@
 📅 **Date - Time**: 18.04.2026 <br>
 📍 **Location**: Online <br>
 ⏳ **Duration**: ~40 <br>
-🗣️ Communicator: İbrahim Fırat <br>
-📝 Note Takers: İbrahim Fırat Yoğurtçu
+🗣️ Communicator: Can Emir Bora<br>
+📝 Note Takers: İbrahim Fırat Yoğurtçu, Muhittin Köybaşı
 
 ---
 ## 👥 **Participants**
