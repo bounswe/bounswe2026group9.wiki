@@ -87,6 +87,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ### Battal Hazar
 - Created acceptance test example TC-ACC-DISC-MOB-01.
+- Rewieved Requirements Review and Acceptance Test Strategy pages.
 ### Can Emir Bora
 - Created Lab Report 9 Page on wiki sidebar
 - Wrote Requirements Review and put it on [Lab Report 9](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report) 
