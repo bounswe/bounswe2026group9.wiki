@@ -58,7 +58,7 @@
 
 ## Example Acceptance Tests
 
-### **AC01 - Battal**
+### **AT01 - Battal**
 
 | Field | Description |
 |---|---|
@@ -77,62 +77,28 @@
 
 ---
 
-### **AC02 - Can Emir**
+### **AT02 - Can Emir**
+# Acceptance Test Case — Accessibility-Aware Discovery & Notification
 
-| Field | Value |
+| Field | Description |
 |---|---|
+| **Test Case ID** | TC-ACC-DISCOVERY-01 |
 | **Title** | Wheelchair user discovers a nearby event today, bookmarks it, and is notified when it changes |
-| **Priority** | High |
-| **Module** | Discovery + Bookmark + Notifications |
-| **Type** | Acceptance / Validation (Level 3) |
-| **Performed by** | Customer in customer environment (production web + Android release build) |
-| **Requirements** | FRU-2.1, FRU-3.1.1, FRU-4.1, FRS-3.1.3, FRS-4.3.2, FRS-4.3.3, FRS-5.1, FRS-7.1, NFR-01, NFR-04 |
-| **Automated** | No (manual; backend filters covered by automated tests) |
+| **Priority** | Critical |
+| **Related Requirements** | FRU-2.1, FRU-2.1.1, FRU-3.1.1, FRU-4.1, FRS-3.1.3, FRS-4.2.1, FRS-4.2.2, FRS-4.3.2, FRS-4.3.3, FRS-5.1, FRS-7.1, FRS-7.2, FRS-10.1, FRS-10.3, NFR-01, NFR-03, NFR-04, NFR-06 |
+| **Preconditions** | Production backend and web/mobile clients deployed over HTTPS. Database seeded with ≥ 10,000 published events. One target public event "Inclusive Jazz Night" exists today near Boğaziçi University with `wheelchair_access = true`. One private event exists hosted by a different user. Test account "Aylin" registered, signed out, and with no existing bookmarks. |
+| **Test Data** | Filters: `quick_filter = today`, `wheelchair_access = true`, `radius_km = 5`. GPS: (41.0855, 29.0510). Aylin credentials. Private event ID for backend probe. |
+| **Test Steps** | 1. As guest on the mobile app, tap any event card on the discovery list. 2. Sign in as Aylin and apply `quick_filter = today`, `wheelchair_access = true`, `radius_km = 5` from current GPS. 3. Open the first result ("Inclusive Jazz Night") and tap Bookmark. 4. Sign in to the web client with the same account and open the bookmarks list. 5. Have the host edit the event title. 6. Have the host cancel the event. 7. Using Aylin's token, send `GET /events/{private_event_id}` directly to the backend. 8. After the event's `end_datetime` passes, reopen the discovery list and the host's profile page. |
+| **Expected Result** | 1. Guest is redirected to sign-in; no event detail is shown. 2. Response returns within 2 seconds; every result is today, wheelchair-accessible, and within 5 km; results are sorted by ascending distance; the target event appears first. 3. Bookmark is saved successfully. 4. The bookmark appears on the web client. 5. Aylin receives an in-app update notification within 60 seconds. 6. Aylin receives an in-app cancellation notification within 60 seconds. 7. Backend returns HTTP 403 or 404 with no private fields in the body; entire session uses HTTPS only. 8. The event no longer appears in default discovery results but is visible on the host's profile under "Past events". |
+| **Actual Result** | *(to be filled by tester at execution)* |
+| **Status** | *(Pass / Fail — to be filled by tester)* |
+| **Defect ID** | *(linked issue ID if failed)* |
+| **Notes** | Single end-to-end scenario covering four requirement families (discovery, access control, bookmark + notifications, archiving) and four NFRs (latency at scale, transport security, private-event enforcement, dataset size) in one user journey. Performed by the customer in the customer environment, matching the strategy's black-box, requirements-based, scenario-driven, end-to-end approach. Steps 1 and 7 are blocking on failure (security invariants); step 2 latency and steps 5–6 propagation time are negotiable within agreed tolerance per Section 12. |
 
-#### Description
-Verify that a registered user can find an accessible event near her, view its details only after sign-in, bookmark it, and receive a notification when the host edits or cancels it — within the agreed performance and security limits.
-
-#### Pre-conditions
-- Production system reachable over HTTPS.
-- DB seeded with ≥ 10 000 published events.
-- One target event exists today, near Boğaziçi University, `wheelchair_access = true`, public.
-- One private event exists, hosted by a different user.
-- Test account "Aylin" registered and signed out.
-
-#### Test Data
-- Filters: `quick_filter = today`, `wheelchair = true`, `radius_km = 5`, GPS = (41.0855, 29.0510).
-- Aylin's bearer token (after sign-in).
-
-#### Steps
-
-| # | Step | Expected |
-|---|---|---|
-| 1 | As guest, tap any event card on Discovery | Redirected to sign-in (no detail shown) |
-| 2 | Sign in as Aylin and apply the filters above | Results return in ≤ 2 s; every result is today, wheelchair-accessible, within 5 km, sorted by ascending distance; target event appears first |
-| 3 | Open target event detail and tap Bookmark | Bookmark saved; visible in bookmarks on web client too |
-| 4 | Host edits the event title | In-app notification arrives within 60 s |
-| 5 | Host cancels the event | Cancellation notification arrives within 60 s |
-| 6 | With Aylin's token, `GET /events/{private_event_id}` | HTTP 403/404, no private fields in response |
-| 7 | Wait until target event's `end_datetime` passes | Event removed from default discovery; still visible on host's profile under Past events |
-
-#### Expected Result
-All seven steps pass. Failure of step 1, 6, or 7 is blocking; deviations on step 2 latency or step 4–5 propagation time are negotiable within agreed tolerance.
-
-#### Actual Result
-*(filled by tester at execution)*
-
-#### Post-condition
-Aylin's bookmark removed, test events cleaned up, account left signed out.
-
-#### Status
-Pass / Fail — *(filled by tester)*
-
-#### Notes
-Single test covers four requirement families (discovery, access control, bookmark+notifications, archiving) and three NFRs (latency NFR-01, scale NFR-06, transport NFR-03 + private-event enforcement NFR-04) in one user journey, executed in the customer environment per the lecture's acceptance-testing definition.
 
 ---
 
-### **AC03 - Mustafa**
+### **AT03 - Mustafa**
 
 | Field | Description |
 |---|---|
@@ -151,7 +117,7 @@ Single test covers four requirement families (discovery, access control, bookmar
 
 ---
 
- ### **AC04 - İbrahim Fırat Yoğurtçu**
+ ### **AT04 - İbrahim Fırat Yoğurtçu**
 
 | Field | Description |
 |---|---|
@@ -170,7 +136,7 @@ Single test covers four requirement families (discovery, access control, bookmar
 
 ---
 
-### **AC06 - Muhittin Köybaşı**
+### **AT06 - Muhittin Köybaşı**
 
 | Field | Value |
 |---|---|
