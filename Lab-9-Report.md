@@ -67,6 +67,22 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
+### TC-ACC-DISC-MOB-01
+
+| Field | Description |
+|---|---|
+| Test Case ID | TC-ACC-DISC-MOB-01 |
+| Title | Mobile Advanced Discovery Filtering |
+| Priority | High |
+| Related Requirements | FRU-2 / FRS-4, NFR-01, NFR-08 |
+| Preconditions | The mobile app is installed and connected to the deployed backend. The user is logged in as a Registered User. The test database contains events with different categories, locations, dates, and accessibility values. |
+| Test Data | Category: Music; Date: Today; Radius: 5 km; Accessibility: Wheelchair accessible; User location: seeded test location; Dataset: normal dataset or 10,000-event dataset for performance verification. |
+| Test Steps | 1. Open the mobile application. <br> 2. Log in as a registered user. <br> 3. Navigate to the Discovery screen. <br> 4. Apply category filter: Music. <br> 5. Apply date filter: Today. <br> 6. Apply distance radius: 5 km. <br> 7. Enable wheelchair accessibility filter. <br> 8. Submit the search/filter request. <br> 9. Observe the returned event list and ordering. |
+| Expected Result | The system displays only events matching all selected filters. Events outside the selected radius, category, time window, or accessibility condition are not shown. Results are ordered according to distance/ranking rules. The mobile UI remains usable and responsive. Search results are returned within 2 seconds when tested against the required dataset. |
+| Actual Result | To be filled during execution. |
+| Status | To be filled as Pass/Fail. |
+| Defect ID | To be filled if the test fails. |
+| Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
 ## Individual Contributions
 
 ### Battal Hazar
