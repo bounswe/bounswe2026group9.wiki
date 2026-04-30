@@ -138,17 +138,20 @@ Acceptance tests will be implemented using different tools depending on the targ
 | Web end-to-end acceptance tests | Playwright | Automate browser-based user workflows such as login, event creation, discovery, bookmarking, Going status, comments, and notifications |
 | Backend/API acceptance checks | Pytest with FastAPI TestClient or HTTP client | Verify backend-enforced behavior such as validation, authentication, private event access control, and recommendation privacy |
 | Performance and load tests | k6 or Locust | Verify search response time, 10,000-event dataset behavior, and server error rate |
-| Mobile acceptance tests | Manual scenario checklist or Android Compose UI tests | Verify native Android flows that Playwright cannot directly test |
+| Mobile end-to-end acceptance tests | Maestro | Automate native Android user workflows such as login, discovery, event details, bookmarking, Going status, notifications, and mobile-specific navigation |
 | Mobile responsive web checks | Playwright device emulation | Verify that the web frontend works correctly on mobile screen sizes |
 | Logging and reliability checks | Backend logs, Pytest results, and performance test reports | Verify structured logging, request timing, and HTTP 5xx rate |
 
 Playwright will be the primary tool for web-based end-to-end acceptance testing. It will simulate real user workflows through the browser and compare expected behavior with actual behavior.
 
+Maestro will be used for native Android end-to-end acceptance testing. It will automate mobile user flows directly on an emulator or physical Android device, including authentication, discovery, event interaction, notifications, and navigation.
+
 Pytest will be used for backend acceptance checks where UI testing alone is not sufficient, especially for access control, privacy, validation, and API-level behavior.
 
 Performance requirements will be verified using k6 or Locust because they require measurable response times and load conditions.
 
-Native Android acceptance testing will be handled separately through manual execution or Android Compose UI tests. Playwright may be used for mobile viewport testing of the web frontend, but it will not test the native Android application directly.
+Playwright may also be used for mobile viewport testing of the web frontend, but native Android acceptance testing will be handled with Maestro.
+
 
 ---
 
