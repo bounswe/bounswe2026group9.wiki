@@ -129,7 +129,30 @@ Acceptance tests should be executed in an environment close to production.
 
 ---
 
-## 6. Acceptance Criteria
+## 6. Test Implementation Tools
+
+Acceptance tests will be implemented using different tools depending on the target platform and requirement type.
+
+| Test Area | Tool | Purpose |
+|---|---|---|
+| Web end-to-end acceptance tests | Playwright | Automate browser-based user workflows such as login, event creation, discovery, bookmarking, Going status, comments, and notifications |
+| Backend/API acceptance checks | Pytest with FastAPI TestClient or HTTP client | Verify backend-enforced behavior such as validation, authentication, private event access control, and recommendation privacy |
+| Performance and load tests | k6 or Locust | Verify search response time, 10,000-event dataset behavior, and server error rate |
+| Mobile acceptance tests | Manual scenario checklist or Android Compose UI tests | Verify native Android flows that Playwright cannot directly test |
+| Mobile responsive web checks | Playwright device emulation | Verify that the web frontend works correctly on mobile screen sizes |
+| Logging and reliability checks | Backend logs, Pytest results, and performance test reports | Verify structured logging, request timing, and HTTP 5xx rate |
+
+Playwright will be the primary tool for web-based end-to-end acceptance testing. It will simulate real user workflows through the browser and compare expected behavior with actual behavior.
+
+Pytest will be used for backend acceptance checks where UI testing alone is not sufficient, especially for access control, privacy, validation, and API-level behavior.
+
+Performance requirements will be verified using k6 or Locust because they require measurable response times and load conditions.
+
+Native Android acceptance testing will be handled separately through manual execution or Android Compose UI tests. Playwright may be used for mobile viewport testing of the web frontend, but it will not test the native Android application directly.
+
+---
+
+## 7. Acceptance Criteria
 
 A feature is accepted if:
 
@@ -146,7 +169,7 @@ A feature is accepted if:
 
 ---
 
-## 7. Requirement Traceability
+## 8. Requirement Traceability
 
 | Requirement Area | Covered Features |
 |---|---|
@@ -171,7 +194,7 @@ FRS-9.1 and FRS-9.2 reporting are excluded because reporting and admin tooling a
 
 ---
 
-## 8. Test Case Documentation Format
+## 9. Test Case Documentation Format
 
 Each acceptance test case should include:
 
@@ -192,7 +215,7 @@ Each acceptance test case should include:
 
 ---
 
-## 9. Regression Testing Strategy
+## 10. Regression Testing Strategy
 
 Regression testing will be performed after major changes, especially after:
 
@@ -226,7 +249,7 @@ The regression set should include:
 
 ---
 
-## 10. Defect Reporting Strategy
+## 11. Defect Reporting Strategy
 
 If an acceptance test fails, a defect report must be created.
 
@@ -251,7 +274,7 @@ Defects must be reproducible and traceable.
 
 ---
 
-## 11. Acceptance Decision Criteria
+## 12. Acceptance Decision Criteria
 
 The system can be accepted if:
 
