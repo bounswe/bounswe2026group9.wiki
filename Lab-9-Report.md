@@ -67,7 +67,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
-### **AT01 - Battal **
+### **AC01 - Battal **
 
 | Field | Description |
 |---|---|
@@ -84,7 +84,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
 
-### **AT02 - Can Emir**
+### **AC02 - Can Emir**
 
 | Field | Value |
 |---|---|
@@ -137,18 +137,33 @@ Pass / Fail — *(filled by tester)*
 #### Notes
 Single test covers four requirement families (discovery, access control, bookmark+notifications, archiving) and three NFRs (latency NFR-01, scale NFR-06, transport NFR-03 + private-event enforcement NFR-04) in one user journey, executed in the customer environment per the lecture's acceptance-testing definition.
 
+AC-03
+
+| Field | Description |
+|---|---|
+| Test Case ID | TC-ACC-EVT-MOB-03 |
+| Title | Private Event Creation for Unregistered User |
+| Priority | High |
+| Related Requirements | Event Creation & User Authentication |
+| Preconditions | The application is installed on the target Android device. The user "Ali Kaymaz" does not have an existing account in the database. The application is in a fresh state and not logged in. |
+| Test Data | User Email: ali.kaymaz@boun.edu.tr; Password: BounRunner2024!; Title: Boğaziçi Running Club: Sprint Session; Description: A private fast-paced sprint for club members from Aşiyan to Karaköy; Start: Aşiyan; End: Karaköy; Visibility: Private; Category: Sports / Sprinting. |
+| Test Steps | 1. Launch the application and select the “Create Event” button. <br> 2. Select the “Sign Up” option and enter the test email, password, and contact visibility settings. <br> 3. Sign in using the newly created credentials. <br> 4. Open the sidebar menu and select the “Create Event” option. <br> 5. Enter the Event Title, Description, Start Time, and Duration. <br> 6. Upload an Event Image from the device gallery. <br> 7. Enter "Bebek" as the start point and "Sarıyer" as the end point. <br> 8. Select the "Sports/Sprint" category and toggle the visibility setting to "Private." <br> 9. Click the button to finalize the event creation. |
+| Expected Result | The system prevents access initially and requires sign-up. Account creation redirects to the Log In page. Authentication leads to the main interface. The form accepts all data and provides an image preview. The system calculates and displays the suggested route. Upon submission, a success message is displayed. The event status is marked as “Published,” and it is visible in "My Events" but not in public search. |
+| Actual Result | To be filled during execution. |
+| Status | To be filled as Pass/Fail. |
+| Defect ID | To be filled if the test fails. |
+| Notes | This test validates the full end-to-end flow from registration to private event publishing for a new student user. |
 
 ## Individual Contributions
 
 ### Battal Hazar
-- Created acceptance test example AT-01.
+- Created acceptance test example TC-ACC-DISC-MOB-01.
 - Rewieved Requirements Review and Acceptance Test Strategy pages.
 
 ### Can Emir Bora
 - Created Lab Report 9 Page on wiki sidebar
 - Wrote Requirements Review and put it on [Lab Report 9](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report) 
 - Reviewed Data Strategy and Acceptance Testing Strategy Pages
-- Created acceptance test example AT-02.
 
 ### Faik İhsan Südüpak
 
