@@ -67,7 +67,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
-### **AC01 - Battal **
+### **AT01 - Battal **
 
 | Field | Description |
 |---|---|
@@ -84,7 +84,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
 
-### **AC02 - Can Emir**
+### **AT02 - Can Emir**
 
 | Field | Value |
 |---|---|
@@ -141,13 +141,14 @@ Single test covers four requirement families (discovery, access control, bookmar
 ## Individual Contributions
 
 ### Battal Hazar
-- Created acceptance test example TC-ACC-DISC-MOB-01.
+- Created acceptance test example AT-01.
 - Rewieved Requirements Review and Acceptance Test Strategy pages.
 
 ### Can Emir Bora
 - Created Lab Report 9 Page on wiki sidebar
 - Wrote Requirements Review and put it on [Lab Report 9](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report) 
 - Reviewed Data Strategy and Acceptance Testing Strategy Pages
+- Created acceptance test example AT-02.
 
 ### Faik İhsan Südüpak
 
