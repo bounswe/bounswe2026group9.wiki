@@ -75,6 +75,8 @@
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
 
+---
+
 ### **AC02 - Can Emir**
 
 | Field | Value |
@@ -128,6 +130,8 @@ Pass / Fail — *(filled by tester)*
 #### Notes
 Single test covers four requirement families (discovery, access control, bookmark+notifications, archiving) and three NFRs (latency NFR-01, scale NFR-06, transport NFR-03 + private-event enforcement NFR-04) in one user journey, executed in the customer environment per the lecture's acceptance-testing definition.
 
+---
+
 ### **AC03 - Mustafa**
 
 | Field | Description |
@@ -145,6 +149,8 @@ Single test covers four requirement families (discovery, access control, bookmar
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates the full end-to-end flow from registration to private event publishing for a new student user. |
 
+---
+
  ### **AC04 - İbrahim Fırat Yoğurtçu**
 
 | Field | Description |
@@ -161,6 +167,26 @@ Single test covers four requirement families (discovery, access control, bookmar
 | Status | To be filled as Pass/Fail. |
 | Defect ID | To be filled if the test fails. |
 | Notes | This test simultaneously validates UI-level enforcement (Steps 4, 6) and backend-level enforcement (Step 7), as the Acceptance Testing Strategy requires both layers to enforce capacity. Should be included in regression after any change to the Going / capacity / event-detail flows. Can be automated with Playwright for the UI steps and an authenticated `request.post()` for the API bypass step. |
+
+---
+
+### **AC06 - Muhittin Köybaşı**
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-WEB-ACC-06 |
+| Title | Suggested Discovery Filter Based on Previous Attendance |
+| Priority | High |
+| Related Requirements | FRS-4, FRS-7, Committee Feature: Suggested Discovery Filter |
+| Preconditions | L3 scenario seed is loaded. The seeded user has previous attendance history in one interest cluster. Future events from multiple categories exist. User is not logged in at the start of the test. |
+| Test Data | Seeded user: `user_42@example.com`. Attendance history: sports-related events. Dataset: 10,000 seeded events with sport, music, tech, and food clusters. |
+| Test Steps | 1. Open the web application. 2. Log in as `user_42@example.com`. 3. Navigate to the Discovery page. 4. Open the filter panel. 5. Select the `Suggested` filter. 6. Apply the filter. 7. Observe the first page of discovery results. 8. Open the first suggested event detail page. |
+| Expected Result | The Discovery page displays suggested events based on the user’s previous attendance history. Sports-related events are prioritized over unrelated categories. The first suggested event detail page opens successfully. Private, cancelled, ended, or unauthorized events are not exposed in the suggested results. |
+| Actual Result | To be filled during execution |
+| Status | Pass/Fail |
+| Defect ID | To be filled if failed |
+| Notes | This test is executed with Playwright using the L3 scenario seed. Screenshot and trace are attached as evidence in the Playwright report. |
+
 
 ## Individual Contributions
 
