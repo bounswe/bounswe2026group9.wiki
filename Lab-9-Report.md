@@ -67,7 +67,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
-### **AC01 - Battal **
+### **AC01 - Battal**
 
 | Field | Description |
 |---|---|
@@ -154,7 +154,7 @@ Single test covers four requirement families (discovery, access control, bookmar
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates the full end-to-end flow from registration to private event publishing for a new student user. |
 
- ### **AC04 - İbrahim Fırat Yoğurtçu **
+ ### **AC04 - İbrahim Fırat Yoğurtçu**
 
 | Field | Description |
 |---|---|
