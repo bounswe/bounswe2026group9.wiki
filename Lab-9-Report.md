@@ -178,6 +178,8 @@ Single test covers four requirement families (discovery, access control, bookmar
 ### İbrahim Fırat Yoğurtçu
 - Opened issue [#267](https://github.com/bounswe/bounswe2026group9/issues/267) for the Data Strategy deliverable.            
 - Defined the project's data strategy and authored the [Data Strategy](https://github.com/bounswe/bounswe2026group9/wiki/Data-Strategy) wiki page. [#267](https://github.com/bounswe/bounswe2026group9/issues/267)  
+- Created acceptance test example [TC-ACC-EVENT-CAPACITY-01](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report#ac04---i%CC%87brahim-f%C4%B1rat-yo%C4%9Furt%C3%A7u) covering capacity enforcement on the Going action (UI FULL badge + disabled CTA, plus backend 409 on direct API bypass), traced to FRU-3 / FRS-5 / FRS-6 / NFR-04.
+
 ### Muhittin Köybaşı
 
 ### Mustafa Koyuncu
