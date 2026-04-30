@@ -83,11 +83,68 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 | Status | To be filled as Pass/Fail. |
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
+
+### AC02
+
+| Field | Value |
+|---|---|
+| **Test Case ID** | TC_ACC_01 |
+| **Title** | Wheelchair user discovers a nearby event today, bookmarks it, and is notified when it changes |
+| **Priority** | High |
+| **Module** | Discovery + Bookmark + Notifications |
+| **Type** | Acceptance / Validation (Level 3) |
+| **Performed by** | Customer in customer environment (production web + Android release build) |
+| **Requirements** | FRU-2.1, FRU-3.1.1, FRU-4.1, FRS-3.1.3, FRS-4.3.2, FRS-4.3.3, FRS-5.1, FRS-7.1, NFR-01, NFR-04 |
+| **Automated** | No (manual; backend filters covered by automated tests) |
+
+#### Description
+Verify that a registered user can find an accessible event near her, view its details only after sign-in, bookmark it, and receive a notification when the host edits or cancels it — within the agreed performance and security limits.
+
+#### Pre-conditions
+- Production system reachable over HTTPS.
+- DB seeded with ≥ 10 000 published events.
+- One target event exists today, near Boğaziçi University, `wheelchair_access = true`, public.
+- One private event exists, hosted by a different user.
+- Test account "Aylin" registered and signed out.
+
+#### Test Data
+- Filters: `quick_filter = today`, `wheelchair = true`, `radius_km = 5`, GPS = (41.0855, 29.0510).
+- Aylin's bearer token (after sign-in).
+
+#### Steps
+
+| # | Step | Expected |
+|---|---|---|
+| 1 | As guest, tap any event card on Discovery | Redirected to sign-in (no detail shown) |
+| 2 | Sign in as Aylin and apply the filters above | Results return in ≤ 2 s; every result is today, wheelchair-accessible, within 5 km, sorted by ascending distance; target event appears first |
+| 3 | Open target event detail and tap Bookmark | Bookmark saved; visible in bookmarks on web client too |
+| 4 | Host edits the event title | In-app notification arrives within 60 s |
+| 5 | Host cancels the event | Cancellation notification arrives within 60 s |
+| 6 | With Aylin's token, `GET /events/{private_event_id}` | HTTP 403/404, no private fields in response |
+| 7 | Wait until target event's `end_datetime` passes | Event removed from default discovery; still visible on host's profile under Past events |
+
+#### Expected Result
+All seven steps pass. Failure of step 1, 6, or 7 is blocking; deviations on step 2 latency or step 4–5 propagation time are negotiable within agreed tolerance.
+
+#### Actual Result
+*(filled by tester at execution)*
+
+#### Post-condition
+Aylin's bookmark removed, test events cleaned up, account left signed out.
+
+#### Status
+Pass / Fail — *(filled by tester)*
+
+#### Notes
+Single test covers four requirement families (discovery, access control, bookmark+notifications, archiving) and three NFRs (latency NFR-01, scale NFR-06, transport NFR-03 + private-event enforcement NFR-04) in one user journey, executed in the customer environment per the lecture's acceptance-testing definition.
+
+
 ## Individual Contributions
 
 ### Battal Hazar
 - Created acceptance test example TC-ACC-DISC-MOB-01.
 - Rewieved Requirements Review and Acceptance Test Strategy pages.
+
 ### Can Emir Bora
 - Created Lab Report 9 Page on wiki sidebar
 - Wrote Requirements Review and put it on [Lab Report 9](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report) 
