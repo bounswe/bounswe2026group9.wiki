@@ -67,7 +67,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
-### **AC01**
+### **AC01 - Battal **
 
 | Field | Description |
 |---|---|
@@ -84,7 +84,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
 
-### **AC02**
+### **AC02 - Can Emir**
 
 | Field | Value |
 |---|---|
