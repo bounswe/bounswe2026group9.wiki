@@ -67,7 +67,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
-### TC-ACC-DISC-MOB-01
+### AC01
 
 | Field | Description |
 |---|---|
