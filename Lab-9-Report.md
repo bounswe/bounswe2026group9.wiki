@@ -135,6 +135,25 @@
 
 ---
 
+### **AT05 - Faik İhsan Südüpak**
+
+| Field | Description |
+|---|---|
+| Test Case ID | TC-ACC-EVT-LIFECYCLE-05 |
+| Title | Event Edit and Cancellation Lifecycle Enforcement |
+| Priority | High |
+| Related Requirements | FRU-1.1.3, FRU-1.1.3.1, FRU-1.1.3.2, FRS-2.3.1, FRS-2.3.2, FRS-2.3.3, FRS-2.3.4, FRS-1.2.2, NFR-02 |
+| Preconditions | The web application is connected to the deployed backend over HTTPS. The host account is registered, signed in, and is the creator of two published public events: Event A "Bebek Sahil Yürüyüşü" starts in 24 hours, and Event B "Kadıköy Açık Mikrofon" started 30 minutes ago and is currently ongoing. A second registered user "Aylin" has bookmarked both events. The discovery seed contains additional unrelated events for context. |
+| Test Data | Event A: future-start, fully editable; Event B: ongoing, time and location fields locked; Title change for Event A: "Bebek Sahil Yürüyüşü — Updated Time"; New start time attempted for Event B: +2 hours from current; Cancellation reason for Event A: "Venue unavailable due to weather". |
+| Test Steps | 1. Log in as the host and open Event A's edit page. <br> 2. Change Event A's title and save the change. <br> 3. Reopen Event A's detail page and confirm the new title is visible. <br> 4. Open Event B's edit page and attempt to change its start time and location. <br> 5. Return to Event A and select Cancel Event from the host menu, confirming with the cancellation reason. <br> 6. Log in as Aylin on a separate session, open the Discovery page, and search for events. <br> 7. As Aylin, open the cancelled Event A's detail page directly via its URL. |
+| Expected Result | In Step 2 the title update is saved successfully and a confirmation is shown. In Step 3 the new title appears on Event A's detail page. In Step 4 the start-time and location fields are read-only or the save is rejected with a clear "Cannot modify time or location after the event has started" message, while non-locked fields such as description remain editable. In Step 5 Event A transitions to the Cancelled state and the host receives a confirmation. In Step 6 Event A no longer appears in Aylin's discovery results within 60 seconds, while Event B and unrelated events still appear normally. In Step 7 Event A's detail page is still accessible and clearly displays a "Cancelled" label together with the cancellation reason. |
+| Actual Result | To be filled during execution. |
+| Status | To be filled as Pass/Fail. |
+| Defect ID | To be filled if the test fails. |
+| Notes | This test validates the host-side event lifecycle rules — specifically that pre-start edits are allowed, post-start time and location edits are blocked, and cancellation removes the event from discovery within the NFR-02 propagation window while keeping the detail page accessible with a clear cancellation label so previously interested users can still see the final status. |
+
+---
+
 ### **AT06 - Muhittin Köybaşı**
 
 | Field | Value |
@@ -166,6 +185,8 @@
 - Created acceptance test example TC-ACC-DISCOVERY-01 / AT02.
 
 ### Faik İhsan Südüpak
+- Created acceptance test example TC-ACC-EVT-LIFECYCLE-05 (AT05) covering host-side event edit and cancellation lifecycle rules — pre-start edit allowed, post-start time/location lock, and discovery removal within the NFR-02 window while the detail page remains accessible with a "Cancelled" label.
+- Fully completed issue 149 and pr 265 opened ci passed
 
 ### İbrahim Fırat Yoğurtçu
 - Opened issue [#267](https://github.com/bounswe/bounswe2026group9/issues/267) for the Data Strategy deliverable.            
