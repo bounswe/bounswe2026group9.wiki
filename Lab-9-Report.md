@@ -78,7 +78,6 @@
 ---
 
 ### **AT02 - Can Emir**
-# Acceptance Test Case — Accessibility-Aware Discovery & Notification
 
 | Field | Description |
 |---|---|
