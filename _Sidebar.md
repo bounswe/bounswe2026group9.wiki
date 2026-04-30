@@ -28,6 +28,7 @@
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Individual-Contributions">MVP Individual Contributions</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Project-Retrospective">Project Retrospective</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Use-of-Standards">Use of Standards</a></li>
+    <li><a href="./Data-Strategy">Data Strategy</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
