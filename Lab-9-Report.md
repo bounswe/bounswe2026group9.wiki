@@ -58,15 +58,6 @@
 
 ### Acceptance Test AT-01 — Accessibility-Aware Event Discovery & Bookmark Lifecycle
 
-> **Format:** Lecture-style acceptance test following the 6-stage process
-> (define → plan → derive → run → negotiate → accept/reject).
-> **Level:** Acceptance / Validation (V-Model top level).
-> **Performed by:** Customer (Bounswe course staff acting as product owner) in the
-> customer environment (production deployment at `thesocialeventmapper.social` and the
-> released Android build), not by the development team on the dev site.
-
----
-
 #### 1. Acceptance Criteria
 
 The system passes AT-01 if and only if **all** of the following hold for a representative
