@@ -164,12 +164,13 @@
 | Related Requirements | FRS-4, FRS-7, Committee Feature: Suggested Discovery Filter |
 | Preconditions | L3 scenario seed is loaded. The seeded user has previous attendance history in one interest cluster. Future events from multiple categories exist. User is not logged in at the start of the test. |
 | Test Data | Seeded user: `user_42@example.com`. Attendance history: sports-related events. Dataset: 10,000 seeded events with sport, music, tech, and food clusters. |
-| Test Steps | 1. Open the web application. 2. Log in as `user_42@example.com`. 3. Navigate to the Discovery page. 4. Open the filter panel. 5. Select the `Suggested` filter. 6. Apply the filter. 7. Observe the first page of discovery results. 8. Open the first suggested event detail page. |
+| Test Steps | 1. Open the web application.<br>2. Log in as `user_42@example.com`.<br>3. Navigate to the Discovery page.<br>4. Open the filter panel.<br>5. Select the `Suggested` filter.<br>6. Apply the filter.<br>7. Observe the first page of discovery results.<br>8. Open the first suggested event detail page. |
 | Expected Result | The Discovery page displays suggested events based on the user’s previous attendance history. Sports-related events are prioritized over unrelated categories. The first suggested event detail page opens successfully. Private, cancelled, ended, or unauthorized events are not exposed in the suggested results. |
 | Actual Result | To be filled during execution |
 | Status | Pass/Fail |
 | Defect ID | To be filled if failed |
 | Notes | This test is executed with Playwright using the L3 scenario seed. Screenshot and trace are attached as evidence in the Playwright report. |
+
 
 
 ## Individual Contributions
@@ -194,6 +195,9 @@
 - Created acceptance test example [TC-ACC-EVENT-CAPACITY-01](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report#ac04---i%CC%87brahim-f%C4%B1rat-yo%C4%9Furt%C3%A7u) covering capacity enforcement on the Going action (UI FULL badge + disabled CTA, plus backend 409 on direct API bypass), traced to FRU-3 / FRS-5 / FRS-6 / NFR-04.
 
 ### Muhittin Köybaşı
+- Defined the project's Acceptance Testing Strategy and authored the related wiki page. [#266](https://github.com/bounswe/bounswe2026group9/issues/266)
+- Reviewed the Requirement's Review part and Data Strategy. [#267](https://github.com/bounswe/bounswe2026group9/issues/267)
+- Created acceptance test example TC-WEB-ACC-06 / AT06.
 
 ### Mustafa Koyuncu
 - Created acceptance test example: TC-ACC-EVT-MOB-03
