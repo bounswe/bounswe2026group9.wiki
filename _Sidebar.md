@@ -29,7 +29,7 @@
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Project-Retrospective">Project Retrospective</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Use-of-Standards">Use of Standards</a></li>
     <li><a href="./Data-Strategy">Data Strategy</a></li>
-    <li><a href="./Acceptance-Testing Strategy">Acceptance-Testing Strategy</a></li>
+    <li><a href="./Acceptance Testing Strategy">Acceptance-Testing Strategy</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
