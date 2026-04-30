@@ -100,6 +100,7 @@
     <li><a href="./Lab-6-Report">Lab 6 Report (26/03/2026)</a></li>
     <li><a href="./Lab-7-Report">Lab 7 Report (02/04/2026)</a></li>
     <li><a href="./Lab-8-Report">Lab 8 Report (16/04/2026)</a></li>
+    <li><a href="./Lab-9-Report">Lab 9 Report (30/04/2026)</a></li>
   </ul>
 
 </div>
