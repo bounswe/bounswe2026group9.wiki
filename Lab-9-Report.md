@@ -78,7 +78,8 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 ### Faik İhsan Südüpak
 
 ### İbrahim Fırat Yoğurtçu
-
+- Opened issue [#267](https://github.com/bounswe/bounswe2026group9/issues/267) for the Data Strategy deliverable.            
+- Defined the project's data strategy and authored the Data Strategy wiki page. [#267](https://github.com/bounswe/bounswe2026group9/issues/267)  
 ### Muhittin Köybaşı
 
 ### Mustafa Koyuncu
