@@ -61,6 +61,7 @@
 ### Battal Hazar
 
 ### Can Emir Bora
+- Wrote Requirements Review and put it on [Lab Report 9](https://github.com/bounswe/bounswe2026group9/wiki/Lab-9-Report) 
 
 ### Faik İhsan Südüpak
 
