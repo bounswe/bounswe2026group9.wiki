@@ -137,7 +137,7 @@ Pass / Fail — *(filled by tester)*
 #### Notes
 Single test covers four requirement families (discovery, access control, bookmark+notifications, archiving) and three NFRs (latency NFR-01, scale NFR-06, transport NFR-03 + private-event enforcement NFR-04) in one user journey, executed in the customer environment per the lecture's acceptance-testing definition.
 
-### **AC03 - Mustafa **
+### **AC03 - Mustafa**
 
 | Field | Description |
 |---|---|
