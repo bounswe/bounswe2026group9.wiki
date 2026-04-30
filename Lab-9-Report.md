@@ -67,7 +67,7 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 
 ## Example Acceptance Tests
 
-### AC01
+### **AC01**
 
 | Field | Description |
 |---|---|
@@ -84,11 +84,10 @@ Our test data strategy is **integration-first**: tests run against a real Supaba
 | Defect ID | To be filled if the test fails. |
 | Notes | This test validates mobile consumption of the advanced discovery backend and should be included in regression after discovery-related changes. |
 
-### AC02
+### **AC02**
 
 | Field | Value |
 |---|---|
-| **Test Case ID** | TC_ACC_01 |
 | **Title** | Wheelchair user discovers a nearby event today, bookmarks it, and is notified when it changes |
 | **Priority** | High |
 | **Module** | Discovery + Bookmark + Notifications |
