@@ -175,5 +175,5 @@
 ### Muhittin Köybaşı
 
 ### Mustafa Koyuncu
-- Created acceptance test - 03
+- Created acceptance test example: TC-ACC-EVT-MOB-03
 
