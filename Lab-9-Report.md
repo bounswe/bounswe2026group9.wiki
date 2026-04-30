@@ -52,7 +52,18 @@
 
 ## Acceptance Testing Strategy
 
-## Data Strategy
+## [Data Strategy](https://github.com/bounswe/bounswe2026group9/wiki/Data-Strategy) (Summary)
+
+Our test data strategy is **integration-first**: tests run against a real Supabase PostgreSQL database, with only external side-effects (SMTP, OAuth, storage, `pg_cron`) mocked. Data is organized in three layers — unit fixtures, an integration suite, and an E2E scenario seed (~10K events, ~500 users) used to validate Discovery, Suggested-event, and notification flows alongside scalability NFRs.
+
+**Accumulating test data.** Unit and integration tests generate **run-scoped, ephemeral data** via `backend/tests_support.py`: every record is namespaced with a per-run `TEST_RUN_ID` and a domain prefix (`testuser_`, `eventtest_`, `notiftest_`, …), then deleted by an `autouse` cleanup fixture using a `LIKE` pattern, so parallel CI jobs never collide. For larger flows, a **scenario seed corpus** (`backend/seed/scenario_seed.py`) populates 4 interest-clustered user groups, a temporally spread event set across 81 cities, attendance histories, threaded comments, and a notification backlog. The corpus is captured as a versioned `pg_dump` snapshot and `pg_restore`d before nightly E2E runs so every PR sees the same baseline.
+
+**Synthetic vs. existing data.** Mostly **synthetic** — Faker-generated user profiles, semi-synthetic event titles built from city × category templates (no Lorem ipsum), city-centered coordinates with Gaussian noise, programmatic dates spanning ±180 days, and in-memory PIL JPEGs paired with a mocked storage URL. The 15 predefined categories from `migration 002` are reused as-is. The seeder is gated by `SEED_SCENARIO=1` and only runs against `staging`/`test` projects.
+
+**Methodologies.** Backend uses **pytest** with an integration-first fixture pyramid plus `hypothesis` for invariant smoke tests. Frontend uses **Jest + RTL + MSW** with handlers fed from the same seed JSON snapshots so backend/frontend schemas stay in sync. Mobile uses **JUnit + MockK + Compose Testing**. End-to-end **scenario testing** (not unit) is driven by **Playwright** for web and **Maestro** for Android, exercising journeys such as the community recommendation loop, host lifecycle, private-access via invite, and capacity / age-gate enforcement.
+
+**Validating realism.** Validation is layered: (1) **statistical** — long-tail category distribution, going-per-event mean/std, geographic spread, and comment density are checked with SQL aggregates and a Gini coefficient, with ±20% deviation triggering a snapshot regenerate; (2) **behavioral / NFR** — k6 load tests confirm discovery search p95 < 2 s with 10K events, 5xx rate < 1% under 500 concurrent users, and cancelled events vanish from Discovery within 60 s; (3) **named scenario walkthroughs** — each customer-facing scenario (relocation-based suggestions, notification-driven recommendations, "you may also like", Suggested filter, host leaderboard) is asserted in a Playwright run with screenshots, so the demo flow is reproducible without manual UAT; (4) **schema-drift protection** — migrations run on a clean DB in CI and the seed is `pydantic`-validated against backend response models so any drift fails fast.
+
 
 ## Example Acceptance Tests
 
