@@ -129,50 +129,7 @@ Acceptance tests should be executed in an environment close to production.
 
 ---
 
-## 6. Test Data Strategy
-
-## 6.1 Test Users
-
-| User | Role | Purpose |
-|---|---|---|
-| guest | Guest | Guest browsing and access restriction |
-| user1@example.com | Registered User | Bookmark, Going, comment, notification, recommendation |
-| user2@example.com | Registered User | Capacity and interaction testing |
-| host@example.com | Host | Event creation and management |
-| underage@example.com | Registered User | 18+ restriction testing |
-
----
-
-## 6.2 Test Events
-
-The test database should include:
-
-- Public event
-- Private event
-- Draft event
-- Published event
-- Updated event
-- Cancelled event
-- Ended event
-- 18+ event
-- Event with capacity limit
-- Full event
-- Event with one image
-- Event with multiple images
-- Event with predefined category
-- Event with custom category
-- Event with accessibility metadata
-- Event with multiple locations
-- Event with ordered itinerary segments
-- Event with equipment requirements
-- Event similar to previously attended events
-- Event similar to currently viewed event
-- Event eligible for QR attendance
-- Event eligible for post-event review
-
----
-
-## 7. Acceptance Criteria
+## 6. Acceptance Criteria
 
 A feature is accepted if:
 
@@ -189,7 +146,7 @@ A feature is accepted if:
 
 ---
 
-## 8. Requirement Traceability
+## 7. Requirement Traceability
 
 | Requirement Area | Covered Features |
 |---|---|
@@ -214,7 +171,7 @@ FRS-9.1 and FRS-9.2 reporting are excluded because reporting and admin tooling a
 
 ---
 
-## 9. Test Case Documentation Format
+## 8. Test Case Documentation Format
 
 Each acceptance test case should include:
 
@@ -235,7 +192,7 @@ Each acceptance test case should include:
 
 ---
 
-## 10. Regression Testing Strategy
+## 9. Regression Testing Strategy
 
 Regression testing will be performed after major changes, especially after:
 
@@ -269,7 +226,7 @@ The regression set should include:
 
 ---
 
-## 11. Defect Reporting Strategy
+## 10. Defect Reporting Strategy
 
 If an acceptance test fails, a defect report must be created.
 
@@ -294,7 +251,7 @@ Defects must be reproducible and traceable.
 
 ---
 
-## 12. Acceptance Decision Criteria
+## 11. Acceptance Decision Criteria
 
 The system can be accepted if:
 
@@ -321,4 +278,3 @@ The system should be rejected or delayed if:
 - Search performance does not meet the 2-second threshold.
 - Unexpected server errors exceed acceptable limits.
 - Critical workflows produce unrecoverable errors.
-
