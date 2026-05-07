@@ -63,42 +63,36 @@ Open mobile discovery. The **Suggested for You** filter is active — explain th
 
 ---
 
-**3:20 – 3:30 — Transition**
+**3:20 – 3:50 — Transition**
 *(Mehmet)*
 Brief handoff to the second scenario. Switch to Ayşe on mobile and Can on web.
 
 ---
 
-**3:30 – 4:10 — Mobile: Distance Filter → Private Event → Access Request**
+**3:50 – 4:30 — Mobile: Distance Filter → Private Event → Access Request**
 *(Ayşe / Mobile)*
 Open mobile discovery. Switch sort to **Distance** — note that it resolves from the **saved default area** in the user's profile without asking for live location. Find Can's private beach party in the nearby results. Open it — only limited information is visible since it is private. Tap Request Access.
 
 ---
 
-**4:10 – 4:40 — Web: Approve Request / Mobile: Acceptance Notification**
+**4:30 – 5:00 — Web: Approve Request / Mobile: Acceptance Notification**
 *(Can / Web → Ayşe / Mobile)*
 Can receives the access request notification on the web application. Opens it and approves with one tap. Switch to Ayşe on mobile — the acceptance notification has arrived. She taps it and reopens the event, now seeing the full event details.
 
 ---
 
-**4:40 – 5:40 — QR Check-In at the Venue**
+**5:00 – 6:40 — QR Check-In at the Venue**
 *(Ayşe / Mobile + Can / Phone)*
 Ayşe opens the **attendee QR view** on her phone. Can picks up his phone and opens the **host attendee list and scanner** screen. He points the camera at Ayşe's QR code. The scan succeeds — her row flips to "Checked in" with a timestamp and the counter increments. Note: the token is signed per (event, attendee) pair and cannot be reused.
 
 ---
 
-**5:40 – 6:40 — Post-Event: Free-Text Review on Mobile, Reviews List on Web**
+**6:40 – 7:40 — Post-Event: Free-Text Review on Mobile, Reviews List on Web**
 *(Ayşe / Mobile → Can / Web)*
 The event has ended. Ayşe opens Can's host profile on mobile, selects five stars, and types a written review — the **live character counter** is visible. She submits. Can opens his host profile on the web application. The **reviews list** shows Ayşe's review at the top, newest-first. He taps Ayşe's name — her **clickable profile** opens from inside the reviews list.
 
 ---
 
-**6:40 – 7:30 — Features Recap**
-*(Mehmet)*
-Briefly mention what was not shown live: notification-based event recommendations, distance ranking from saved default area (briefly touched in Scenario 2), location autocomplete for event creation on mobile, automated CI pipelines for web and mobile, infrastructure migration off AWS, Supabase moved to a closer region.
-
----
-
-**7:30 – 8:00 — Closing**
+**7:40 – 8:00 — Closing**
 *(Mehmet)*
 Summarise that the demo covered the redesigned web discovery sidebar, multi-stop event itinerary, Suggested for You and Similar events on mobile, clickable host profiles and reviews, private event access flow, QR check-in, and free-text reviews on both clients. Open for questions.
