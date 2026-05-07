@@ -30,6 +30,7 @@
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Use-of-Standards">Use of Standards</a></li>
     <li><a href="./Data-Strategy">Data Strategy</a></li>
     <li><a href="./Acceptance Testing Strategy">Acceptance Testing Strategy</a></li>
+    <li><a href="./Final-Demo-Plan">Final Demo Plan</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
@@ -94,15 +95,15 @@
 
   <div class="wiki-title">Lab Reports</div>
   <ul class="wiki-list">
-    <li><a href="./Lab-1-Report">Lab 1 Report (12/02/2026)</a></li>
-    <li><a href="./Lab-2-Report">Lab 2 Report (19/02/2026)</a></li>
-    <li><a href="./Lab-3-Report">Lab 3 Report (26/02/2026)</a></li>
-    <li><a href="./Lab-4-Report">Lab 4 Report (05/03/2026)</a></li>
-    <li><a href="./Lab-5-Report">Lab 5 Report (12/03/2026)</a></li>
-    <li><a href="./Lab-6-Report">Lab 6 Report (26/03/2026)</a></li>
-    <li><a href="./Lab-7-Report">Lab 7 Report (02/04/2026)</a></li>
-    <li><a href="./Lab-8-Report">Lab 8 Report (16/04/2026)</a></li>
-    <li><a href="./Lab-9-Report">Lab 9 Report (30/04/2026)</a></li>
+    <li><a href="./Lab-1-Report">Lab 1 Report   (12/02/2026)</a></li>
+    <li><a href="./Lab-2-Report">Lab 2 Report   (19/02/2026)</a></li>
+    <li><a href="./Lab-3-Report">Lab 3 Report   (26/02/2026)</a></li>
+    <li><a href="./Lab-4-Report">Lab 4 Report   (05/03/2026)</a></li>
+    <li><a href="./Lab-5-Report">Lab 5 Report   (12/03/2026)</a></li>
+    <li><a href="./Lab-6-Report">Lab 6 Report   (26/03/2026)</a></li>
+    <li><a href="./Lab-7-Report">Lab 7 Report   (02/04/2026)</a></li>
+    <li><a href="./Lab-8-Report">Lab 8 Report   (16/04/2026)</a></li>
+    <li><a href="./Lab-9-Report">Lab 9 Report   (30/04/2026)</a></li>
     <li><a href="./Lab-10-Report">Lab 10 Report (07/05/2026)</a></li>
   </ul>
 
