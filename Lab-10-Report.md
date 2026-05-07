@@ -14,5 +14,7 @@
 - Almost finished issue 153 I totally redesign test structure for suitable industry standart and add absent tests for whole covarage
 
 ### Muhittin Köybaşı
+- Discussed and reviewed on final demo plan's scenario and script with Can [Final Demo Plan](https://github.com/bounswe/bounswe2026group9/wiki/Final-Demo-Plan)
+- Created the Data Strategy for the Final Demo Plan [Final Demo Plan](https://github.com/bounswe/bounswe2026group9/wiki/Final-Demo-Plan) 
 
 
