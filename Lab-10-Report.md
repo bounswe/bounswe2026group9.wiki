@@ -11,6 +11,7 @@
 - Reviewed and approved Data Strategy for Final Demo Plan [Final Demo Plan](https://github.com/bounswe/bounswe2026group9/wiki/Final-Demo-Plan) 
 
 ### Faik İhsan Südüpak
+- Almost finished issue 153 I totally redesign test structure for suitable industry standart and add absent tests for whole covarage
 
 ### Muhittin Köybaşı
 
