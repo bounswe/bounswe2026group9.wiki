@@ -4,7 +4,7 @@
 ## Individual Contributions
 
 ### Battal Hazar
-
+- Rewieved [Final Demo Plan](https://github.com/bounswe/bounswe2026group9/wiki/Final-Demo-Plan)
 ### Can Emir Bora
 - Created template lab report 10 [#314](https://github.com/bounswe/bounswe2026group9/issues/314)
 - Discussed and decided on final demo plan's scenario and script with Muhittin [Final Demo Plan](https://github.com/bounswe/bounswe2026group9/wiki/Final-Demo-Plan)
