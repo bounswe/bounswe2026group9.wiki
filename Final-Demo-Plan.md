@@ -96,3 +96,101 @@ The event has ended. Ayşe opens Can's host profile on mobile, selects five star
 **7:40 – 8:00 — Closing**
 *(Mehmet)*
 Summarise that the demo covered the redesigned web discovery sidebar, multi-stop event itinerary, Suggested for You and Similar events on mobile, clickable host profiles and reviews, private event access flow, QR check-in, and free-text reviews on both clients. Open for questions.
+
+## 3. Demo Data Strategy
+
+### User Roles
+
+We will prepare four authenticated demo users:
+
+- **Mehmet Kaya**: host for the bird observation scenario.
+- **Emir Demir**: attendee for the personalised discovery scenario.
+- **Can Öztürk**: host for the private night beach party scenario.
+- **Ayşe Yılmaz**: attendee for the private event, QR check-in, and written review scenario.
+
+Each user should already be logged in before the demo starts. Mehmet and Can should have host profiles with existing review history. Emir and Ayşe should have attendee profiles with enough history and location data to make discovery, distance sorting, and recommendations meaningful.
+
+### Example Events
+
+We will prepare a small set of realistic events to support the story:
+
+- **Bird Observation Walk — Belgrad Forest**: Mehmet's public event, created or published during the demo, with a three-stop itinerary and binoculars as required equipment.
+- **Morning Birdwatching at Emirgan Grove**: a pre-existing bird observation event with a host profile containing weak or mixed reviews, so Emir has a reason to keep browsing.
+- **Nature Photography Walk in Atatürk Arboretum**: a related public event used to make the Similar events section feel populated.
+- **Private Night Beach Party**: Can's private event near Ayşe's saved default area, used for access request, QR check-in, and post-event review.
+- **Completed Beach Gathering**: a completed version of Can's event or a linked past event that makes Ayşe eligible to submit a written review.
+
+### Scenario 1 Pre-Populated State
+
+Emir should have previous attendance history in categories such as **Bird Observation**, **Nature**, or **Outdoor Walks**. This lets the **Suggested for You** filter return relevant results immediately.
+
+The pre-existing bird observation event should appear in Emir's Suggested for You results before Mehmet's event. Its host profile should include a few weak or mixed written reviews, making Emir's decision to continue browsing believable.
+
+The pre-existing event's **Similar events** section should include Mehmet's **Bird Observation Walk — Belgrad Forest** and at least one other related event. Mehmet's host profile should already contain positive written reviews so Emir can compare hosts before joining.
+
+### Scenario 1 Live-Creation Data
+
+Mehmet's event data should be ready to enter quickly:
+
+- **Title:** Bird Observation Walk — Belgrad Forest
+- **Category:** Bird Observation / Nature
+- **Meeting point:** M6 Boğaziçi Metro
+- **Visibility:** Public
+- **Required equipment:** Binoculars
+- **Itinerary:** Three stops with names and arrival times
+
+The event detail page should show the multi-stop itinerary timeline clearly after publishing.
+
+### Scenario 2 Pre-Populated State
+
+Can's **Private Night Beach Party** should already exist before the demo starts. It should be close to Ayşe's saved default area so it appears when she sorts discovery by **Distance**.
+
+Ayşe should begin without access to the private event. Before approval, she should only see a limited preview. After Can approves her request, she should be able to see the full event details.
+
+### Scenario 2 Access Request and QR Data
+
+Ayşe should be able to request access from the private event preview. Can should receive the request on web and approve it with one action. Ayşe should then receive an acceptance notification on mobile.
+
+After access is approved, Ayşe should be able to join the event and display her attendee QR code. Can should be able to open the host attendee list and scanner, scan Ayşe's QR, and see her row update to **Checked in** with a timestamp.
+
+If time allows, prepare one duplicate-scan or invalid-QR state to demonstrate that QR check-in cannot be reused incorrectly.
+
+### Scenario 2 Post-Event Review Data
+
+Ayşe must be eligible to rate Can through a completed event. She will submit a five-star written review from mobile:
+
+> Great organization, fast check-in, and the private guest approval made the event feel safe and well managed.
+
+Can's web host profile should show Ayşe's review at the top of the reviews list, newest-first. Ayşe's name in the review should be clickable and open her profile.
+
+
+## 4. Role Assignments
+
+- **Web Controller:** Ibrahim
+- **Mobile Controller:** Ibrahim
+- **Observer and Notetaker:** Mustafa
+- **Mehmet Kaya user:** Can Emir
+- **Emir Demir user:** Muhittin
+- **Ayşe Yılmaz user:** Ihsan
+- **Can Öztürk user:** Battal
+
+Ibrahim performs the clicks, taps, scans, and form entries on both clients. The assigned user speakers narrate the intention of their demo persona. Mustafa watches customer reactions, records questions, and notes follow-up items.
+
+## 5. Demo-Day Checklist
+
+- Mehmet, Emir, Can, and Ayşe are logged in before the demo starts.
+- Emir has past attended bird/nature events so Suggested for You is populated.
+- The pre-existing bird event has a host profile with visibly weak or mixed reviews.
+- Mehmet's event appears in the Similar events section for the pre-existing bird event.
+- Mehmet's host profile has positive written reviews.
+- Web discovery has enough events for sidebar filters to visibly affect results or URL state.
+- Can's private beach party is near Ayşe's saved default area.
+- Ayşe begins without access to Can's private event.
+- Can can approve Ayşe's access request from web.
+- Ayşe receives the acceptance notification on mobile.
+- Ayşe can display a valid attendee QR code after joining.
+- Can can scan the QR code and see the checked-in timestamp.
+- The completed beach event allows Ayşe to submit a written review.
+- Can's web profile shows Ayşe's review at the top and links to her profile.
+- Supporting recap material is ready for recommendations, mobile location autocomplete, CI, and deployment changes.
+
