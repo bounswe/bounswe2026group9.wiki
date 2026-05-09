@@ -1,4 +1,4 @@
-📅 **Date - Time**: 2026-04-01 21:30<br>
+📅 **Date - Time**: 2026-04-29 21:30<br>
 📍 **Location**: Google Meets <br>
 ⏳ **Duration**:  30 Minutes <br>
 📝 **Note Taker**: Can Emir Bora <br>
@@ -11,21 +11,22 @@
 | Mustafa KOYUNCU |x|
 | Muhittin KÖYBAŞI |x|
 | Faik İhsan SÜDÜPAK |x|
-| İbrahim Fırat YOĞURTÇU ||
+| İbrahim Fırat YOĞURTÇU |x|
 | Battal HAZAR |x|
 
 
 ---
 ## 📋 **Agenda**
 - [x] Review of the concurrent backend-frontend tasks.
-- [x] Decide on front-end deployment plan
-- [x] Review of previous lab's feedback
+- [x] Decide on new issues to open for creating more community based features
+- [x] Closing some issues according to last customer meeting
+
 
 ---
 ## 🗣️ **Discussion Summary**
 
 - At the beginning of the meeting, we exchanged information about what was covered in the class and the PS this week. We also discussed the key points we need to pay attention to for the project implementation
-- We discussed which tool to use in the deployment of frontend
+- We decided on creating new issues like personalized suggestion filters, notifications.
 ---
 ## 📝 **Action Steps**
 Every team (backend, web, mobile) take their responsibility to creating, reviewing and merging their issues.
