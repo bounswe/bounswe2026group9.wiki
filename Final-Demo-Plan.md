@@ -190,8 +190,8 @@ After access is approved, Ali joins the event and displays his attendee QR code 
 - **Observer and Notetaker:** Mustafa
 - **Mehmet Kaya user:** Can Emir
 - **Emir Demir user:** Muhittin
-- **Ali Yılmaz user:** Battal
-- **Can Öztürk user:** Ihsan
+- **Ali Yılmaz user:** Ihsan
+- **Can Öztürk user:** Battal
 
 Ibrahim performs the clicks, taps, scans, and form entries on all clients. The assigned user speakers narrate the intention of their demo persona. Mustafa watches reactions, records questions, and notes follow-up items.
 
