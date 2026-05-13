@@ -3,37 +3,35 @@
 ## 1. Demo Structure and User Scenarios
 
 ### Demo Overview
-This demo presents two self-contained event journeys, each running on one web and one mobile client simultaneously. The first scenario follows a host creating a bird observation walk on the web while an attendee discovers it on mobile — finding it through the Suggested for You filter, stumbling upon a different event first, deciding against it after reading poor reviews, and landing on the host's event through the Similar events section. The second scenario follows an attendee who discovers a private night beach party through the distance filter on mobile, requests access, checks in at the venue with a QR code, and writes a post-event text review — while the host manages the request and views the review from the web client.
+This demo presents two self-contained event journeys, each running on one web and one mobile client simultaneously. The first scenario follows a host creating a bird observation walk on the web while an attendee discovers it on mobile — finding it through the Suggested for You filter, stumbling upon a different event first, deciding against it after reading poor reviews, and landing on the host's event through the Similar events section. The second scenario follows an attendee who discovers a private night beach party through the distance filter on the web application, requests access, and checks in at the venue with a QR code that the host scans from a physical Android phone.
 
 ### Users in the Demo
 
-**Mehmet Kaya** is the host in the first scenario and uses the **web application**. He creates the bird observation walk, which includes a pre-built multi-stop itinerary, and demonstrates the redesigned web discovery sidebar.
+**Mehmet Kaya** is the host in the first scenario and uses the **web application**. He creates the bird observation walk, which includes a two-stop itinerary, and demonstrates the redesigned web discovery sidebar.
 
 **Emir Demir** is the attendee in the first scenario and uses the **mobile application**. He discovers events through the Suggested for You filter, opens a pre-existing event whose host reviews do not impress him, finds the bird observation walk through the Similar events section, reads Mehmet's reviews, and joins.
 
-**Ayşe Yılmaz** is the attendee in the second scenario and uses the **mobile application**. She finds the beach party through the distance filter, sends an access request, checks in at the venue with her QR code, and leaves a written review after the event.
+**Ali Yılmaz** is the attendee in the second scenario and uses the **mobile emulator**. He finds the beach party through the distance filter, sends an access request, and displays his QR code on mobile at the venue.
 
-**Can Öztürk** is the host in the second scenario and uses the **web application**. He receives and approves Ayşe's access request on web, switches to his phone at the venue to scan her QR code, and afterwards views Ayşe's written review on the web client.
+**Can Öztürk** is the host in the second scenario and uses a **physical Android phone**. He receives and approves Ali's access request on the phone, then scans Ali's QR code from the mobile emulator screen at the venue.
 
 ---
 
 ### User Scenario 1 — Web Event Creation and Mobile Personalised Discovery
 
-Mehmet starts already authenticated on the web application. He navigates to the discovery page and briefly shows the redesigned filter sidebar before moving to event creation. He opens the create-event page, fills in the details for the bird observation walk — title, description, meeting point, required equipment — and publishes the event. The event has a multi-stop itinerary with three stops and arrival times built into it.
+Mehmet starts already authenticated on the web application. He navigates to the discovery page and briefly shows the redesigned filter sidebar before moving to event creation. He opens the create-event page, fills in the details for the bird observation walk — title, description, meeting point, required equipment — and publishes the event. The event has a two-stop itinerary: a short gathering window at the metro station followed by the main walk at Belgrad Forest.
 
-Emir starts already authenticated on the mobile application. He opens discovery and the **Suggested for You** filter is active, narrowing the list to events matching the categories he has attended before. He opens a pre-existing bird observation event from the list and taps the host's name to open the **host profile**. He reads through the **reviews list** and is not convinced. He navigates back to the event detail page and scrolls to the bottom where the **Similar events** section appears. Mehmet's newly created bird observation walk is listed there. He taps it and opens the event detail — the **multi-stop itinerary timeline** is visible, showing the full route with arrival times. He taps Mehmet's name, the **host profile** opens, he reads the reviews and is satisfied. He navigates back and taps Going.
+Emir starts already authenticated on the mobile application. He opens discovery and the **Suggested for You** filter is active, narrowing the list to events matching the categories he has attended before. He opens a pre-existing bird observation event from the list and taps the host's name to open the **host profile**. He reads through the **reviews list** and is not convinced. He navigates back to the event detail page and scrolls to the bottom where the **Similar events** section appears. Mehmet's newly created bird observation walk is listed there. He taps it and opens the event detail — the **itinerary timeline** is visible, showing both stops with their times. He taps Mehmet's name, the **host profile** opens, he reads the reviews and is satisfied. He navigates back and taps Going.
 
 ---
 
-### User Scenario 2 — Private Event, Access Request, QR Check-In, and Written Review
+### User Scenario 2 — Private Event, Access Request, and QR Check-In
 
 Can has already created a private night beach party before the demo begins.
 
-Ayşe opens mobile discovery and switches the sort order to **Distance**, which resolves against her **saved default area** without prompting for live geolocation. Can's private beach party appears among the closest results. She opens it — since the event is private she can only see a limited preview. She sends an access request. Can receives a notification on the web application and approves it with one tap. Ayşe receives an acceptance notification on mobile.
+Ali opens mobile discovery and switches the sort order to **Distance**, which resolves against his **saved default area** without prompting for live geolocation. Can's private beach party appears among the closest results. He opens it — since the event is private he can only see a limited preview. He sends an access request. Can receives the notification on his **physical Android phone**, opens Ali's profile first and checks his ratings — all five stars — and then approves the request. Ali receives an acceptance notification on mobile.
 
-At the venue, Ayşe opens her **attendee QR view** on mobile. Can picks up his phone and opens the **host attendee list and scanner** screen. He points the camera at Ayşe's QR code. The scan succeeds — her row in the attendee list flips to "Checked in" with a timestamp and the counter increments.
-
-After the event ends, Ayşe opens Can's host profile on mobile, selects five stars, and types a written review. The **live character counter** is visible as she types. She submits. Can opens his host profile on the web application. The **reviews list** shows Ayşe's review at the top, newest-first. He taps Ayşe's name — her **clickable profile** opens from inside the reviews list.
+At the venue, Ali opens his **attendee QR view** on the mobile emulator. Can points his phone camera at Ali's QR code on the screen. The scan succeeds — Ali's row in the attendee list flips to "Checked in" with a timestamp and the counter increments.
 
 ---
 
@@ -41,7 +39,7 @@ After the event ends, Ayşe opens Can's host profile on mobile, selects five sta
 
 **0:00 – 0:20 — Introduction**
 *(Mehmet / Web)*
-Start the demo already authenticated as Mehmet on the web application and as Emir on the mobile application. Briefly introduce the two-scenario structure: the first focuses on event creation and personalised discovery, the second on private events, QR check-in, and written reviews.
+Start the demo already authenticated as Mehmet on the web application and as Emir on the mobile application. Briefly introduce the two-scenario structure: the first focuses on event creation and personalised discovery, the second on private events and QR check-in.
 
 ---
 
@@ -53,116 +51,137 @@ Navigate to the web discovery page. Walk through the redesigned **filter sidebar
 
 **1:00 – 1:50 — Web: Event Creation**
 *(Mehmet / Web)*
-Open the create-event page. Fill in the title ("Bird Observation Walk — Belgrad Forest"), description, meeting point ("M6 Boğaziçi Metro"), and required equipment ("Binoculars"). Note that the event has a multi-stop itinerary built in — three stops with arrival times. Publish the event.
+Open the create-event page. Fill in the title ("Bird Observation Walk — Belgrad Forest"), description, meeting point ("M6 Boğaziçi Metro"), and required equipment ("Binoculars, field notebook"). Add the two itinerary stops: type "Boğaziçi" in the location search, tap the university result, then pin the metro stop on the map for the first stop (16.06.2026 08:30–08:45, "Meeting in front of the M6 Boğaziçi Metro"); then type "Belgrad" for the second stop (16.06.2026 11:00–14:00, "Main event"). Publish the event.
 
 ---
 
 **1:50 – 3:20 — Mobile: Suggested for You → Pre-Existing Event → Bad Reviews → Similar Events → Mehmet's Event → Good Reviews → Join**
 *(Emir / Mobile)*
-Open mobile discovery. The **Suggested for You** filter is active — explain that it narrows results based on past attended event categories. Open a pre-existing bird observation event from the list. Tap the host's name — the **host profile** opens with the **reviews list**. The reviews are not convincing; navigate back. Scroll to the bottom of the event detail page — the **Similar events** section appears. Mehmet's bird observation walk is listed there. Tap it. The event detail page opens — scroll to show the **multi-stop itinerary timeline** with three stops and arrival times. Tap Mehmet's name — his **host profile** opens with reviews. The reviews look good. Navigate back and tap Going.
+Open mobile discovery. The **Suggested for You** filter is active — explain that it narrows results based on past attended event categories. Open a pre-existing bird observation event (Morning Birdwatching at Emirgan Grove) from the list. Tap the host's name — the **host profile** opens with the **reviews list**. The reviews are not convincing; navigate back. Scroll to the bottom of the event detail page — the **Similar events** section appears. Mehmet's bird observation walk is listed there. Tap it. The event detail page opens — scroll to show the **itinerary timeline** with the forest entrance stop and arrival time. Tap Mehmet's name — his **host profile** opens with reviews. The reviews look good. Navigate back and tap Going.
 
 ---
 
 **3:20 – 3:50 — Transition**
 *(Mehmet)*
-Brief handoff to the second scenario. Switch to Ayşe on mobile and Can on web.
+Brief handoff to the second scenario. Switch to Ali on the mobile emulator and Can on his physical Android phone.
 
 ---
 
 **3:50 – 4:30 — Mobile: Distance Filter → Private Event → Access Request**
-*(Ayşe / Mobile)*
+*(Ali / Mobile)*
 Open mobile discovery. Switch sort to **Distance** — note that it resolves from the **saved default area** in the user's profile without asking for live location. Find Can's private beach party in the nearby results. Open it — only limited information is visible since it is private. Tap Request Access.
 
 ---
 
-**4:30 – 5:00 — Web: Approve Request / Mobile: Acceptance Notification**
-*(Can / Web → Ayşe / Mobile)*
-Can receives the access request notification on the web application. Opens it and approves with one tap. Switch to Ayşe on mobile — the acceptance notification has arrived. She taps it and reopens the event, now seeing the full event details.
+**4:30 – 5:00 — Phone: Check Ali's Profile → Approve Request / Mobile: Acceptance Notification**
+*(Can / Phone → Ali / Mobile)*
+Can receives the access request notification on his **physical Android phone**. Before approving, he taps Ali's name to open his **profile** — Ali has five-star ratings across the board. Satisfied, Can navigates back and approves the request with one tap. Switch to Ali on the mobile emulator — the acceptance notification has arrived. He opens the event and now sees the full event details.
 
 ---
 
-**5:00 – 6:40 — QR Check-In at the Venue**
-*(Ayşe / Mobile + Can / Phone)*
-Ayşe opens the **attendee QR view** on her phone. Can picks up his phone and opens the **host attendee list and scanner** screen. He points the camera at Ayşe's QR code. The scan succeeds — her row flips to "Checked in" with a timestamp and the counter increments. Note: the token is signed per (event, attendee) pair and cannot be reused.
+**5:00 – 6:00 — QR Check-In at the Venue**
+*(Ali / Mobile + Can / Phone)*
+Ali opens the **attendee QR view** on the mobile emulator. Can points his phone camera at Ali's QR code on the screen. The scan succeeds — Ali's row in the attendee list flips to "Checked in" with a timestamp and the counter increments. Note: the token is signed per (event, attendee) pair and cannot be reused.
 
 ---
 
-**6:40 – 7:40 — Post-Event: Free-Text Review on Mobile, Reviews List on Web**
-*(Ayşe / Mobile → Can / Web)*
-The event has ended. Ayşe opens Can's host profile on mobile, selects five stars, and types a written review — the **live character counter** is visible. She submits. Can opens his host profile on the web application. The **reviews list** shows Ayşe's review at the top, newest-first. He taps Ayşe's name — her **clickable profile** opens from inside the reviews list.
-
----
-
-**7:40 – 8:00 — Closing**
+**6:00 – 6:20 — Closing**
 *(Mehmet)*
-Summarise that the demo covered the redesigned web discovery sidebar, multi-stop event itinerary, Suggested for You and Similar events on mobile, clickable host profiles and reviews, private event access flow, QR check-in, and free-text reviews on both clients. Open for questions.
+Summarise that the demo covered the redesigned web discovery sidebar, single-stop event itinerary, Suggested for You and Similar events on mobile, clickable host profiles and reviews, private event access flow, and QR check-in. Open for questions.
+
+---
 
 ## 3. Demo Data Strategy
 
-### User Roles
+### User Accounts
 
-We will prepare four authenticated demo users:
+Five accounts are prepared in the database:
 
-- **Mehmet Kaya**: host for the bird observation scenario.
-- **Emir Demir**: attendee for the personalised discovery scenario.
-- **Can Öztürk**: host for the private night beach party scenario.
-- **Ayşe Yılmaz**: attendee for the private event, QR check-in, and written review scenario.
+| Name | Username | Role in demo |
+|---|---|---|
+| Mehmet Kaya | mehmet_kaya | Host, scenario 1, web |
+| Emir Demir | emir_demir | Attendee, scenario 1, mobile |
+| Ali Yılmaz | ali_yilmaz | Attendee, scenario 2, web |
+| Can Öztürk | can_ozturk | Host, scenario 2, physical phone |
+| Kemal Aydın | kemal_aydin | Pre-existing bad-review host |
 
-Each user should already be logged in before the demo starts. Mehmet and Can should have host profiles with existing review history. Emir and Ayşe should have attendee profiles with enough history and location data to make discovery, distance sorting, and recommendations meaningful.
+All five accounts are logged in before the demo starts. Mehmet and Can have host profiles with existing review history. Emir and Ali have attendee profiles with enough history and location data to make discovery, distance sorting, and recommendations meaningful.
 
-### Example Events
+### Events in the Database
 
-We will prepare a small set of realistic events to support the story:
-
-- **Bird Observation Walk — Belgrad Forest**: Mehmet's public event, created or published during the demo, with a three-stop itinerary and binoculars as required equipment.
-- **Morning Birdwatching at Emirgan Grove**: a pre-existing bird observation event with a host profile containing weak or mixed reviews, so Emir has a reason to keep browsing.
-- **Nature Photography Walk in Atatürk Arboretum**: a related public event used to make the Similar events section feel populated.
-- **Private Night Beach Party**: Can's private event near Ayşe's saved default area, used for access request, QR check-in, and post-event review.
-- **Completed Beach Gathering**: a completed version of Can's event or a linked past event that makes Ayşe eligible to submit a written review.
+| Event | Host | Status | Purpose |
+|---|---|---|---|
+| Bird Observation Walk — Belgrad Forest | Mehmet Kaya | Created live during demo | Scenario 1 target event |
+| Morning Birdwatching at Emirgan Grove | Kemal Aydın | Active, ~14 June 2026 | Pre-existing event Emir opens and rejects |
+| Emirgan Grove Nature Walk | Mehmet Kaya | Active, ~15 June 2026 | Fills Similar events section |
+| Polonezkoy Nature Walk | Mehmet Kaya | Ended | Emir's past attendance, seeds Suggested for You |
+| Kilyos Private Beach Night | Can Öztürk | Active, ~14 June 2026 | Scenario 2 private event |
 
 ### Scenario 1 Pre-Populated State
 
-Emir should have previous attendance history in categories such as **Bird Observation**, **Nature**, or **Outdoor Walks**. This lets the **Suggested for You** filter return relevant results immediately.
+Emir has past attendance history on **Polonezkoy Nature Walk** (Outdoor, ended). This is enough for the **Suggested for You** filter to return Outdoor and related events. The filter returns Morning Birdwatching at Emirgan Grove before Mehmet's event is published, giving Emir something to open first.
 
-The pre-existing bird observation event should appear in Emir's Suggested for You results before Mehmet's event. Its host profile should include a few weak or mixed written reviews, making Emir's decision to continue browsing believable.
+Kemal Aydın's host profile contains three written reviews with mixed or negative language (all in English, reviewer names are realistic — e.g., alex_morgan, sarah_chen, james_oliver). The reviews make Emir's decision to keep browsing believable.
 
-The pre-existing event's **Similar events** section should include Mehmet's **Bird Observation Walk — Belgrad Forest** and at least one other related event. Mehmet's host profile should already contain positive written reviews so Emir can compare hosts before joining.
+The **Similar events** section for Morning Birdwatching at Emirgan Grove includes Mehmet's Bird Observation Walk — Belgrad Forest (exact category match + Istanbul proximity → score ≥ 4) and Emirgan Grove Nature Walk as a second result.
+
+Mehmet's host profile already contains several positive written reviews with English text before the demo begins. These should look clearly better than Kemal's reviews.
 
 ### Scenario 1 Live-Creation Data
 
-Mehmet's event data should be ready to enter quickly:
+Mehmet's event data to enter quickly during the demo:
 
 - **Title:** Bird Observation Walk — Belgrad Forest
-- **Category:** Bird Observation / Nature
+- **Category:** Outdoor
 - **Meeting point:** M6 Boğaziçi Metro
 - **Visibility:** Public
-- **Required equipment:** Binoculars
-- **Itinerary:** Three stops with names and arrival times
-
-The event detail page should show the multi-stop itinerary timeline clearly after publishing.
+- **Required equipment / Special requirements:** Binoculars and a field notebook are recommended. Wear layered clothing suitable for early morning temperatures. Sturdy walking shoes required — trails are uneven in places.
+- **Accessibility:** Wheelchair accessible path to first stop
+- **Attendee limit:** 20
+- **Itinerary:**
+  - Stop 1 — M6 Boğaziçi Metro: 16.06.2026 08:30–08:45, "Meeting in front of the M6 Boğaziçi Metro" *(search "Boğaziçi", tap university result, then pin the metro on the map)*
+  - Stop 2 — Belgrad Forest: 16.06.2026 11:00–14:00, "Main event"
 
 ### Scenario 2 Pre-Populated State
 
-Can's **Private Night Beach Party** should already exist before the demo starts. It should be close to Ayşe's saved default area so it appears when she sorts discovery by **Distance**.
+Can's **Kilyos Private Beach Night** already exists before the demo starts. It is located near Kilyos, Istanbul, which falls within Ali's saved default area so it appears when he sorts discovery by **Distance**.
 
-Ayşe should begin without access to the private event. Before approval, she should only see a limited preview. After Can approves her request, she should be able to see the full event details.
+Ali begins without access to the private event. Before approval he sees only a limited preview (title, distance, private badge). After Can approves his request Ali sees the full event details including location and attendee list.
+
+### Background Events (App Population)
+
+To make the app look natural and lived-in, 18 additional events are pre-populated across a variety of non-Outdoor categories. These do not interfere with the demo scenarios — none are Outdoor so they do not affect Emir's Suggested for You results.
+
+| Title | Category | Location |
+|---|---|---|
+| Jazz Night at Bebek | Music | Istanbul |
+| Open Mic Night — Kadıköy | Music | Istanbul |
+| Berlin Summer Electronic Festival | Music | Berlin |
+| Istanbul Street Food Tour | Food & Drink | Istanbul |
+| Mediterranean Wine & Cheese Evening | Food & Drink | Izmir |
+| Sunday Brunch Club — Cihangir | Food & Drink | Istanbul |
+| Contemporary Art Exhibition Opening | Arts & Culture | Istanbul |
+| Photography Workshop — Golden Horn | Arts & Culture | Istanbul |
+| Istanbul Tech Meetup — AI in Practice | Technology | Istanbul |
+| Startup Demo Day — Ankara | Business | Ankara |
+| 5K Fun Run — Fenerbahçe Park | Sports | Istanbul |
+| Beach Volleyball Tournament — Barcelona | Sports | Barcelona |
+| Neighbourhood Clean-Up — Beşiktaş | Community | Istanbul |
+| Language Exchange — Taksim | Community | Istanbul |
+| Morning Yoga — Maçka Park | Health & Wellness | Istanbul |
+| Rooftop Sunset Party — Beyoğlu | Nightlife | Istanbul |
+| Amsterdam Night Out — Club ADE Special | Nightlife | Amsterdam |
+| Family Picnic Day — Yıldız Park | Family | Istanbul |
+
+All 18 events have cover images, going counts (2–4 attendees), and bookmarks seeded using secondary accounts (demohost, hasanyıldırım, kemal_aydin, alex_morgan, sarah_chen, james_oliver). Dates range from mid-May to mid-June 2026.
 
 ### Scenario 2 Access Request and QR Data
 
-Ayşe should be able to request access from the private event preview. Can should receive the request on web and approve it with one action. Ayşe should then receive an acceptance notification on mobile.
+Ali sends an access request from the limited private event preview on the web. Can receives the request as a push notification on his physical Android phone and approves it with one action. Ali receives an acceptance notification on the web.
 
-After access is approved, Ayşe should be able to join the event and display her attendee QR code. Can should be able to open the host attendee list and scanner, scan Ayşe's QR, and see her row update to **Checked in** with a timestamp.
+After access is approved, Ali joins the event and displays his attendee QR code on the web application. Can opens the host attendee list and scanner on his physical phone, points the camera at the QR on the web screen, and the scan resolves immediately. Ali's row updates to **Checked in** with a timestamp.
 
-If time allows, prepare one duplicate-scan or invalid-QR state to demonstrate that QR check-in cannot be reused incorrectly.
-
-### Scenario 2 Post-Event Review Data
-
-Ayşe must be eligible to rate Can through a completed event. She will submit a five-star written review from mobile:
-
-> Great organization, fast check-in, and the private guest approval made the event feel safe and well managed.
-
-Can's web host profile should show Ayşe's review at the top of the reviews list, newest-first. Ayşe's name in the review should be clickable and open her profile.
-
+---
 
 ## 4. Role Assignments
 
@@ -171,26 +190,25 @@ Can's web host profile should show Ayşe's review at the top of the reviews list
 - **Observer and Notetaker:** Mustafa
 - **Mehmet Kaya user:** Can Emir
 - **Emir Demir user:** Muhittin
-- **Ayşe Yılmaz user:** Ihsan
-- **Can Öztürk user:** Battal
+- **Ali Yılmaz user:** Battal
+- **Can Öztürk user:** Ihsan
 
-Ibrahim performs the clicks, taps, scans, and form entries on both clients. The assigned user speakers narrate the intention of their demo persona. Mustafa watches customer reactions, records questions, and notes follow-up items.
+Ibrahim performs the clicks, taps, scans, and form entries on all clients. The assigned user speakers narrate the intention of their demo persona. Mustafa watches reactions, records questions, and notes follow-up items.
+
+---
 
 ## 5. Demo-Day Checklist
 
-- Mehmet, Emir, Can, and Ayşe are logged in before the demo starts.
-- Emir has past attended bird/nature events so Suggested for You is populated.
-- The pre-existing bird event has a host profile with visibly weak or mixed reviews.
-- Mehmet's event appears in the Similar events section for the pre-existing bird event.
-- Mehmet's host profile has positive written reviews.
+- Mehmet, Emir, Ali, and Can are logged in before the demo starts.
+- Emir has past attended Outdoor events so Suggested for You is populated.
+- The pre-existing Emirgan Grove bird event (Kemal Aydın) has visibly weak or mixed written reviews.
+- Mehmet's Belgrad Forest event appears in the Similar events section for the Emirgan Grove event.
+- Mehmet's host profile has positive written reviews (English).
 - Web discovery has enough events for sidebar filters to visibly affect results or URL state.
-- Can's private beach party is near Ayşe's saved default area.
-- Ayşe begins without access to Can's private event.
-- Can can approve Ayşe's access request from web.
-- Ayşe receives the acceptance notification on mobile.
-- Ayşe can display a valid attendee QR code after joining.
-- Can can scan the QR code and see the checked-in timestamp.
-- The completed beach event allows Ayşe to submit a written review.
-- Can's web profile shows Ayşe's review at the top and links to her profile.
+- Can's private beach party (Kilyos) is near Ali's saved default area.
+- Ali begins without access to Can's private event.
+- Can can approve Ali's access request from his physical Android phone.
+- Ali receives the acceptance notification on the web application.
+- Ali can display a valid attendee QR code on the web after joining.
+- Can can scan the QR code with his physical phone and see the checked-in timestamp.
 - Supporting recap material is ready for recommendations, mobile location autocomplete, CI, and deployment changes.
-
