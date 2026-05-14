@@ -1,1 +1,1 @@
-<img width="1891" height="4287" alt="EventPlatformUseCase" src="https://github.com/user-attachments/assets/e9a675e4-c614-4b5a-aac4-705054ab4472" />
+<img width="1616" height="4273" alt="EventPlatformUseCase" src="https://github.com/user-attachments/assets/69d0d0ae-063b-4331-81d2-eb2f668d015a" />
