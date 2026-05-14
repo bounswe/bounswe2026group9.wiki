@@ -74,7 +74,6 @@
       <li><a href="./Sequence-Diagram-6">Sequence Diagram - [Mustafa]</a></li>
       <li><a href="./Sequence-Diagram-Final">Sequence Diagram Merged</a></li>
       <li><a href="./Sequence-Diagram-Final2">Sequence Diagram Final</a></li>
-
     </ul>
   </details>
 
