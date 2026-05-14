@@ -6,7 +6,31 @@
 
 ## 1. Meeting Notes
 
-- **Meeting Notes:** [Link to meeting notes]
+### Weekly Meetings
+
+- [Weekly Meeting 1 (15.02.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-1)
+- [Weekly Meeting 2 (18.02.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-2)
+- [Weekly Meeting 3 (25.02.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-3)
+- [Weekly Meeting 4 (04.03.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-4)
+- [Weekly Meeting 5 (11.03.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-5)
+- [Weekly Meeting 6 (18.03.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-6)
+- [Weekly Meeting 7 (25.03.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-7)
+- [Weekly Meeting 8 (01.04.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-8)
+- [Weekly Meeting 9 (08.04.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-9)
+- [Weekly Meeting 10 (15.04.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-10)
+- [Weekly Meeting 11 (29.04.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-11)
+- [Weekly Meeting 12 (06.05.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-12)
+- [Weekly Meeting 13 (13.05.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Weekly-Meeting-13)
+
+### Stakeholder Meetings
+
+- [Stakeholder Meeting 1 (05.03.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Stakeholder-Meeting)
+- [Stakeholder Meeting 2 (04.05.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Stakeholder-Meeting-2)
+
+### Customer Meetings
+
+- [Customer Meeting 1 (18.02.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Customer-Meeting-1)
+- [Customer Meeting 2 (18.04.2026)](https://github.com/bounswe/bounswe2026group9/wiki/Customer-Meeting-2)
 
 ---
 
