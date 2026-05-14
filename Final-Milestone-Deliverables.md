@@ -352,30 +352,297 @@ curl -X POST "https://api.example.com/path" \
 
 ## 5. Individual Contributions
 
-### [Member Name] ([Subgroup])
+---
 
-1. **Responsibilities:**
+### Can Emir Bora (Backend, Mobile, DevOps)
+
+1. **Responsibilities:** Backend feature development, mobile feature development (Kotlin/Jetpack Compose), CI/CD maintenance, W3C/IETF standards compliance implementation (WCAG 2.1, Schema.org, OpenAPI 3.1, RFC 3339, GeoJSON), and final milestone coordination.
+
 2. **Main Contributions:**
+   - Implemented the similar events ranking algorithm on the backend (category overlap + same-host + proximity scoring) and the consuming mobile screen ([PR #294](https://github.com/bounswe/bounswe2026group9/pull/294))
+   - Implemented QR token generation (mark-as-going) and host-side check-in endpoint ([PR #308](https://github.com/bounswe/bounswe2026group9/pull/308))
+   - Implemented place autocomplete and address storage (Nominatim geocoding) for backend and mobile ([PR #295](https://github.com/bounswe/bounswe2026group9/pull/295))
+   - Implemented advanced discovery filters (multi-select category, accessibility toggles, distance sort) on backend ([PR #264](https://github.com/bounswe/bounswe2026group9/pull/264)) and mobile ([PR #292](https://github.com/bounswe/bounswe2026group9/pull/292), [PR #327](https://github.com/bounswe/bounswe2026group9/pull/327))
+   - Implemented multi-location itinerary UI on mobile ([PR #293](https://github.com/bounswe/bounswe2026group9/pull/293))
+   - Implemented clickable host profile navigation on mobile ([PR #263](https://github.com/bounswe/bounswe2026group9/pull/263))
+   - Implemented text reviews display on host profile (mobile, [PR #310](https://github.com/bounswe/bounswe2026group9/pull/310))
+   - Implemented GeoJSON-compatible event discovery endpoint ([PR #291](https://github.com/bounswe/bounswe2026group9/pull/291))
+   - Applied JSON-LD / Schema.org structured data on web event and profile pages ([PR #287](https://github.com/bounswe/bounswe2026group9/pull/287))
+   - Conducted WCAG 2.1 / WAI-ARIA accessibility audit and applied fixes on web ([PR #288](https://github.com/bounswe/bounswe2026group9/pull/288))
+   - Formalized OpenAPI 3.1 contract ([PR #289](https://github.com/bounswe/bounswe2026group9/pull/289)) and enforced RFC 3339 / ISO 8601 datetime across backend and mobile ([PR #290](https://github.com/bounswe/bounswe2026group9/pull/290))
+   - Authored Maestro E2E flows and k6 performance tests ([PR #329](https://github.com/bounswe/bounswe2026group9/pull/329))
+   - Final repository preparation for milestone submission ([PR #328](https://github.com/bounswe/bounswe2026group9/pull/328))
+
 3. **Significant Issues (Top 3 per category):**
    - **Code-Related:**
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #281](https://github.com/bounswe/bounswe2026group9/issues/281): Similar event suggestions — BACKEND: designed and implemented the similarity scoring algorithm (category overlap + same-host bonus + proximity weighting).
+     - [Issue #232](https://github.com/bounswe/bounswe2026group9/issues/232): QR code for attendees — BACKEND: implemented QR token generation on mark-as-going and host-side scan/check-in with expiry validation.
+     - [Issue #269](https://github.com/bounswe/bounswe2026group9/issues/269): Location search for event creation — BACKEND: integrated Nominatim geocoding API for place autocomplete and reverse-geocode address storage.
    - **Non-Code-Related:**
-     - [Issue #ID]: [Brief explanation]
+     - [Issue #314](https://github.com/bounswe/bounswe2026group9/issues/314): Create Final Milestone Demo Plan Wiki Page — authored the demo scenario plan covering bird walk creation and QR check-in flows.
+     - [Issue #243](https://github.com/bounswe/bounswe2026group9/issues/243): Formalize JSON-LD / Schema.org — researched Schema.org Event type requirements and designed the implementation strategy for structured data.
+     - [Issue #247](https://github.com/bounswe/bounswe2026group9/issues/247): WCAG 2.1 / WAI-ARIA audit — defined audit scope, enumerated compliance gaps, and coordinated remediation across web components.
+
 4. **Pull Requests:**
-   - [PR #ID]: [Description] - [Conflict Resolution if applicable]
-5. **AI Transparency & Documentation:**
-   1. Tool summary:
-      1. [Tool 1]: [Explanation]
-      2. ...
-      3. [Tool n]: [Explanation]
-   2. **Prompts:** [Link to prompts (stored in GitHub Wiki of your repository)]
-6. **Individual Testing Efforts:**
-   1. [Test 1 Name, Commit #ID]: [Brief explanation]
-   2. [Test 2 Name, Commit #ID]: [Brief explanation]
-   3. ...
-   4. [Test n Name, Commit #ID]: [Brief explanation]
-7. **Additional Information:**
+   - [PR #261](https://github.com/bounswe/bounswe2026group9/pull/261): ci(deploy): sync ACA secrets from GitHub Secrets on each backend update
+   - [PR #263](https://github.com/bounswe/bounswe2026group9/pull/263): feat(mobile): clickable profile buttons across all application
+   - [PR #264](https://github.com/bounswe/bounswe2026group9/pull/264): feat(backend): advanced discovery filters (category, accessibility, date)
+   - [PR #287](https://github.com/bounswe/bounswe2026group9/pull/287): feat(web): JSON-LD / Schema.org structured data on event + profile pages
+   - [PR #288](https://github.com/bounswe/bounswe2026group9/pull/288): feat(web): WCAG 2.1 / WAI-ARIA accessibility audit fixes
+   - [PR #289](https://github.com/bounswe/bounswe2026group9/pull/289): docs(api): formalize OpenAPI 3.1 contract
+   - [PR #290](https://github.com/bounswe/bounswe2026group9/pull/290): fix: enforce RFC 3339 / ISO 8601 datetime across backend and mobile
+   - [PR #291](https://github.com/bounswe/bounswe2026group9/pull/291): feat: implement GeoJSON endpoint and adopt in frontend map
+   - [PR #292](https://github.com/bounswe/bounswe2026group9/pull/292): feat(mobile): advanced discovery filters
+   - [PR #293](https://github.com/bounswe/bounswe2026group9/pull/293): feat(mobile): multi-location itinerary timeline
+   - [PR #294](https://github.com/bounswe/bounswe2026group9/pull/294): feat: similar events under each event (backend + mobile)
+   - [PR #295](https://github.com/bounswe/bounswe2026group9/pull/295): feat: location search from name (backend + mobile)
+   - [PR #308](https://github.com/bounswe/bounswe2026group9/pull/308): feat(backend): QR check-in for events
+   - [PR #310](https://github.com/bounswe/bounswe2026group9/pull/310): feat(mobile): text reviews on host profile
+   - [PR #316](https://github.com/bounswe/bounswe2026group9/pull/316): fix: suggested events cluster expansion and map fix
+   - [PR #326](https://github.com/bounswe/bounswe2026group9/pull/326): fix(mobile): cancel previous loadJob on every loadEvents call
+   - [PR #327](https://github.com/bounswe/bounswe2026group9/pull/327): feat(mobile): multi-select categories, sort options, reorder quick filters
+   - [PR #328](https://github.com/bounswe/bounswe2026group9/pull/328): chore: prepare repository for final milestone submission
+   - [PR #329](https://github.com/bounswe/bounswe2026group9/pull/329): chore: mobile E2E tests, Maestro flows, and k6 performance tests
+
+5. **Conflict Resolution:** Coordinated with Faik İhsan Südüpak on the discovery router when both the advanced-filter PR (#264) and suggested-events PR (#301) touched overlapping query parameters; resolved by agreeing on parameter namespacing before both PRs were opened.
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone. Applied for: generating Kotlin/Jetpack Compose screen boilerplate (discovery filter screens, itinerary UI, similar events list), FastAPI endpoint stubs (QR check-in, similar events ranking, location search/geocoding), debugging async coroutine race conditions in the mobile discovery flow, drafting OpenAPI 3.1 YAML specification blocks, explaining GeoJSON specification requirements, and reviewing backend logic for correctness before PR submission.
+
+7. **Individual Testing Efforts:**
+   - Maestro E2E flows for mobile login, event creation, and discovery (included in [PR #329](https://github.com/bounswe/bounswe2026group9/pull/329))
+   - k6 performance load tests for backend discovery and event detail endpoints (included in [PR #329](https://github.com/bounswe/bounswe2026group9/pull/329))
+   - Backend integration tests for the QR check-in flow (included in [PR #308](https://github.com/bounswe/bounswe2026group9/pull/308))
+
+8. **Additional Information:** Reviewed 15 pull requests from Faik İhsan Südüpak and 4 from Muhittin Köybaşı during this milestone.
+
+---
+
+### Battal Hazar (Mobile)
+
+1. **Responsibilities:** Mobile discovery filter implementation (Kotlin/Jetpack Compose) — filter bottom sheet UI, debounced search bar, ViewModel state management, API integration, result rendering, UX transitions, and performance/stability of the discovery flow.
+
+2. **Main Contributions:**
+   - Implemented the debounced search bar for the mobile discovery screen ([Issue #244](https://github.com/bounswe/bounswe2026group9/issues/244))
+   - Implemented the filter bottom sheet with quick filters and toggles ([Issue #246](https://github.com/bounswe/bounswe2026group9/issues/246))
+   - Implemented ViewModel-based state management for discovery filters ([Issue #248](https://github.com/bounswe/bounswe2026group9/issues/248))
+   - Integrated discovery filters with the backend API and handled dynamic result updates ([Issue #250](https://github.com/bounswe/bounswe2026group9/issues/250))
+   - Implemented skeleton loading and empty states and ran manual end-to-end testing of the discovery flow ([Issue #252](https://github.com/bounswe/bounswe2026group9/issues/252))
+   - Implemented result rendering and paginated update logic ([Issue #255](https://github.com/bounswe/bounswe2026group9/issues/255))
+   - Improved UX transitions and user feedback animations ([Issue #257](https://github.com/bounswe/bounswe2026group9/issues/257))
+   - Ensured performance and stability of the discovery flow under concurrent filter changes ([Issue #258](https://github.com/bounswe/bounswe2026group9/issues/258))
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #248](https://github.com/bounswe/bounswe2026group9/issues/248): [Mobile] Implement state management for discovery filters — designed the reactive ViewModel state flow for combined filter state.
+     - [Issue #250](https://github.com/bounswe/bounswe2026group9/issues/250): [Mobile] Integrate discovery filters with API — connected filter state to the backend discovery endpoint with dynamic query parameter construction and debounced re-fetch.
+     - [Issue #252](https://github.com/bounswe/bounswe2026group9/issues/252): [Mobile] Implement loading/empty states and test discovery flow — implemented skeleton loading and empty state screens and ran manual E2E verification of filter combinations.
+   - **Non-Code-Related:** No non-code issues assigned during this milestone.
+
+4. **Pull Requests:** No pull requests merged under the Final Milestone. The eight discovery filter sub-tasks ([#244](https://github.com/bounswe/bounswe2026group9/issues/244), [#246](https://github.com/bounswe/bounswe2026group9/issues/246), [#248](https://github.com/bounswe/bounswe2026group9/issues/248), [#250](https://github.com/bounswe/bounswe2026group9/issues/250), [#252](https://github.com/bounswe/bounswe2026group9/issues/252), [#255](https://github.com/bounswe/bounswe2026group9/issues/255), [#257](https://github.com/bounswe/bounswe2026group9/issues/257), [#258](https://github.com/bounswe/bounswe2026group9/issues/258)) were closed; the consolidated implementation was merged by the mobile lead as part of [PR #292](https://github.com/bounswe/bounswe2026group9/pull/292) and [PR #327](https://github.com/bounswe/bounswe2026group9/pull/327).
+
+5. **Conflict Resolution:** N/A
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Used for generating Jetpack Compose ViewModel + StateFlow boilerplate for the filter state, debugging filter state synchronization edge cases where concurrent filter changes produced inconsistent UI state, and understanding Kotlin coroutine lifecycle in the discovery flow.
+
+7. **Individual Testing Efforts:** Manual testing of the mobile discovery filter flow across different filter combinations and edge cases (empty result set, combined accessibility + category + distance sort filters).
+
+8. **Additional Information:** N/A
+
+---
+
+### Muhittin Köybaşı (Frontend — Web)
+
+1. **Responsibilities:** Web frontend development (Next.js/React) — host reviews UI, multi-location itinerary viewer, going events profile section, Playwright end-to-end acceptance tests, W3C standards research, and acceptance testing strategy documentation.
+
+2. **Main Contributions:**
+   - Implemented the host profile Reviews tab displaying free-text ratings with attendance-verified badge ([PR #313](https://github.com/bounswe/bounswe2026group9/pull/313), issue [#236](https://github.com/bounswe/bounswe2026group9/issues/236))
+   - Implemented the multi-location route mapper and itinerary timeline on the web event creation and detail pages ([PR #324](https://github.com/bounswe/bounswe2026group9/pull/324), issue [#157](https://github.com/bounswe/bounswe2026group9/issues/157))
+   - Implemented going events and attended events sections on the user profile page ([PR #325](https://github.com/bounswe/bounswe2026group9/pull/325), issue [#317](https://github.com/bounswe/bounswe2026group9/issues/317))
+   - Implemented Playwright end-to-end acceptance tests for the web application ([PR #332](https://github.com/bounswe/bounswe2026group9/pull/332), issue [#330](https://github.com/bounswe/bounswe2026group9/issues/330))
+   - Researched and recommended the W3C/IETF standards adopted for this milestone ([Issue #239](https://github.com/bounswe/bounswe2026group9/issues/239))
+   - Authored the acceptance testing strategy document defining Playwright scope and coverage criteria ([Issue #266](https://github.com/bounswe/bounswe2026group9/issues/266))
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #157](https://github.com/bounswe/bounswe2026group9/issues/157): Multi-Location Route Mapper UI & Itinerary Timeline — WEB: built the interactive multi-stop route visualisation and ordered itinerary timeline components.
+     - [Issue #317](https://github.com/bounswe/bounswe2026group9/issues/317): Show User's going/attended events on profile — WEB: implemented the profile tabs surfacing upcoming and past event participations.
+     - [Issue #236](https://github.com/bounswe/bounswe2026group9/issues/236): Detailed review/text section — WEB: added the Reviews tab to host profiles showing score, reviewer name, review text, and attendance-gated badge.
+   - **Non-Code-Related:**
+     - [Issue #239](https://github.com/bounswe/bounswe2026group9/issues/239): Explore reliable standards — evaluated WCAG 2.1, Schema.org, OpenAPI 3.1, and RFC 3339 candidates and produced the shortlist the team adopted.
+     - [Issue #266](https://github.com/bounswe/bounswe2026group9/issues/266): Create Acceptance Testing Strategy — wrote the strategy document defining scope, tooling (Playwright), and coverage acceptance criteria.
+
+4. **Pull Requests:**
+   - [PR #313](https://github.com/bounswe/bounswe2026group9/pull/313): feat(web): host profile review text section + Reviews tab
+   - [PR #324](https://github.com/bounswe/bounswe2026group9/pull/324): feat(web): multi-location itinerary viewer and route mapper
+   - [PR #325](https://github.com/bounswe/bounswe2026group9/pull/325): feat(web): going events and attended events on user profile
+   - [PR #332](https://github.com/bounswe/bounswe2026group9/pull/332): feat(web): Playwright end-to-end acceptance tests
+
+5. **Conflict Resolution:** N/A
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone. Applied for: scaffolding Next.js/React components (Reviews tab, itinerary timeline, profile going-events section), debugging TypeScript type errors in the multi-location mapper, understanding the Playwright test API for acceptance test authoring, and generating the initial draft of the standards research document for the WCAG/Schema.org evaluation.
+   - **ChatGPT (OpenAI):** Used as a secondary tool for brainstorming UI/UX layout ideas for the multi-location route display and the profile tabs.
+
+7. **Individual Testing Efforts:**
+   - Playwright end-to-end acceptance tests for web ([PR #332](https://github.com/bounswe/bounswe2026group9/pull/332)) — covers login, event creation, discovery, mark-as-going, and profile flows.
+
+8. **Additional Information:** Reviewed all 10 PRs from İbrahim Fırat Yoğurtçu during this milestone.
+
+---
+
+### Mustafa Koyuncu (Mobile)
+
+1. **Responsibilities:** Mobile development (Kotlin/Jetpack Compose) — co-responsible for user reporting flow and error handling on the mobile application.
+
+2. **Main Contributions:**
+   - Co-assigned to [Issue #161](https://github.com/bounswe/bounswe2026group9/issues/161): User Reporting Flow & Error Handling on mobile — contributed to implementing error handling screens and fallback states for network and validation errors in the mobile application.
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #161](https://github.com/bounswe/bounswe2026group9/issues/161): User Reporting Flow & Error Handling on mobile — co-implemented error handling UI and edge-case recovery screens for network failures and validation errors.
+   - **Non-Code-Related:** No non-code issues assigned during this milestone.
+
+4. **Pull Requests:** No pull requests merged under the Final Milestone.
+
+5. **Conflict Resolution:** N/A
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Used for generating Kotlin/Jetpack Compose error state screen boilerplate, understanding best practices for error handling in Compose navigation flows, and reviewing edge-case error recovery patterns for network timeouts and validation failures.
+   - **GitHub Copilot (GitHub/OpenAI):** Used for inline autocomplete during Kotlin development.
+
+7. **Individual Testing Efforts:** Manual testing of mobile error handling and edge-case recovery flows.
+
+8. **Additional Information:** N/A
+
+---
+
+### Faik İhsan Südüpak (Backend, Mobile, DevOps)
+
+1. **Responsibilities:** Backend feature development, mobile feature development (Kotlin/Jetpack Compose), DevOps and CI/CD infrastructure, test suite architecture, and NFR hardening (security headers, rate limiting, structured logging).
+
+2. **Main Contributions:**
+   - Migrated the CD pipeline from AWS EC2 to Azure Container Apps ([PR #245](https://github.com/bounswe/bounswe2026group9/pull/245), issue [#225](https://github.com/bounswe/bounswe2026group9/issues/225))
+   - Added parallel deploy jobs with path-based change detection ([PR #259](https://github.com/bounswe/bounswe2026group9/pull/259))
+   - Fixed refresh-token cookie domain for cross-subdomain authentication ([PR #262](https://github.com/bounswe/bounswe2026group9/pull/262))
+   - Implemented itinerary segments with lifecycle gap support on the backend ([PR #265](https://github.com/bounswe/bounswe2026group9/pull/265), issue [#149](https://github.com/bounswe/bounswe2026group9/issues/149))
+   - Implemented free-text reviews on host ratings backend (attendance-gated eligibility) ([PR #268](https://github.com/bounswe/bounswe2026group9/pull/268), issue [#235](https://github.com/bounswe/bounswe2026group9/issues/235))
+   - Implemented event_recommended push notifications triggered on event publish ([PR #298](https://github.com/bounswe/bounswe2026group9/pull/298), issue [#278](https://github.com/bounswe/bounswe2026group9/issues/278))
+   - Implemented suggested filter discovery backend (attendance-history scoring) ([PR #301](https://github.com/bounswe/bounswe2026group9/pull/301), issue [#284](https://github.com/bounswe/bounswe2026group9/issues/284))
+   - Implemented QR check-in on mobile ([PR #302](https://github.com/bounswe/bounswe2026group9/pull/302), issue [#234](https://github.com/bounswe/bounswe2026group9/issues/234))
+   - Implemented event_recommended notification rendering on mobile ([PR #303](https://github.com/bounswe/bounswe2026group9/pull/303), issue [#280](https://github.com/bounswe/bounswe2026group9/issues/280))
+   - Implemented "Suggested for You" filter on mobile discovery ([PR #304](https://github.com/bounswe/bounswe2026group9/pull/304), issue [#286](https://github.com/bounswe/bounswe2026group9/issues/286))
+   - Set up mobile automated testing and GitHub Actions CI pipeline ([PR #305](https://github.com/bounswe/bounswe2026group9/pull/305), issue [#227](https://github.com/bounswe/bounswe2026group9/issues/227))
+   - Pointed backend CI at a dedicated test Supabase project for isolated test runs ([PR #306](https://github.com/bounswe/bounswe2026group9/pull/306))
+   - Improved backend test coverage with repository DI pattern and unit-first test conversion ([PR #312](https://github.com/bounswe/bounswe2026group9/pull/312))
+   - NFR hardening: structured logging, performance optimizations, security headers, input sanitisation ([PR #323](https://github.com/bounswe/bounswe2026group9/pull/323))
+   - Cleaned up broken hermetic and mutation CI workflows ([PR #315](https://github.com/bounswe/bounswe2026group9/pull/315))
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #278](https://github.com/bounswe/bounswe2026group9/issues/278): Notification-based event recommendations — BACKEND: implemented the background job that fires `event_recommended` notifications to users whose attendance history overlaps with a newly published event.
+     - [Issue #284](https://github.com/bounswe/bounswe2026group9/issues/284): Suggested filter on Discovery — BACKEND: implemented the runtime scoring query that ranks events by attendance history overlap and exposes them as a "suggested" discovery bucket.
+     - [Issue #235](https://github.com/bounswe/bounswe2026group9/issues/235): Detailed review/text section — BACKEND: extended the host rating model with `reviewText`, added attendance-gated eligibility enforcement, and updated the rating API endpoints.
+   - **Non-Code-Related:**
+     - [Issue #225](https://github.com/bounswe/bounswe2026group9/issues/225): Migrate from AWS to Azure — evaluated hosting alternatives, drove the Azure Container Apps decision, and coordinated the DNS cutover and environment variable migration.
+     - [Issue #227](https://github.com/bounswe/bounswe2026group9/issues/227): Automated testing & CI for mobile — designed the mobile CI pipeline strategy (GitHub Actions + dedicated test Supabase project) and documented the coverage plan.
+
+4. **Pull Requests:**
+   - [PR #245](https://github.com/bounswe/bounswe2026group9/pull/245): Migrate CD pipeline from AWS EC2 to Azure Container Apps
+   - [PR #259](https://github.com/bounswe/bounswe2026group9/pull/259): Pipeline: parallel deploy jobs with path-based change detection
+   - [PR #262](https://github.com/bounswe/bounswe2026group9/pull/262): Fix: set refresh-token cookie on parent domain
+   - [PR #265](https://github.com/bounswe/bounswe2026group9/pull/265): feat(backend): itinerary segments + lifecycle gaps
+   - [PR #268](https://github.com/bounswe/bounswe2026group9/pull/268): feat(backend): free-text reviews on host ratings
+   - [PR #298](https://github.com/bounswe/bounswe2026group9/pull/298): Backend: event_recommended notifications on publish
+   - [PR #301](https://github.com/bounswe/bounswe2026group9/pull/301): feat: suggested-filter-discovery-backend
+   - [PR #302](https://github.com/bounswe/bounswe2026group9/pull/302): feat(mobile): QR check-in for events
+   - [PR #303](https://github.com/bounswe/bounswe2026group9/pull/303): feat(mobile): render event_recommended notifications
+   - [PR #304](https://github.com/bounswe/bounswe2026group9/pull/304): feat(mobile): "Suggested for You" filter on Discovery
+   - [PR #305](https://github.com/bounswe/bounswe2026group9/pull/305): test(mobile): testing & CI for mobile
+   - [PR #306](https://github.com/bounswe/bounswe2026group9/pull/306): chore(ci): point backend CI at dedicated test Supabase project
+   - [PR #312](https://github.com/bounswe/bounswe2026group9/pull/312): test(backend): coverage + repository DI + unit-first conversion
+   - [PR #315](https://github.com/bounswe/bounswe2026group9/pull/315): chore(ci): drop broken opt-in hermetic + mutation workflows
+   - [PR #323](https://github.com/bounswe/bounswe2026group9/pull/323): feat(backend): NFR hardening — logging, perf, security, verification
+
+5. **Conflict Resolution:** Coordinated with Can Emir Bora on the discovery endpoint when the advanced-filter PR (#264) and the suggested-events PR (#301) both touched overlapping query parameters; resolved by agreeing on parameter namespacing before merging.
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone. Applied for: generating and debugging GitHub Actions YAML workflows (parallel deploy jobs, path-based change detection, test Supabase CI configuration), troubleshooting Azure Container Apps environment variable configuration during the AWS→Azure migration, drafting pytest fixture factories for the repository DI pattern, explaining NFR hardening approaches (security headers, rate limiting, structured logging), and reviewing mobile Kotlin code for recommended notification handling.
+   - **ChatGPT (OpenAI):** Used as a secondary tool for researching Azure Container Apps pricing tiers and cross-region deployment options during the migration evaluation phase.
+
+7. **Individual Testing Efforts:**
+   - Backend unit and integration test suite (repository DI pattern enabling isolated tests, [PR #312](https://github.com/bounswe/bounswe2026group9/pull/312))
+   - Mobile automated tests and CI pipeline running against test Supabase ([PR #305](https://github.com/bounswe/bounswe2026group9/pull/305))
+
+8. **Additional Information:** Reviewed 15 pull requests from Can Emir Bora during this milestone, covering all backend and mobile feature PRs.
+
+---
+
+### İbrahim Fırat Yoğurtçu (Frontend — Web)
+
+1. **Responsibilities:** Web frontend development (Next.js/React) — new UI feature implementation, Playwright automated test suite, and wiki documentation (project retrospective, customer meeting notes, data strategy).
+
+2. **Main Contributions:**
+   - Implemented clickable host profile navigation across all event and discovery pages ([PR #296](https://github.com/bounswe/bounswe2026group9/pull/296), issue [#240](https://github.com/bounswe/bounswe2026group9/issues/240))
+   - Implemented host profile Reviews tab with free-text reviews ([PR #297](https://github.com/bounswe/bounswe2026group9/pull/297), issue [#236](https://github.com/bounswe/bounswe2026group9/issues/236))
+   - Implemented advanced discovery filters & dynamic filter UI on web ([PR #299](https://github.com/bounswe/bounswe2026group9/pull/299), issue [#156](https://github.com/bounswe/bounswe2026group9/issues/156))
+   - Built the web automated test suite and GitHub Actions CI workflow ([PR #300](https://github.com/bounswe/bounswe2026group9/pull/300), issue [#228](https://github.com/bounswe/bounswe2026group9/issues/228))
+   - Implemented "Suggested for You" filter on web discovery ([PR #307](https://github.com/bounswe/bounswe2026group9/pull/307), issue [#285](https://github.com/bounswe/bounswe2026group9/issues/285))
+   - Implemented multi-location route mapper and itinerary timeline on web ([PR #309](https://github.com/bounswe/bounswe2026group9/pull/309), issue [#157](https://github.com/bounswe/bounswe2026group9/issues/157))
+   - Implemented similar events section on web event detail page ([PR #319](https://github.com/bounswe/bounswe2026group9/pull/319), issue [#282](https://github.com/bounswe/bounswe2026group9/issues/282))
+   - Implemented event_recommended notification rendering on web ([PR #320](https://github.com/bounswe/bounswe2026group9/pull/320), issue [#279](https://github.com/bounswe/bounswe2026group9/issues/279))
+   - Implemented place autocomplete, reverse-geocode, and address display on web ([PR #321](https://github.com/bounswe/bounswe2026group9/pull/321), issues [#270](https://github.com/bounswe/bounswe2026group9/issues/270) / [#273](https://github.com/bounswe/bounswe2026group9/issues/273))
+   - Implemented QR check-in display and host attendee roster on web ([PR #322](https://github.com/bounswe/bounswe2026group9/pull/322), issue [#233](https://github.com/bounswe/bounswe2026group9/issues/233))
+   - Wrote the Project Retrospective wiki page ([Issue #253](https://github.com/bounswe/bounswe2026group9/issues/253))
+   - Documented Customer Meeting 2 on the wiki ([Issue #260](https://github.com/bounswe/bounswe2026group9/issues/260))
+   - Authored the Data Strategy wiki page ([Issue #267](https://github.com/bounswe/bounswe2026group9/issues/267))
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #156](https://github.com/bounswe/bounswe2026group9/issues/156): Advanced Discovery UI & Dynamic Filtering — WEB: built the full filter panel (multi-select categories, accessibility toggles, date range, distance sort) wired to the backend discovery query API.
+     - [Issue #282](https://github.com/bounswe/bounswe2026group9/issues/282): Similar event suggestions — WEB: implemented the similar events horizontal scroll section on the event detail page, consuming the ranked list from the backend.
+     - [Issue #228](https://github.com/bounswe/bounswe2026group9/issues/228): Automated testing & CI for web — built the Playwright test suite from scratch and integrated it into GitHub Actions CI, covering authentication, event creation, discovery, and profile flows.
+   - **Non-Code-Related:**
+     - [Issue #253](https://github.com/bounswe/bounswe2026group9/issues/253): Project Retrospective Wiki Page — wrote the retrospective covering technical decisions, process changes, and lessons learned during the final milestone.
+     - [Issue #260](https://github.com/bounswe/bounswe2026group9/issues/260): Document Customer Meeting 2 — transcribed and formatted the second customer meeting notes on the wiki.
+     - [Issue #267](https://github.com/bounswe/bounswe2026group9/issues/267): Data Strategy Wiki Page — authored the document describing database schema decisions and data access patterns.
+
+4. **Pull Requests:**
+   - [PR #296](https://github.com/bounswe/bounswe2026group9/pull/296): feat(web): clickable profile buttons across event pages
+   - [PR #297](https://github.com/bounswe/bounswe2026group9/pull/297): feat(web): host profile review text section + Reviews tab
+   - [PR #299](https://github.com/bounswe/bounswe2026group9/pull/299): feat(web): advanced discovery filters & dynamic UI
+   - [PR #300](https://github.com/bounswe/bounswe2026group9/pull/300): test(web): automated test suite + frontend CI workflow
+   - [PR #307](https://github.com/bounswe/bounswe2026group9/pull/307): feat(web): "Suggested for You" filter on Discovery
+   - [PR #309](https://github.com/bounswe/bounswe2026group9/pull/309): feat(web): multi-location route mapper + itinerary timeline
+   - [PR #319](https://github.com/bounswe/bounswe2026group9/pull/319): feat(web): similar events section on event detail
+   - [PR #320](https://github.com/bounswe/bounswe2026group9/pull/320): feat(web): render event_recommended notifications
+   - [PR #321](https://github.com/bounswe/bounswe2026group9/pull/321): feat(web): place autocomplete + reverse-geocode + address display
+   - [PR #322](https://github.com/bounswe/bounswe2026group9/pull/322): feat(web): QR check-in display + host attendee roster
+
+5. **Conflict Resolution:** All web PRs were reviewed and merged cleanly by Muhittin Köybaşı with no merge conflicts requiring manual resolution.
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Primary AI assistant used throughout the milestone. Applied for: scaffolding Next.js/React components (advanced filter panel, similar events section, notification renderer, place autocomplete UI), generating Playwright test scripts for authentication and discovery flows, debugging TypeScript integration issues with the Nominatim geocoding API response shape, drafting wiki pages (retrospective, customer meeting notes, data strategy), and explaining Playwright selector best practices for robust test assertions.
+   - **ChatGPT (OpenAI):** Used as a secondary tool for brainstorming wiki page structure and reviewing documentation drafts before publishing.
+
+7. **Individual Testing Efforts:**
+   - Playwright automated web test suite ([PR #300](https://github.com/bounswe/bounswe2026group9/pull/300)) — covers authentication, event creation, discovery, mark-as-going, and profile flows.
+   - Manual testing of all 10 web feature PRs prior to requesting review.
+
+8. **Additional Information:** N/A
 
 ---
 
