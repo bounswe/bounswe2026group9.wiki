@@ -31,6 +31,7 @@
     <li><a href="./Data-Strategy">Data Strategy</a></li>
     <li><a href="./Acceptance Testing Strategy">Acceptance Testing Strategy</a></li>
     <li><a href="./Final-Demo-Plan">Final Demo Plan</a></li>
+    <li><a href="./Final-Milestone-Deliverables">Final Milestone Deliverables</a></li>
   </ul>
 
   <details class="wiki-collapsible" open>
