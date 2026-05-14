@@ -59,7 +59,9 @@
 
   <div class="wiki-title">Class Diagram</div>
   <ul class="wiki-list">
-    <li><a href="./Class-Diagram">Class Diagram - [FINAL]</a></li>
+    <li><a href="./Class-Diagram">Class Diagram</a></li>
+    <li><a href="./Class-Diagram-Final">Class Diagram - [FINAL]</a></li>
+
   </ul>
 
   <details class="wiki-collapsible" open>
