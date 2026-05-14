@@ -51,7 +51,9 @@
       <li><a href="./Use-Case-Diagram-1">Use Case Diagram - [1]</a></li>
       <li><a href="./Use-Case-Diagram-2">Use Case Diagram - [2]</a></li>
       <li><a href="./Use-Case-Diagram-3">Use Case Diagram - [3]</a></li>
-      <li><a href="./Use-Case-Diagram-Final">Use Case Diagram - [FINAL]</a></li>
+      <li><a href="./Use-Case-Diagram-Final">Use Case Diagram Merged </a></li>
+      <li><a href="./Use-Case-Diagram-Final2">Use Case Diagram Final </a></li>
+
     </ul>
   </details>
 
