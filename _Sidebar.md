@@ -53,7 +53,6 @@
       <li><a href="./Use-Case-Diagram-3">Use Case Diagram - [3]</a></li>
       <li><a href="./Use-Case-Diagram-Final">Use Case Diagram Merged </a></li>
       <li><a href="./Use-Case-Diagram-Final2">Use Case Diagram Final </a></li>
-
     </ul>
   </details>
 
@@ -63,7 +62,6 @@
   <ul class="wiki-list">
     <li><a href="./Class-Diagram">Class Diagram</a></li>
     <li><a href="./Class-Diagram-Final">Class Diagram - [FINAL]</a></li>
-
   </ul>
 
   <details class="wiki-collapsible" open>
