@@ -36,10 +36,10 @@
 
 ## 2. Project Documentation
 
-- **Final SRS:** [Link to SRS]
+- **Final SRS:** [Final Requirements](https://github.com/bounswe/bounswe2026group9/wiki/Final-Requirements)
 - **Final Design:** [Link to UML Diagrams]
-- **Deployed Web App:** [Link]
-- **Mobile Release:** [Link to GitHub Release with .apk]
+- **Deployed Web App:** https://thesocialeventmapper.social
+- **Mobile Release:** [1.0.0 (Official Release)](https://github.com/bounswe/bounswe2026group9/releases/tag/final-milestone)
 
 ---
 
