@@ -541,19 +541,19 @@ Final screenshots are maintained in the repository under [docs/final-ui-screensh
 
 #### Test Execution Reports
 
-Test reports are generated as CI artifacts on every run. The links below point to the latest passing CI run for each platform; HTML and XML reports are downloadable from the **Artifacts** section of each run.
+All report files are committed to the repository under [`reports/`](https://github.com/bounswe/bounswe2026group9/tree/main/reports).
 
-- **Backend API:**
-  - HTML (pytest output + coverage): [Backend CI run — latest passing](https://github.com/bounswe/bounswe2026group9/actions/runs/25604687121)
-  - XML (`coverage.xml`, pytest-cov): available as the `coverage-unit-fast` artifact in the same run
+- **Backend API** — 413 tests passed, 100% pass rate
+  - HTML (pytest-cov): [reports/backend/htmlcov/index.html](https://github.com/bounswe/bounswe2026group9/blob/main/reports/backend/htmlcov/index.html)
+  - XML (pytest-cov): [reports/backend/coverage.xml](https://github.com/bounswe/bounswe2026group9/blob/main/reports/backend/coverage.xml)
 
-- **Web Application:**
-  - HTML (Playwright report): [Frontend CI run — main branch](https://github.com/bounswe/bounswe2026group9/actions/runs/25754916994)
-  - XML (coverage): available as the `coverage-report` artifact in the same run
+- **Web Application** — 159 tests passed (28 test files)
+  - HTML (Vitest coverage): [reports/frontend/coverage/index.html](https://github.com/bounswe/bounswe2026group9/blob/main/reports/frontend/coverage/index.html)
+  - XML (JUnit): [reports/frontend/test-results.xml](https://github.com/bounswe/bounswe2026group9/blob/main/reports/frontend/test-results.xml)
 
-- **Mobile Application:**
-  - HTML (Gradle test report): available as the `android-fast-reports` artifact in [Android CI run](https://github.com/bounswe/bounswe2026group9/actions/runs/25754938965) — path `mobile/app/build/reports/tests/testDebugUnitTest/index.html` (**80 tests, 0 failures, 100%**)
-  - XML (JUnit): available as `android-fast-reports` artifact in the same run — path `mobile/app/build/test-results/`
+- **Mobile Application** — 80 tests passed, 0 failures, 100% pass rate
+  - HTML (Gradle): [reports/mobile/tests/testDebugUnitTest/index.html](https://github.com/bounswe/bounswe2026group9/blob/main/reports/mobile/tests/testDebugUnitTest/index.html)
+  - XML (JUnit): [reports/mobile/test-results/testDebugUnitTest/](https://github.com/bounswe/bounswe2026group9/tree/main/reports/mobile/test-results/testDebugUnitTest)
 
 ---
 
