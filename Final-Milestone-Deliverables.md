@@ -190,116 +190,237 @@ Requirement status is evaluated against the [Final Requirements](https://github.
 
 #### API Documentation
 
-- [Link to your live API documentation]
+- **Live Swagger UI:** https://api.thesocialeventmapper.social/docs
+- **OpenAPI JSON:** https://api.thesocialeventmapper.social/openapi.json
 
 #### Sample Usage Scenarios
 
-**Scenario 1: [Name of Scenario]**
+**Scenario 1: Personalised Suggested Discovery**
 
-- **Endpoint:** `[METHOD] /api/path`
+- **Endpoint:** `GET /events?suggested=true&page_size=1`
 
-- **Scenario Description:** [Description]
+- **Scenario Description:** An authenticated attendee asks for personalised event suggestions; the API ranks upcoming events based on the categories of events the user previously attended.
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
+curl -X GET "https://api.thesocialeventmapper.social/events?suggested=true&page_size=1" \
+  -H "Authorization: Bearer <ACCESS_TOKEN>"
 ```
 
 - **The Response:**
 
 ```json
 {
-  "field": "value"
+  "items": [
+    {
+      "id": "3d497d9f-2b48-4536-a1e4-8c25b94ce6ad",
+      "host_id": "1deb10c8-3a8d-4521-9adc-3fc1e7d68f40",
+      "title": "Bird Observation Walk - Belgrad Forest",
+      "description": "A guided birdwatching walk through the ancient oak forests of Belgrad Forest, one of Istanbul's most biodiverse green spaces. We will follow a carefully planned three-stop route, pausing at key observation points where migratory and resident bird species are most active in the early morning hours.",
+      "start_datetime": "2026-05-16T05:30:00+00:00",
+      "end_datetime": "2026-05-16T11:00:00+00:00",
+      "visibility": "public",
+      "is_age_restricted": false,
+      "attendee_limit": 12,
+      "attendee_count": 1,
+      "status": "published",
+      "is_bookmarked": false,
+      "attendance_status": "going",
+      "access_request_status": null,
+      "has_access": false,
+      "going_count": 1,
+      "bookmark_count": 0,
+      "is_full": false,
+      "categories": [
+        {
+          "id": "0118c152-c547-4cc0-a46a-8e2387fbb22f",
+          "name": "Outdoor",
+          "is_predefined": true,
+          "is_approved": true
+        }
+      ],
+      "primary_location": {
+        "id": "2fab674e-113c-4b36-8414-e84447ab0b6d",
+        "name": "Belgrad Ormanı",
+        "latitude": 41.186599,
+        "longitude": 28.969778,
+        "is_primary": true,
+        "order_index": 1,
+        "location_address": "Belgrad Ormanı Çıkış Yolu, Bahçeköy Kemer Mahallesi, Sarıyer"
+      },
+      "primary_image_url": "https://cmmtbmjurkswrlnhohwh.supabase.co/storage/v1/object/public/event-images/3d497d9f-2b48-4536-a1e4-8c25b94ce6ad/44fdb215eb604017bfde0c3bb413c908.jpg?"
+    }
+  ],
+  "total": 7,
+  "page": 1,
+  "page_size": 1,
+  "total_pages": 7,
+  "suggested_fallback": false,
+  "suggested_fallback_reason": null
 }
 ```
 
 ---
 
-**Scenario 2: [Name of Scenario]**
+**Scenario 2: Similar Event Suggestions**
 
-- **Endpoint:** `[METHOD] /api/path`
+- **Endpoint:** `GET /events/{event_id}/similar`
 
-- **Scenario Description:** [Description]
+- **Scenario Description:** A user opens an event detail page and the API computes similar upcoming events using category overlap, same-host bonus, and geographical proximity.
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
+curl -X GET "https://api.thesocialeventmapper.social/events/3d497d9f-2b48-4536-a1e4-8c25b94ce6ad/similar"
 ```
 
-- **The Response:**
+- **The Response:** The actual response contained 5 ranked event cards; it is truncated to the first 2 cards here for length.
+
+```json
+[
+  {
+    "id": "e03211d1-3eb6-496b-9001-63ec8bf10729",
+    "host_id": "82ec6e8d-2ee3-4d83-bd3f-8367f29ec226",
+    "title": "Morning Birdwatching at Emirgan Grove",
+    "description": null,
+    "start_datetime": "2026-06-14T05:00:00+00:00",
+    "end_datetime": "2026-06-14T08:00:00+00:00",
+    "visibility": "public",
+    "is_age_restricted": false,
+    "attendee_limit": null,
+    "attendee_count": 14,
+    "status": "published",
+    "categories": [
+      {
+        "id": "0118c152-c547-4cc0-a46a-8e2387fbb22f",
+        "name": "Outdoor",
+        "is_predefined": true,
+        "is_approved": true
+      }
+    ],
+    "primary_location": {
+      "id": "45968a94-217a-429d-969c-8a73b57738bf",
+      "name": "Emirgan Grove Entrance",
+      "latitude": 41.0957,
+      "longitude": 29.0567,
+      "is_primary": true,
+      "order_index": 0,
+      "location_address": "Emirgan Grove, Sariyer, Istanbul"
+    }
+  },
+  {
+    "id": "b1ac67b9-6683-41a7-ba3d-d28ea5ecb51e",
+    "host_id": "7eb89c8a-d000-482a-b896-5e6b3ae7e9b3",
+    "title": "Kilyos Private Beach Night",
+    "description": null,
+    "start_datetime": "2026-06-14T18:00:00+00:00",
+    "end_datetime": "2026-06-14T23:00:00+00:00",
+    "visibility": "private",
+    "is_age_restricted": false,
+    "attendee_limit": null,
+    "attendee_count": 9,
+    "status": "published",
+    "categories": [
+      {
+        "id": "0118c152-c547-4cc0-a46a-8e2387fbb22f",
+        "name": "Outdoor",
+        "is_predefined": true,
+        "is_approved": true
+      },
+      {
+        "id": "b981d160-9312-4e77-80dc-85ce01c53981",
+        "name": "Nightlife",
+        "is_predefined": true,
+        "is_approved": true
+      }
+    ],
+    "primary_location": {
+      "id": "bc33c731-e5ec-42de-be69-781ca938f202",
+      "name": "Kilyos Beach",
+      "latitude": 41.25,
+      "longitude": 29.005,
+      "is_primary": true,
+      "order_index": 0,
+      "location_address": "Kilyos Beach, Sariyer, Istanbul"
+    }
+  }
+]
+```
+
+---
+
+**Scenario 3: Attendee QR Token Retrieval**
+
+- **Endpoint:** `GET /attendances/me/{event_id}/qr`
+
+- **Scenario Description:** A user who marked an event as Going retrieves their signed QR payload so the host can scan it during check-in.
+
+- **The Request:**
+
+```bash
+curl -X GET "https://api.thesocialeventmapper.social/attendances/me/3d497d9f-2b48-4536-a1e4-8c25b94ce6ad/qr" \
+  -H "Authorization: Bearer <ACCESS_TOKEN>"
+```
+
+- **The Response:** The signed token was present in the live response and is redacted here because it is a credential-like check-in payload.
 
 ```json
 {
-  "field": "value"
+  "token": "<signed-qr-payload-redacted>",
+  "expires_at": "2026-05-16T11:00:00+00:00"
 }
 ```
 
 ---
 
-**Scenario 3: [Name of Scenario]**
+**Scenario 4: GeoJSON Map Discovery with Spatial Ranking**
 
-- **Endpoint:** `[METHOD] /api/path`
+- **Endpoint:** `GET /events/geojson?quick_filter=upcoming&near_lat=41.0768&near_lng=29.0444&radius_km=1&sort=distance`
 
-- **Scenario Description:** [Description]
+- **Scenario Description:** The map view requests nearby upcoming events as an RFC 7946 GeoJSON `FeatureCollection`, sorted by distance from the selected map center.
 
 - **The Request:**
 
 ```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
+curl -X GET "https://api.thesocialeventmapper.social/events/geojson?quick_filter=upcoming&near_lat=41.0768&near_lng=29.0444&radius_km=1&sort=distance"
 ```
 
 - **The Response:**
 
 ```json
 {
-  "field": "value"
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0444,
+          41.0768
+        ]
+      },
+      "properties": {
+        "id": "060079be-22be-4f28-ae15-276485efd4f8",
+        "host_id": "22240f60-1a1f-4365-a1b5-ee6596ef5ffc",
+        "title": "Jazz Night at Bebek",
+        "start_datetime": "2026-05-20T16:00:00+00:00",
+        "status": "published",
+        "visibility": "public",
+        "primary_category": "Music",
+        "attendee_count": 6,
+        "attendee_limit": 30,
+        "is_bookmarked": null,
+        "attendance_status": null,
+        "going_count": 6,
+        "bookmark_count": 2,
+        "primary_image_url": "https://cmmtbmjurkswrlnhohwh.supabase.co/storage/v1/object/public/event-images/background/060079be-22be-4f28-ae15-276485efd4f8.png"
+      }
+    }
+  ]
 }
 ```
-
----
-
-**Scenario 4: [Name of Scenario]**
-
-- **Endpoint:** `[METHOD] /api/path`
-
-- **Scenario Description:** [Description]
-
-- **The Request:**
-
-```bash
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }'
-```
-
-- **The Response:**
-
-```json
-{
-  "field": "value"
-}
-```
-
 ---
 
 ### 4.4 User Interface / User Experience
