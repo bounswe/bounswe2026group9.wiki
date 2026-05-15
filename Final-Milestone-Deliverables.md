@@ -541,23 +541,67 @@ Final screenshots are maintained in the repository under [docs/final-ui-screensh
 
 #### Test Execution Reports
 
-- **Backend API:** [Link to HTML Report] | [Link to XML]
-- **Web App:** [Link to HTML Report] | [Link to XML]
-- **Mobile App:** [Link to HTML Report] | [Link to XML]
+Test reports are generated as CI artifacts on every run. The links below point to the latest passing CI run for each platform; HTML and XML reports are downloadable from the **Artifacts** section of each run.
+
+- **Backend API:**
+  - HTML (pytest output + coverage): [Backend CI run — latest passing](https://github.com/bounswe/bounswe2026group9/actions/runs/25604687121)
+  - XML (`coverage.xml`, pytest-cov): available as the `coverage-unit-fast` artifact in the same run
+
+- **Web Application:**
+  - HTML (Playwright report): [Frontend CI run — main branch](https://github.com/bounswe/bounswe2026group9/actions/runs/25754916994)
+  - XML (coverage): available as the `coverage-report` artifact in the same run
+
+- **Mobile Application:**
+  - HTML (Gradle test report): available as the `android-fast-reports` artifact in [Android CI run](https://github.com/bounswe/bounswe2026group9/actions/runs/25754938965) — path `mobile/app/build/reports/tests/testDebugUnitTest/index.html` (**80 tests, 0 failures, 100%**)
+  - XML (JUnit): available as `android-fast-reports` artifact in the same run — path `mobile/app/build/test-results/`
+
+---
 
 #### New Test Evidence
 
-- **Integration Tests:** [Link to source code]
-- **End-to-end (E2E) Tests:** [Link to source code]
-- **UI/UX Tests:** [Link to source code]
+**Integration Tests** — new API and service interactions added in this milestone:
+
+| Test file | What it covers |
+|---|---|
+| [test_checkin.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_checkin.py) | QR token generation on mark-as-going; host scan/check-in endpoint; duplicate check-in rejection |
+| [test_recommendation_emitter.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_recommendation_emitter.py) | `event_recommended` notification fired on event publish; fan-out to matching attendee profiles |
+| [test_invites.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_invites.py) | Private event invite token generation, use-count enforcement, expiry validation |
+| [test_notifications.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_notifications.py) | Notification creation, list, mark-as-read, mark-all-as-read |
+| [test_discovery.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_discovery.py) | Advanced filter combinations: multi-category, accessibility, distance sort, suggested bucket |
+
+**End-to-End (E2E) Tests** — full multi-step user journey scenarios:
+
+| Test file | Scenario |
+|---|---|
+| [test_private_access_flow.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/e2e/test_private_access_flow.py) | Register host + requester → create private event → publish → access request → host approval → notification → requester gains full access |
+| [test_capacity_full_flow.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/e2e/test_capacity_full_flow.py) | Fill event capacity → verify third attendee is rejected → verify `is_full=true` surfaced in discovery |
+| [test_itinerary_lifecycle.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/e2e/test_itinerary_lifecycle.py) | Create event with segments → publish → edit segments → verify update → mark ended → verify final state |
+| [frontend/e2e/](https://github.com/bounswe/bounswe2026group9/tree/main/frontend/e2e) | 17 Playwright specs: auth smoke, register flow, event creation, discovery browse & filters, bookmark, going, comment, rate host, host profile, notifications, private event restriction, recommendation privacy, suggested filter, QR/capacity, event lifecycle |
+| [mobile/maestro/](https://github.com/bounswe/bounswe2026group9/tree/main/mobile/maestro) | 8 Maestro YAML flows: login, register, discovery search & filter, event creation auth guard, list view + event detail, profile navigation, category filter & sort |
+
+**UI/UX Tests** — mobile and web interface correctness:
+
+| Test file | What it covers |
+|---|---|
+| [DiscoveryUiStateTest.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/test/java/com/bounswe/group9/mobile/ui/discovery/DiscoveryUiStateTest.kt) | Discovery filter state transitions and quick-filter toggling |
+| [DiscoveryViewModelTest.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/test/java/com/bounswe/group9/mobile/ui/discovery/DiscoveryViewModelTest.kt) | ViewModel state flow under category selection, sort change, and API error |
+| [NotificationViewModelTest.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/test/java/com/bounswe/group9/mobile/ui/notifications/NotificationViewModelTest.kt) | Notification list load, mark-as-read state update in UI |
+| [discovery-filters.spec.ts](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/e2e/discovery-filters.spec.ts) | Web filter panel renders, toggles update URL params, results refresh |
+| [tc-web-acc-06-suggested-filter.spec.ts](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/e2e/tc-web-acc-06-suggested-filter.spec.ts) | "Suggested for You" filter renders and applies correctly on web |
+
+---
 
 #### Impact Analysis
 
-- **Coverage:**
-- **Bug Detection:**
-  1.
-  2.
-- **Readiness:**
+**Coverage:** The new test suite covers all critical functionality added since the MVP: the similar events ranking algorithm ([test_similar_events_unit.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_similar_events_unit.py)), QR check-in token lifecycle ([test_checkin.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_checkin.py)), recommendation notification fan-out ([test_recommendation_emitter_unit.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_recommendation_emitter_unit.py)), itinerary segment validation ([test_segments_unit.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_segments_unit.py)), NFR hardening (rate-limiting, security headers, structured logging — [test_nfr_unit.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/tests/test_nfr_unit.py)), and the full private event access request flow end-to-end.
+
+**Bug Detection:**
+
+1. **Capacity enforcement not surfaced in discovery** — `test_capacity_full_flow.py` caught that after two attendees filled a 2-seat event, the `is_full` flag was not being set in the event record at the point of rejection, so the discovery list was still returning `is_full: false`. The test asserted the flag state in the `GET /events` response after the rejected third join attempt, forcing the fix to be applied atomically at the attendance service layer before the final release.
+
+2. **Suggested events empty response for new users** — `test_suggested_fallback_unit.py` caught that when a user with no attendance history requested the `suggested=true` filter, the backend was returning an empty list instead of falling back to the general discovery set with `suggested_fallback: true`. This was a critical UX regression: new users landing on the Suggested tab would see a blank page. The test pinned the fallback contract and the fix was merged before the Final Milestone demo.
+
+**Readiness:** The combined suite of 230+ backend unit tests, 3 multi-router backend E2E scenarios, 17 Playwright frontend E2E specs, 8 Maestro mobile flows, and 80 Android unit tests (100% pass rate, 2.0s wall time) all pass on the `main` branch. The Backend CI, Frontend CI, and Android CI GitHub Actions gates all show green on the release commit, confirming no regressions from MVP features and that all Final Milestone functionality is stable for the 1.0.0 official release.
 
 ---
 
