@@ -29,20 +29,20 @@ The system enables users to discover nearby social events in real time and allow
 <td width="50%" valign="top">
 
 ### Objectives
-- **Interactive Discovery:** Real-time map interface for users.
-- **Event Management:** Enable hosts to publish, update, and cancel events efficiently.
-- **Advanced Search:** Filter by time window, distance, and category.
-- **Visibility Control:** Support for both public and private events.
-- **Data Standardization:** Support archival metadata standards.
+- **Interactive Discovery:** Real-time map and list interface with personalised "Suggested for You" filtering and similar-event recommendations.
+- **Event Management:** Enable hosts to publish, update, and cancel events; define multi-location itineraries; manage attendees via QR code check-in and attendee roster.
+- **Advanced Search:** Multi-select category filter, accessibility feature filter, distance sort, date/time range, and quick filters (Today, This Week, Upcoming).
+- **Visibility Control:** Support for both public and private events with token-based invite links and access request flows.
+- **Standards Compliance:** WCAG 2.1 accessibility, Schema.org/JSON-LD structured data, OpenAPI 3.1 API documentation, RFC 3339 datetimes, GeoJSON geographic data.
 
 </td>
 <td width="50%" valign="top">
 
 ### Technical Challenges
-- **Complex Queries:** Geospatial-temporal querying & distance-based search.
-- **Real-time Handling:** Managing live updates and sudden cancellations.
-- **Security:** Backend-enforced private event access control.
-- **Deployment:** Fully Dockerized deployment with CI/CD for mobile builds.
+- **Complex Queries:** Geospatial-temporal querying, distance-based search, attendance-history similarity scoring, and personalised event ranking.
+- **Real-time Handling:** Managing live updates, sudden cancellations, and event recommendation notification delivery.
+- **Security:** Backend-enforced private event access control, rate limiting, security headers, and QR token generation with expiry validation.
+- **Deployment:** Deployed on Azure Container Apps with Dockerised services, path-based CI/CD pipelines, and automated test suites for all three platforms (backend, web, mobile).
 
 </td>
 </tr>
