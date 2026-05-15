@@ -22,6 +22,7 @@
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Team%E2%80%90Policies">Team Policies</a></li>
     <li><a href="./Test-Plan-and-Coverage">Test Plan & Coverage</a></li>
     <li><a href="./MVP-Demo-Plan">MVP Demo Plan</a></li>
+    <li><a href="./MVP-Milestone-Deliverables">MVP Milestone Deliverables</a></li>
     <li><a href="./Communication-Plan">Communication Plan</a></li>
     <li><a href="./Responsibility-Assignment-Matrix">Responsibility Assignment Matrix</a></li>
     <li><a href="https://github.com/bounswe/bounswe2026group9/wiki/Test-Reports">MVP Test Execution Reports</a></li>
