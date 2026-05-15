@@ -489,16 +489,53 @@ Final screenshots are maintained in the repository under [docs/final-ui-screensh
 
 #### Compliance Summary
 
--
+| Standard | Where It Is Used | Implementation Status | Evidence |
+|---|---|---|---|
+| [OpenAPI 3.1](https://spec.openapis.org/oas/v3.1.0) | Backend API contract, Swagger UI, OpenAPI JSON, web/mobile client integration. | Implemented | [backend/app/main.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/main.py), [Live Swagger UI](https://api.thesocialeventmapper.social/docs), [OpenAPI JSON](https://api.thesocialeventmapper.social/openapi.json) |
+| [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339) / ISO 8601 date-time representation | Event start/end times, itinerary segment times, invite/QR expiry, mobile and web display formatting. | Implemented | [backend/app/services/event.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/services/event.py), [backend/sql/002_create_core_tables.sql](https://github.com/bounswe/bounswe2026group9/blob/main/backend/sql/002_create_core_tables.sql), [mobile DateUtils.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/common/DateUtils.kt), [frontend event-form.ts](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/lib/event-form.ts) |
+| [GeoJSON RFC 7946](https://www.rfc-editor.org/rfc/rfc7946) | Map-based event discovery and spatial event responses. | Implemented | [backend/app/models/geojson.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/models/geojson.py), [GET /events/geojson](https://api.thesocialeventmapper.social/docs#/events/list_events_geojson_endpoint_events_geojson_get) |
+| [JSON-LD 1.1](https://www.w3.org/TR/json-ld11/) with [Schema.org](https://schema.org/) vocabulary | Machine-readable event and host profile metadata. | Implemented | [frontend/src/lib/structured-data.ts](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/lib/structured-data.ts), [frontend/src/components/json-ld.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/json-ld.tsx), [event detail page](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/event/%5Bid%5D/page.tsx), [host profile page](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/profile/host-profile-page.tsx) |
+| [WCAG 2.2](https://www.w3.org/TR/WCAG22/) and [WAI-ARIA](https://www.w3.org/TR/wai-aria-1.2/) practices | Accessible labels, dialogs, status/alert regions, keyboard-visible focus, filter groups, switches, combobox/listbox semantics, and mobile content descriptions. | Implemented as accessibility practices; no formal third-party WCAG certification was performed. | [filter-sidebar.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/discovery/filter-sidebar.tsx), [location-search-input.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/events/location-search-input.tsx), [attendee-qr-modal.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/event/attendee-qr-modal.tsx), [mobile DiscoveryScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/discovery/DiscoveryScreen.kt) |
+| QR Code representation with signed check-in payloads | Attendee check-in QR generation on web/mobile and host-side scanning on mobile. | Implemented | [backend/app/services/attendance.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/services/attendance.py), [frontend attendee-qr-modal.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/event/attendee-qr-modal.tsx), [mobile AttendeeQrSheet.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/eventdetail/AttendeeQrSheet.kt), [mobile HostScanScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/checkin/HostScanScreen.kt) |
+| [JWT RFC 7519](https://www.rfc-editor.org/rfc/rfc7519) and [OAuth 2.0 Bearer Token usage](https://www.rfc-editor.org/rfc/rfc6750) conventions | Access-token authentication and protected API calls. | Implemented | [backend/app/services/auth.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/services/auth.py), [backend/app/middleware/auth.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/middleware/auth.py), [backend/app/main.py](https://github.com/bounswe/bounswe2026group9/blob/main/backend/app/main.py) |
 
 #### Deep Dive
 
-**Standard:**
+**Standard: OpenAPI 3.1**
 
-- **Evidence:**
-- **Reasoning:**
+- **Evidence:** The FastAPI application declares the API as an OpenAPI 3.1 contract, exposes `/docs`, `/redoc`, and `/openapi.json`, and documents endpoint tags, authentication conventions, pagination, timestamps, and error envelopes. The live API documentation was also used in section 4.3 for endpoint examples.
+- **Reasoning:** The project has a backend, a web client, and a mobile client. A formal OpenAPI contract prevents endpoint behavior from being documented only in scattered implementation notes and gives all clients a shared source of truth for paths, request bodies, response schemas, security, and validation errors.
 
----
+**Standard: RFC 3339 / ISO 8601 Date-Time Representation**
+
+- **Evidence:** The backend rejects timezone-naive event and segment datetimes, stores event times as `TIMESTAMPTZ`, serializes datetimes with `.isoformat()`, and validates that event and segment ranges are ordered and non-overlapping. The web client builds ISO strings for event payloads, while the mobile client parses RFC 3339 / ISO 8601 strings and formats them in the device timezone.
+- **Reasoning:** Event discovery, event lifecycle transitions, notifications, QR expiry, and itinerary segments all depend on comparing times consistently across backend, web, and mobile. Requiring timezone-aware timestamps avoids ambiguous local-time behavior.
+
+**Standard: GeoJSON RFC 7946**
+
+- **Evidence:** The backend defines `Point`, `Feature`, and `FeatureCollection` models with longitude-latitude coordinate order and exposes `GET /events/geojson` as an RFC 7946 `FeatureCollection`. The endpoint reuses the same discovery filters as `GET /events`, so map and list discovery remain consistent.
+- **Reasoning:** Map discovery is a core feature. GeoJSON gives the API a standard spatial payload that is easy for web and mobile map clients to consume without inventing a custom map marker format.
+
+**Standard: JSON-LD 1.1 and Schema.org**
+
+- **Evidence:** The frontend builds Schema.org `Event` objects for event detail pages and `Person` plus `AggregateRating` objects for host profile pages, then renders them as `<script type="application/ld+json">`. Private event pages emit only a visibility-safe subset and avoid leaking protected location, image, description, or attendee details.
+- **Reasoning:** Public events, places, hosts, and ratings are structured real-world entities. JSON-LD with Schema.org makes that public metadata machine-readable while preserving the application's existing privacy rules.
+
+**Standard: WCAG / WAI-ARIA Accessibility Practices**
+
+- **Evidence:** The web UI uses semantic landmarks and labels such as `aria-label`, `aria-labelledby`, `role="dialog"`, `role="status"`, `role="alert"`, `role="switch"`, `aria-checked`, `role="combobox"`, `role="listbox"`, and visible focus states. The mobile UI adds meaningful `contentDescription` and semantics for key controls such as notifications, map/list toggles, filters, QR screens, and scanner actions.
+- **Reasoning:** The application contains stateful filters, maps, forms, dialogs, QR modals, and profile/review flows. Accessibility practices make these controls more usable with keyboard navigation, screen readers, and mobile assistive technologies. We do not claim formal WCAG certification, but the implementation follows the relevant interaction patterns.
+
+**Standard: QR Code and Signed Token Check-In**
+
+- **Evidence:** The backend issues compact HMAC-SHA256 signed check-in payloads that encode the event and attendee, the web client renders them with a QR canvas, the mobile attendee UI renders/share-saves QR codes with ZXing, and the mobile host UI scans QR codes with ML Kit's QR format scanner.
+- **Reasoning:** QR codes provide a platform-neutral physical check-in mechanism: any attendee client can display a code, and the host client can validate the signed payload without relying on fragile manual attendee lookup. Signing the payload prevents users from editing the encoded event or attendee identifiers.
+
+**Standard: JWT / Bearer Authentication**
+
+- **Evidence:** The backend creates and validates HS256 JWT access tokens, extracts them through FastAPI's HTTP bearer dependency, and documents the `Authorization: Bearer <access_token>` convention in the OpenAPI description. Protected endpoints use this dependency to identify the current user, while selected discovery endpoints accept optional bearer tokens for enriched but still public-safe responses.
+- **Reasoning:** JWT bearer authentication gives web and mobile clients a consistent way to authenticate API requests, keeps protected resources behind a standard HTTP authorization header, and integrates cleanly with OpenAPI security documentation.
+
 
 ### 4.6 Testing & Quality Assurance
 
