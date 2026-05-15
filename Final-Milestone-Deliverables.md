@@ -721,6 +721,34 @@ Test reports are generated as CI artifacts on every run. The links below point t
 
 ---
 
+### Mustafa Koyuncu (Mobile)
+
+1. **Responsibilities:** Mobile development (Kotlin/Jetpack Compose) — co-responsible for user reporting flow and error handling on the mobile application.
+
+2. **Main Contributions:**
+   - Co-assigned to [Issue #161](https://github.com/bounswe/bounswe2026group9/issues/161): User Reporting Flow & Error Handling on mobile — contributed to implementing error handling screens and fallback states for network and validation errors in the mobile application.
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [Issue #161](https://github.com/bounswe/bounswe2026group9/issues/161): User Reporting Flow & Error Handling on mobile — co-implemented error handling UI and edge-case recovery screens for network failures and validation errors.
+   - **Non-Code-Related:** No non-code issues assigned during this milestone.
+
+4. **Pull Requests:** No pull requests merged under the Final Milestone.
+
+5. **Conflict Resolution:** N/A
+
+6. **AI Transparency & Documentation:**
+   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
+   - **Prompt Logs:** No structured prompt log was maintained during the project.
+   - **Claude Code (Anthropic):** Used for generating Kotlin/Jetpack Compose error state screen boilerplate, understanding best practices for error handling in Compose navigation flows, and reviewing edge-case error recovery patterns for network timeouts and validation failures.
+   - **GitHub Copilot (GitHub/OpenAI):** Used for inline autocomplete during Kotlin development.
+
+7. **Individual Testing Efforts:** Manual testing of mobile error handling and edge-case recovery flows.
+
+8. **Additional Information:** N/A
+
+---
+
 ### Muhittin Köybaşı (Frontend — Web)
 
 1. **Responsibilities:** Web frontend development (Next.js/React) — host reviews UI, multi-location itinerary viewer, going events profile section, Playwright end-to-end acceptance tests, W3C standards research, and acceptance testing strategy documentation.
@@ -760,34 +788,6 @@ Test reports are generated as CI artifacts on every run. The links below point t
    - Playwright end-to-end acceptance tests for web ([PR #332](https://github.com/bounswe/bounswe2026group9/pull/332)) — covers login, event creation, discovery, mark-as-going, and profile flows.
 
 8. **Additional Information:** Reviewed all 10 PRs from İbrahim Fırat Yoğurtçu during this milestone.
-
----
-
-### Mustafa Koyuncu (Mobile)
-
-1. **Responsibilities:** Mobile development (Kotlin/Jetpack Compose) — co-responsible for user reporting flow and error handling on the mobile application.
-
-2. **Main Contributions:**
-   - Co-assigned to [Issue #161](https://github.com/bounswe/bounswe2026group9/issues/161): User Reporting Flow & Error Handling on mobile — contributed to implementing error handling screens and fallback states for network and validation errors in the mobile application.
-
-3. **Significant Issues (Top 3 per category):**
-   - **Code-Related:**
-     - [Issue #161](https://github.com/bounswe/bounswe2026group9/issues/161): User Reporting Flow & Error Handling on mobile — co-implemented error handling UI and edge-case recovery screens for network failures and validation errors.
-   - **Non-Code-Related:** No non-code issues assigned during this milestone.
-
-4. **Pull Requests:** No pull requests merged under the Final Milestone.
-
-5. **Conflict Resolution:** N/A
-
-6. **AI Transparency & Documentation:**
-   - **Approach:** AI tools were used strictly as assistive aids — not as primary decision-makers. All AI-generated output (code, documentation, configuration) was reviewed, understood, and validated by the team member before being used. Human judgement remained in control throughout.
-   - **Prompt Logs:** No structured prompt log was maintained during the project.
-   - **Claude Code (Anthropic):** Used for generating Kotlin/Jetpack Compose error state screen boilerplate, understanding best practices for error handling in Compose navigation flows, and reviewing edge-case error recovery patterns for network timeouts and validation failures.
-   - **GitHub Copilot (GitHub/OpenAI):** Used for inline autocomplete during Kotlin development.
-
-7. **Individual Testing Efforts:** Manual testing of mobile error handling and edge-case recovery flows.
-
-8. **Additional Information:** N/A
 
 ---
 
