@@ -527,12 +527,10 @@ Final screenshots are maintained in the repository under [docs/final-ui-screensh
 ### 4.7 Demo Reflections & Notes
 
 #### Notes Taken During the Demo
-
-[link to wiki page containing notes]
+<a href="./Final-Milestone-Demo-Notes">Final Milestone Demo Notes</a>
 
 #### Reflections
-
-[link to wiki page containing reflections]
+<a href="./Final-Milestone-Demo-Reflection">Final Milestone Demo Reflection</a>
 
 ---
 
