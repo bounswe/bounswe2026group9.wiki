@@ -1,4 +1,4 @@
-# 4.7 Demo — Notes Taken During the Demo
+#Demo — Notes Taken During the Demo
 
 ## During the Presentation
 
