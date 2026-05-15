@@ -1,4 +1,4 @@
-#Demo — Reflections
+# Demo Reflections
 
 This page reflects on the feedback received during and after the demo and lists concrete takeaways.
 
