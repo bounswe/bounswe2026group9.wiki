@@ -427,10 +427,61 @@ curl -X GET "https://api.thesocialeventmapper.social/events/geojson?quick_filter
 
 #### Artifacts
 
-- **Link to Frontend Code:** [Link]
-- **Screenshots:**
-  - [Link] & [Description]
-  - [Link] & [Description]
+- **Web Frontend Code:** [frontend/src](https://github.com/bounswe/bounswe2026group9/tree/main/frontend/src)
+- **Mobile Frontend Code:** [mobile UI package](https://github.com/bounswe/bounswe2026group9/tree/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui)
+- **Web Screenshot Assets:** [docs/final-ui-screenshots](https://github.com/bounswe/bounswe2026group9/tree/main/docs/final-ui-screenshots)
+- **Mobile Screenshot Assets:** [docs/final-mobile-screenshots](https://github.com/bounswe/bounswe2026group9/tree/main/docs/final-mobile-screenshots)
+
+The final UI focuses on a discovery-first event experience: users can search and filter events on a map or list, inspect multi-location event itineraries, receive personalized suggestions, manage QR-based attendance, and review hosts after events.
+
+#### Web UI Implementation
+
+| Surface | UX Coverage | Main Code Artifacts |
+|---|---|---|
+| Discovery and map browsing | Search, quick filters, suggested events, list/map mode switching, accessibility filter, location-aware sorting, and event markers. | [app/page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/page.tsx), [filter-sidebar.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/discovery/filter-sidebar.tsx), [list-view.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/discovery/list-view.tsx), [map-view.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/discovery/map-view.tsx) |
+| Event detail and itinerary | Event detail layout, attendee/bookmark actions, QR access, host summary, route map, ordered itinerary stops, and similar event context. | [event/[id]/page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/event/%5Bid%5D/page.tsx), [itinerary-timeline.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/event/itinerary-timeline.tsx), [route-map.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/events/route-map.tsx), [event-editor.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/events/event-editor.tsx) |
+| Attendance and QR check-in | Attendee QR display, host attendee roster, manual check-in state, and attendance counts. | [attendee-qr-modal.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/event/attendee-qr-modal.tsx), [attendee-roster.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/event/attendee-roster.tsx), [event/[id]/attendees/page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/event/%5Bid%5D/attendees/page.tsx) |
+| Profiles and host reviews | Host profile tabs, upcoming/past hosted events, average rating, free-text reviews, and profile navigation from events. | [host-profile-page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/profile/host-profile-page.tsx), [my-profile-page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/profile/my-profile-page.tsx), [profile/[id]/page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/profile/%5Bid%5D/page.tsx), [profile/me/page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/profile/me/page.tsx) |
+| Notifications | Notification inbox and navbar notification entry point for recommendation and event updates. | [inbox/page.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/app/inbox/page.tsx), [navbar.tsx](https://github.com/bounswe/bounswe2026group9/blob/main/frontend/src/components/layout/navbar.tsx) |
+
+#### Mobile UI Implementation
+
+| Surface | UX Coverage | Main Code Artifacts |
+|---|---|---|
+| Discovery and map browsing | Mobile search, filter bottom sheet, reactive discovery state, map/list discovery modes, and empty/loading/error states. | [DiscoveryScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/discovery/DiscoveryScreen.kt), [DiscoveryViewModel.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/discovery/DiscoveryViewModel.kt), [MapView.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/discovery/MapView.kt) |
+| Event detail and attendee QR | Event information, similar events, attendance state, and attendee QR sheet. | [EventDetailScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/eventdetail/EventDetailScreen.kt), [EventDetailViewModel.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/eventdetail/EventDetailViewModel.kt), [AttendeeQrSheet.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/eventdetail/AttendeeQrSheet.kt) |
+| Host check-in | Host QR scanner flow, attendee list, checked-in state, and manual attendance management. | [HostScanScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/checkin/HostScanScreen.kt), [HostScanViewModel.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/checkin/HostScanViewModel.kt), [HostAttendeeListScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/checkin/HostAttendeeListScreen.kt), [HostAttendeeListViewModel.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/checkin/HostAttendeeListViewModel.kt) |
+| Event creation | Mobile event creation, location search, validation, and multi-location route entry. | [CreateEventScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/createevent/CreateEventScreen.kt), [CreateEventViewModel.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/createevent/CreateEventViewModel.kt) |
+| Notifications and profiles | Recommendation notifications, profile screen, host profile, ratings, and hosted-event context. | [NotificationScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/notifications/NotificationScreen.kt), [NotificationViewModel.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/notifications/NotificationViewModel.kt), [ProfileScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/profile/ProfileScreen.kt), [HostProfileScreen.kt](https://github.com/bounswe/bounswe2026group9/blob/main/mobile/app/src/main/java/com/bounswe/group9/mobile/ui/hostprofile/HostProfileScreen.kt) |
+
+#### Screenshots
+
+Final screenshots are maintained in the repository under [docs/final-ui-screenshots](https://github.com/bounswe/bounswe2026group9/tree/main/docs/final-ui-screenshots) and [docs/final-mobile-screenshots](https://github.com/bounswe/bounswe2026group9/tree/main/docs/final-mobile-screenshots).
+
+##### Web Screenshots
+
+| Screenshot | Description |
+|---|---|
+| [web-discovery-filters.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-ui-screenshots/web-discovery-filters.png) | Web discovery page showing the map view, event markers, quick filters, personalized "Suggested for you" filter, sort controls, accessibility filter, and map/list toggle. |
+| [web-event-detail-itinerary.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-ui-screenshots/web-event-detail-itinerary.png) | Web event detail page showing the event itinerary, multi-stop route map, attendance/bookmark actions, host summary, date/location cards, and comment entry. |
+| [web-host-profile-reviews.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-ui-screenshots/web-host-profile-reviews.png) | Web host profile showing hosted-event statistics, average host rating, reviews tab, free-text reviews, and the rating/review form. |
+| [web-attendee-roster-checkin.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-ui-screenshots/web-attendee-roster-checkin.png) | Web host attendee management page showing attendance count, attendee roster, pending check-in state, and manual check-in action. |
+| [web-location-search.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-ui-screenshots/web-location-search.png) | Web event creation flow showing the location step, map picker, active route stop, and address autocomplete suggestions. |
+| [web-attendee-qr.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-ui-screenshots/web-attendee-qr.png) | Web attendee QR modal showing the check-in QR code, fullscreen option, and save-image action for host-side scanning. |
+
+##### Mobile Screenshots
+
+| Screenshot | Description |
+|---|---|
+| [mobile-discovery-filters.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-discovery-filters.png) | Mobile discovery filter sheet showing suggested events, quick filters, sort options, proximity ranking, accessibility filtering, and apply/clear actions. |
+| [mobile-discovery-map.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-discovery-map.png) | Mobile discovery map view showing event markers, search, notification badge, view toggle, filter badge, recenter control, and create-event action. |
+| [mobile-discovery-list.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-discovery-list.png) | Mobile discovery list view showing event cards with imagery, schedule, category, attendance count, and create-event action. |
+| [mobile-notifications-recommendation.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-notifications-recommendation.png) | Mobile notification inbox showing a personalized recommended-event notification and unread count controls. |
+| [mobile-attendee-qr.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-attendee-qr.png) | Mobile attendee QR sheet showing the check-in QR code, fullscreen action, share/save action, and close control. |
+| [mobile-host-qr-scanner.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-host-qr-scanner.png) | Mobile host scanner screen showing the camera-based QR check-in flow and attendee-list entry point. |
+| [mobile-host-event-actions.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-host-event-actions.png) | Mobile host-owned event detail screen showing scan, attendee management, edit, and cancel controls. |
+| [mobile-event-route-detail.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-event-route-detail.png) | Mobile event detail screen showing multi-stop route information, ordered route map, capacity, bookmark action, and going status. |
+| [mobile-host-profile-reviews.png](https://github.com/bounswe/bounswe2026group9/blob/main/docs/final-mobile-screenshots/mobile-host-profile-reviews.png) | Mobile host profile showing rating, hosted events, and review entries. |
 
 ---
 
